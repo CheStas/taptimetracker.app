@@ -1,0 +1,38 @@
+{
+  "title": "Time tracker without an account — Tap Time Tracker",
+  "description": "A free time tracker with no account and no sign-up: no email, no password. Open it in your browser and start tracking in seconds. Nothing is uploaded.",
+  "heading": "A time tracker without an account",
+  "answer": "Yes, you can track time without signing up. Tap Time Tracker has no account at all: no email, no password, no trial. Open <strong>taptimetracker.app/app/</strong>, add a few activities and tap the one you start. Your data is saved in the browser on your device, so there is nothing to log in to.",
+  "sections": {
+    "start": {
+      "q": "How do I start without signing up?",
+      "howto": "How to start tracking time without an account",
+      "steps": {
+        "s1": "Open <strong>taptimetracker.app/app/</strong> in any modern browser, on a laptop, tablet or phone.",
+        "s2": "Add your activities in Settings, one at a time or a whole list at once.",
+        "s3": "Tap an activity to start it. Tap another to switch; tap the running one to stop."
+      },
+      "p1": "Want to look first? The <a href=\"{{@app}}?demo\">live demo</a> opens on three weeks of sample data in its own sandbox, also without signing up."
+    },
+    "why": {
+      "q": "Why do other time trackers need an account?",
+      "p1": "Because they keep your time on their servers: the account is the key to it, and it lets them sync devices, share with a team and charge a subscription. Tap Time Tracker keeps your time in your browser instead, so it needs no key. The trade-off is no automatic sync; a backup file moves your data when you need it."
+    },
+    "lost": {
+      "q": "Without an account, can I lose my data?",
+      "p1": "Your data stays as long as the browser keeps its site data. Clearing browsing data for the site, or uninstalling the browser, removes it. Export a backup now and then (Settings → Backup → Export JSON) and keep the file somewhere safe; importing it brings everything back, on this device or another one."
+    },
+    "free": {
+      "q": "Is there a catch?",
+      "p1": "No sign-up wall, no trial that runs out, no ads. It is free, and everything it does today stays free. The site counts visits anonymously so I know it is worth maintaining, and you can turn that off."
+    }
+  },
+  "faq": {
+    "items": {
+      "email": { "q": "Do I need to give an email address?", "a": "No. Nothing asks for an email, a name or a password, not even to send feedback." },
+      "devices": { "q": "Can I use it on two devices without an account?", "a": "Yes, but each browser keeps its own tracker. Export a backup on one and import it on the other to move your data." },
+      "install": { "q": "Do I need to install anything?", "a": "No. It runs in the browser. You can add it to your home screen or desktop to open it like an app, still without an account." },
+      "private": { "q": "Is it private?", "a": "Yes: what you track is never uploaded. See <a href=\"{{@href:private}}\">the private time tracker</a> for what is stored where." }
+    }
+  }
+}

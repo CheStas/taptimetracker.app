@@ -26,7 +26,7 @@
   "focus": {
     "title": "How does it help me focus?",
     "p1": "Your time is the most expensive thing you have. Every tap is a small decision: this is what I give my time to now. Not the notification, not the inbox, not whoever asks loudest, but the thing you chose.",
-    "p2": "With one thing running at a time, you stay with it and are present in it. When something pulls you away, switching takes a tap, so you notice the switch instead of drifting. In the evening the summary shows your focus hours and how much of the day was deep work.",
+    "p2": "With one thing running at a time, you stay with it and are present in it. When something pulls you away, switching takes a tap, so you notice the switch instead of drifting. In the evening the summary shows your <a href=\"{{@href:focus-tracker}}\">focus hours and how much of the day was deep work</a>.",
     "label": "How tracking helps you focus",
     "choice": { "title": "Your decision", "text": "Starting an activity is a choice you make, not something an app guesses for you." },
     "one": { "title": "One thing at a time", "text": "Only one clock runs, so you are in one task, not half in three." },
@@ -72,7 +72,7 @@
   },
   "privacy": {
     "title": "Who can see what I track?",
-    "p1": "Nobody but you. Most trackers want an account, then upload every minute of your day to their cloud. This one has nowhere to send it. Your sessions live in your browser’s own storage on this device, and that is the only copy.",
+    "p1": "Nobody but you: this is a <a href=\"{{@href:private}}\">private time tracker</a>. Most trackers want an account, then upload every minute of your day to their cloud. This one has nowhere to send it. Your sessions live in your browser’s own storage on this device, and that is the only copy.",
     "p2": "No sign-up, no ads, no cookies. Track the dentist, the job interview and the long lunch without wondering who else gets to see them."
   },
   "vault": {
@@ -124,11 +124,11 @@
     "items": {
       "free": { "q": "Is Tap Time Tracker free?", "a": "Yes. It is free to use, with no ads, no paid tier and no account. Open the app in any modern browser and start tapping; the live demo lets you try it on sample data first." },
       "staysFree": { "q": "Will it stay free?", "a": "Yes. Everything it does today stays free. If paid extras ever come, they will be additions, never a price on what is free now." },
-      "account": { "q": "Do I need an account?", "a": "No. There is no sign-up, email or password. Your tracker lives in the browser you open it in, so there is nothing to log in to and nothing to forget." },
+      "account": { "q": "Do I need an account?", "a": "No. There is <a href=\"{{@href:no-account}}\">no sign-up</a>, email or password. Your tracker lives in the browser you open it in, so there is nothing to log in to and nothing to forget." },
       "what": { "q": "What can I track with it?", "a": "Any activity you add in Settings: meetings, tasks, reviews, email, breaks, a commute or practice time. Sort them into groups such as Work and Home, tag them with your own categories such as deep work or a client, and give any of them a daily target." },
       "clients": { "q": "Can I track time for clients or billable work?", "a": "Yes, with categories: tag activities with a client, a project, or billable versus not, and the summary shows the hours for each over a day, week, month or any range. It counts time only; there are no hourly rates or invoices." },
-      "data": { "q": "Where is my data stored?", "a": "In your browser’s own storage (IndexedDB) on this device, and nowhere else. It is never uploaded, not even to this site. The only way it leaves the browser is a backup file that you export yourself." },
-      "offline": { "q": "Does it work offline?", "a": "Yes. Once you have opened the app, it starts without a connection, and installed on a home screen or desktop it runs like any other app. Tracking never needs the internet, because nothing is sent anywhere." },
+      "data": { "q": "Where is my data stored?", "a": "In your browser’s own storage (IndexedDB) <a href=\"{{@href:local}}\">on this device</a>, and nowhere else. It is never uploaded, not even to this site. The only way it leaves the browser is a backup file that you export yourself." },
+      "offline": { "q": "Does it work offline?", "a": "Yes. Once you have opened the app, it <a href=\"{{@href:offline}}\">starts without a connection</a>, and installed on a home screen or desktop it runs like any other app. Tracking never needs the internet, because nothing is sent anywhere." },
       "move": { "q": "How do I move my data to another device?", "a": "Export a backup: in the app open Settings → Backup and tap Export JSON. Copy the file to the other device, open the app there and use Import JSON in the same place. Import replaces that profile’s data, so export first if it has any." },
       "csv": { "q": "Can I export to CSV or Excel?", "a": "Not yet: CSV export is planned for a future release. Today the export is a JSON backup file (Settings → Backup → Export JSON) that holds everything and imports on any device, and the summary shows the totals per activity, group or category." },
       "several": { "q": "Can two activities run at the same time?", "a": "No, and that is on purpose. Like a chess clock, starting one activity stops the other, so the day never adds up to more than 24 hours. Tap the running one to stop tracking altogether." },

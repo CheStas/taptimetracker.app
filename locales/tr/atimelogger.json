@@ -1,0 +1,90 @@
+{
+  "title": "Tarayıcıda aTimeLogger alternatifi — Tap Time Tracker",
+  "description": "aTimeLogger alternatifi mi arıyorsunuz? Tap Time Tracker tarayıcıda çalışan, ücretsiz, tek dokunuşla zaman takibidir: hesap yok, abonelik yok.",
+  "heading": "Her tarayıcıda çalışan bir aTimeLogger alternatifi",
+  "answer": "aTimeLogger’ın tek dokunuşla etkinlik kaydını seviyor ama onu her cihazda, ekstralar için abonelik ödemeden istiyorsanız Tap Time Tracker’ı deneyin. Aynı şekilde çalışır, her etkinlik için bir dokunuş, ve dizüstü bilgisayarda, tablette ya da telefonda tarayıcıda açılır. Ücretsizdir, hesap gerektirmez ve verilerinizi cihazınızda tutar.",
+  "them": "aTimeLogger",
+  "table": {
+    "q": "Tap Time Tracker, aTimeLogger ile nasıl karşılaştırılır?",
+    "a": "Başlıca farklar yan yana.",
+    "feature": "Özellik",
+    "rows": {
+      "platform": {
+        "feature": "Nerede çalışır",
+        "us": "Her güncel tarayıcı: dizüstü, tablet, telefon, duvar ekranı; yüklenebilir",
+        "them": "iPhone ve iPad için yerel uygulama; abonelikle bir web uygulaması"
+      },
+      "price": {
+        "feature": "Fiyat",
+        "us": "Ücretsiz, ücretli sürümü yok",
+        "them": "Ücretsiz sürüm; premium özellikler ve senkronizasyon ücretli (tek seferlik ya da abonelik)"
+      },
+      "account": {
+        "feature": "Hesap",
+        "us": "Yok",
+        "them": "Cihazlar arası senkronizasyon için gerekli"
+      },
+      "running": {
+        "feature": "Aynı anda etkinlik",
+        "us": "Bir tane, satranç saati gibi: birini başlatmak diğerini durdurur",
+        "them": "Bir tane ya da açarsanız birkaç tane"
+      },
+      "backdate": {
+        "feature": "Geçişi unuttuysanız",
+        "us": "“10:40’tan beri etkin” süreyi çalışan etkinlikten aktarır",
+        "them": "Kayıtları sonradan düzenlemek"
+      },
+      "categories": {
+        "feature": "Gruplama",
+        "us": "Gruplar ve kendi kategori listeleriniz, ör. derin ve yüzeysel çalışma",
+        "them": "Etkinlik grupları"
+      },
+      "goals": {
+        "feature": "Hedefler",
+        "us": "Etkinlik başına günlük hedef",
+        "them": "Hedefler, bazıları premium’da"
+      },
+      "export": {
+        "feature": "Dışa aktarma",
+        "us": "JSON yedek; CSV planlanıyor",
+        "them": "CSV raporları ve yedekler"
+      }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "aTimeLogger’dan kimler geçmeli?",
+      "points": {
+        "devices": "Telefonda olduğu kadar <strong>bilgisayarda</strong> ya da masanın yanındaki bir tablette de takip ediyorsunuz.",
+        "free": "Tüm özellikleri premium katmanı olmadan, <strong>ücretsiz</strong> istiyorsunuz.",
+        "private": "<strong>Hesap</strong> ve gününüzün bulutta bir kopyasını istemiyorsunuz.",
+        "one": "Günün tam 24 saat ettiği, katı biçimde <strong>aynı anda tek etkinlik</strong> tutan bir kayıt istiyorsunuz."
+      }
+    },
+    "stay": {
+      "q": "aTimeLogger ne zaman daha iyi seçim?",
+      "p1": "Çoğunlukla iPhone’da takip ediyor ve Pomodoro, konum hatırlatıcıları ve Apple cihazlarınız arasında otomatik senkronizasyon sunan yerel bir uygulama istiyorsanız aTimeLogger orada daha fazlasını yapar. Ayrıca Tap Time Tracker’da henüz olmayan CSV raporları da var."
+    },
+    "move": {
+      "q": "Nasıl geçerim?",
+      "p1": "aTimeLogger dosyaları için henüz içe aktarma yok. Etkinliklerinizi Ayarlar’da yeniden oluşturun (tüm listeyi bir kerede, her satıra bir ad gelecek şekilde yapıştırın) ve takibe başlayın; aTimeLogger geçmişinizi başvuru için CSV olarak saklayın."
+    }
+  },
+  "faq": {
+    "items": {
+      "same": {
+        "q": "Tap Time Tracker, aTimeLogger gibi tek dokunuşla mı çalışıyor?",
+        "a": "Evet. Her etkinlik büyük bir düğmedir: başlatmak için dokunun, geçmek için başka birine, durdurmak için çalışana dokunun."
+      },
+      "iphone": {
+        "q": "iPhone’umda kullanabilir miyim?",
+        "a": "Evet. taptimetracker.app/app/ adresini Safari’de açın ve Ana Ekrana ekleyin: uygulama gibi açılır ve çevrimdışı çalışır."
+      },
+      "sync": {
+        "q": "Cihazlar arasında senkronize oluyor mu?",
+        "a": "Hayır. Her tarayıcının kendi takibi vardır; veriler dışa aktarılan bir yedek dosyasıyla taşınır. Hesapsız olmanın bedeli budur."
+      }
+    }
+  },
+  "sources": "Aralık 2026’da aTimeLogger’ın App Store sayfalarından derlendi. Hiçbir şey yüklenmedi ya da test edilmedi; özellikler ve fiyatlar değişir, uygulamanın kendi sayfasını kontrol edin."
+}

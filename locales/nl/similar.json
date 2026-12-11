@@ -3,7 +3,7 @@
   "description": "TickTappy, aTimeLogger, Simple Time Tracker, Timeular en nog 9 tijdregistratie-apps met één tik, gerangschikt op gelijkenis met Tap Time Tracker.",
   "heading": "Tijdregistratie-apps met één tik vergeleken",
   "intro": "Tap Time Tracker werkt als een schaakklok: tik op een activiteit om haar te starten, tik op een andere om te wisselen; er loopt er maar één tegelijk, en eerdere tijden kun je corrigeren. Deze apps werken op dezelfde of een vergelijkbare manier. Ze staan <strong>van meest tot minst vergelijkbaar</strong>.",
-  "best": { "q": "Welke app lijkt het meest op Tap Time Tracker?", "a": "Dat hangt af van je apparaat. Op iPhone, iPad en Mac komt TickTappy het dichtst in de buurt: labels die je met één tik wisselt en timers die in het verleden starten. aTimeLogger is de vertrouwde één-tik-logger voor iOS, en Simple Time Tracker de opensourcekeuze voor Android. Geen van allen werkt in de browser." },
+  "best": { "q": "Welke app lijkt het meest op Tap Time Tracker?", "a": "Dat hangt af van je apparaat. Op iPhone, iPad en Mac komt TickTappy het dichtst in de buurt: labels die je met één tik wisselt en timers die in het verleden starten. <a href=\"{{@href:atimelogger}}\">aTimeLogger</a> is de vertrouwde één-tik-logger voor iOS, en Simple Time Tracker de opensourcekeuze voor Android. Geen van allen werkt in de browser." },
   "different": { "q": "Wat doet Tap Time Tracker dat zij niet doen?" },
   "compare": { "q": "Hoe verhouden de 13 apps zich tot elkaar?", "a": "Elke rij laat zien waar de app draait, wat hij gemeen heeft met Tap Time Tracker en waarin hij verschilt." },
   "takeaway": {

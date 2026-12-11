@@ -1,0 +1,50 @@
+{
+  "title": "Controle de tempo sem conta — Tap Time Tracker",
+  "description": "Um controle de tempo grátis sem conta e sem cadastro: sem e-mail, sem senha. Abra no navegador e comece em segundos. Nada é enviado.",
+  "heading": "Um controle de tempo sem conta",
+  "answer": "Sim, dá para registrar seu tempo sem se cadastrar. O Tap Time Tracker não tem conta nenhuma: nem e-mail, nem senha, nem período de teste. Abra <strong>taptimetracker.app/app/</strong>, adicione algumas atividades e toque na que você começa. Seus dados ficam salvos no navegador do seu dispositivo, então não há onde fazer login.",
+  "sections": {
+    "start": {
+      "q": "Como começo sem me cadastrar?",
+      "howto": "Como começar a registrar seu tempo sem conta",
+      "steps": {
+        "s1": "Abra <strong>taptimetracker.app/app/</strong> em qualquer navegador moderno, num notebook, tablet ou celular.",
+        "s2": "Adicione suas atividades em Configurações, uma por vez ou uma lista inteira de uma vez.",
+        "s3": "Toque numa atividade para iniciá-la. Toque em outra para trocar; toque na que está rodando para parar."
+      },
+      "p1": "Quer dar uma olhada antes? A <a href=\"{{@app}}?demo\">demo ao vivo</a> abre com três semanas de dados de exemplo num ambiente separado, também sem cadastro."
+    },
+    "why": {
+      "q": "Por que outros controles de tempo pedem uma conta?",
+      "p1": "Porque guardam seu tempo nos servidores deles: a conta é a chave, e com ela sincronizam dispositivos, compartilham com uma equipe e cobram uma assinatura. O Tap Time Tracker guarda seu tempo no seu navegador, então não precisa de chave. Em troca, não há sincronização automática; um arquivo de backup leva seus dados quando você precisar."
+    },
+    "lost": {
+      "q": "Sem conta, posso perder meus dados?",
+      "p1": "Seus dados ficam enquanto o navegador mantiver os dados do site. Limpar os dados de navegação do site ou desinstalar o navegador os apaga. Exporte um backup de vez em quando (Configurações → Backup → Exportar JSON) e guarde o arquivo num lugar seguro; importá-lo traz tudo de volta, neste ou em outro dispositivo."
+    },
+    "free": {
+      "q": "Qual é a pegadinha?",
+      "p1": "Sem barreira de cadastro, sem teste que expira, sem anúncios. É grátis, e tudo o que ele faz hoje continua grátis. O site conta visitas de forma anônima para eu saber que vale a pena mantê-lo, e você pode desativar isso."
+    }
+  },
+  "faq": {
+    "items": {
+      "email": {
+        "q": "Preciso informar um e-mail?",
+        "a": "Não. Nada pede e-mail, nome ou senha, nem para mandar feedback."
+      },
+      "devices": {
+        "q": "Posso usar em dois dispositivos sem conta?",
+        "a": "Sim, mas cada navegador tem seu próprio registro. Exporte um backup num e importe no outro para levar seus dados."
+      },
+      "install": {
+        "q": "Preciso instalar alguma coisa?",
+        "a": "Não. Ele roda no navegador. Você pode adicioná-lo à tela de início ou à área de trabalho para abrir como um app, ainda sem conta."
+      },
+      "private": {
+        "q": "É privado?",
+        "a": "Sim: o que você registra nunca é enviado. Veja <a href=\"{{@href:private}}\">o controle de tempo privado</a> para saber o que fica onde."
+      }
+    }
+  }
+}

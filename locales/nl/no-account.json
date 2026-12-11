@@ -1,0 +1,50 @@
+{
+  "title": "Tijdregistratie zonder account — Tap Time Tracker",
+  "description": "Een gratis tijdregistratie zonder account en zonder aanmelden: geen e-mail, geen wachtwoord. Open hem in je browser en begin meteen. Niets wordt geüpload.",
+  "heading": "Een tijdregistratie zonder account",
+  "answer": "Ja, je kunt je tijd bijhouden zonder je aan te melden. Tap Time Tracker heeft helemaal geen account: geen e-mail, geen wachtwoord, geen proefperiode. Open <strong>taptimetracker.app/app/</strong>, voeg een paar activiteiten toe en tik op de activiteit waarmee je begint. Je gegevens worden in de browser op je apparaat bewaard, dus er is niets om op in te loggen.",
+  "sections": {
+    "start": {
+      "q": "Hoe begin ik zonder aanmelden?",
+      "howto": "Zo houd je tijd bij zonder account",
+      "steps": {
+        "s1": "Open <strong>taptimetracker.app/app/</strong> in een moderne browser, op een laptop, tablet of telefoon.",
+        "s2": "Voeg je activiteiten toe in Instellingen, één voor één of een hele lijst tegelijk.",
+        "s3": "Tik op een activiteit om te beginnen. Tik op een andere om te wisselen; tik op de lopende om te stoppen."
+      },
+      "p1": "Eerst even kijken? De <a href=\"{{@app}}?demo\">live demo</a> opent met drie weken voorbeeldgegevens in een eigen afgeschermde omgeving, ook zonder aanmelden."
+    },
+    "why": {
+      "q": "Waarom vragen andere tijdregistraties om een account?",
+      "p1": "Omdat ze je tijd op hun servers bewaren: het account is de sleutel, en daarmee synchroniseren ze apparaten, delen ze met een team en rekenen ze een abonnement. Tap Time Tracker bewaart je tijd in je browser, dus er is geen sleutel nodig. De keerzijde: geen automatische synchronisatie; een back-upbestand verhuist je gegevens als dat nodig is."
+    },
+    "lost": {
+      "q": "Kan ik zonder account gegevens kwijtraken?",
+      "p1": "Je gegevens blijven zolang de browser de sitegegevens bewaart. Wis je de browsegegevens van de site of verwijder je de browser, dan zijn ze weg. Exporteer af en toe een back-up (Instellingen → Back-up → JSON exporteren) en bewaar het bestand op een veilige plek; importeren zet alles terug, op dit of een ander apparaat."
+    },
+    "free": {
+      "q": "Wat is het addertje?",
+      "p1": "Geen aanmeldmuur, geen proefperiode die afloopt, geen advertenties. Het is gratis, en alles wat het nu kan blijft gratis. De site telt bezoeken anoniem, zodat ik weet dat onderhoud de moeite waard is, en je kunt dat uitzetten."
+    }
+  },
+  "faq": {
+    "items": {
+      "email": {
+        "q": "Moet ik een e-mailadres opgeven?",
+        "a": "Nee. Niets vraagt om een e-mailadres, naam of wachtwoord, zelfs niet om feedback te sturen."
+      },
+      "devices": {
+        "q": "Kan ik het zonder account op twee apparaten gebruiken?",
+        "a": "Ja, maar elke browser heeft zijn eigen registratie. Exporteer op het ene apparaat een back-up en importeer die op het andere."
+      },
+      "install": {
+        "q": "Moet ik iets installeren?",
+        "a": "Nee. Het draait in de browser. Je kunt het op je beginscherm of bureaublad zetten om het als app te openen, nog steeds zonder account."
+      },
+      "private": {
+        "q": "Is het privé?",
+        "a": "Ja: wat je bijhoudt wordt nooit geüpload. Zie <a href=\"{{@href:private}}\">de privé tijdregistratie</a> voor wat waar wordt opgeslagen."
+      }
+    }
+  }
+}

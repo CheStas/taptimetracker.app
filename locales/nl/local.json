@@ -1,0 +1,54 @@
+{
+  "title": "Lokale tijdregistratie zonder cloud — Tap Time Tracker",
+  "description": "Een local-first tijdregistratie: elke sessie staat in de browser op je apparaat, zonder cloudkopie en zonder server. Back-up in een bestand van jou. Gratis.",
+  "heading": "Een lokale tijdregistratie: geen cloud, je gegevens op je apparaat",
+  "answer": "Tap Time Tracker is local-first: de enige kopie van je gegevens staat op je apparaat, in de IndexedDB-opslag van je browser. Er is geen cloudkopie en geen server, en hij werkt hetzelfde met of zonder verbinding. Ook de back-up is van jou: een gewoon JSON-bestand dat je zelf exporteert en bewaart.",
+  "sections": {
+    "means": {
+      "q": "Wat betekent ‘lokaal’ hier?",
+      "points": {
+        "storage": "<strong>Lokaal opgeslagen:</strong> activiteiten, sessies, categorieën en instellingen staan in de browser op dit apparaat.",
+        "compute": "<strong>Lokaal berekend:</strong> totalen, tijdlijnen en het overzicht worden op je apparaat berekend, niet op een server.",
+        "file": "<strong>Lokaal geback-upt:</strong> een JSON-bestand dat je exporteert, bewaart en importeert waar je wilt."
+      }
+    },
+    "why": {
+      "q": "Waarom een tijdlog lokaal bijhouden?",
+      "p1": "De tijdlijn van een dag zegt veel over je: wanneer je begint, hoe lang je lunch duurt, wanneer je naar de dokter gaat. Lokaal bewaard kan die niet uitlekken bij het datalek van een ander, niet door een beheerder gelezen worden en niet verdwijnen als een dienst stopt. Het is ook snel: elke tik wordt meteen op het apparaat opgeslagen, zonder heen en weer."
+    },
+    "backup": {
+      "q": "Hoe maak ik een back-up van een lokale registratie?",
+      "howto": "Zo maak en herstel je een back-up van je lokale registratie",
+      "steps": {
+        "s1": "Open in de app Instellingen → Back-up en tik op <strong>JSON exporteren</strong>.",
+        "s2": "Bewaar het bestand waar je andere belangrijke bestanden bewaart: een usb-stick, je eigen cloudmap, een andere computer.",
+        "s3": "Om te herstellen of over te stappen naar een ander apparaat open je daar de app en gebruik je <strong>JSON importeren</strong> op dezelfde plek."
+      },
+      "p1": "Importeren vervangt de gegevens van het geopende profiel, dus exporteer eerst uit dat profiel als er al iets in staat."
+    },
+    "limits": {
+      "q": "Wat zijn de beperkingen?",
+      "p1": "Elke browser heeft zijn eigen registratie en er is geen automatische synchronisatie tussen apparaten. Als je de sitegegevens in de browser wist, is de registratie weg, dus houd een recente back-up bij. Een CSV-export is er nog niet; die staat gepland."
+    }
+  },
+  "faq": {
+    "items": {
+      "selfhost": {
+        "q": "Moet ik een server draaien?",
+        "a": "Nee. De app is een statische webpagina; je browser doet al het werk. Er valt niets te hosten of te onderhouden."
+      },
+      "browsers": {
+        "q": "Welke browsers bewaren de gegevens?",
+        "a": "Elke moderne browser: Chrome, Edge, Firefox en Safari, op desktop en mobiel. Elke browser bewaart zijn eigen kopie."
+      },
+      "offline": {
+        "q": "Werkt een lokale tijdregistratie offline?",
+        "a": "Ja. Zie <a href=\"{{@href:offline}}\">de offline tijdregistratie</a> voor hoe je dat instelt."
+      },
+      "private": {
+        "q": "Is lokaal hetzelfde als privé?",
+        "a": "Hier wel: niets wordt geüpload, dus niemand anders kan het lezen. Zie <a href=\"{{@href:private}}\">de privé tijdregistratie</a>."
+      }
+    }
+  }
+}

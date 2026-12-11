@@ -1,0 +1,61 @@
+{
+  "title": "Traccia lavoro profondo e ore di focus — Tap Time Tracker",
+  "description": "Traccia il lavoro profondo rispetto a quello superficiale: un tocco per cambio, categorie, un obiettivo al giorno e le ore per settimana o mese. Gratis.",
+  "heading": "Traccia il lavoro profondo e le tue ore di concentrazione",
+  "answer": "Per tracciare il lavoro profondo, crea un’attività per ogni tipo di lavoro, etichetta ciascuna come <strong>profondo</strong> o <strong>superficiale</strong> e tocca quella che stai facendo ogni volta che cambi. Tap Time Tracker somma le tue ore di concentrazione per giorno, settimana o mese e le mostra accanto alle riunioni e alle email che hanno riempito il resto della giornata. È gratis, funziona nel browser e non serve un account.",
+  "sections": {
+    "setup": {
+      "q": "Come imposto il tracciamento del lavoro profondo?",
+      "howto": "Come tracciare il lavoro profondo con Tap Time Tracker",
+      "steps": {
+        "s1": "Apri l’app e aggiungi le tue attività in Impostazioni, per esempio <em>Scrittura</em>, <em>Programmazione</em>, <em>Riunioni</em>, <em>Email</em> e <em>Pausa</em>.",
+        "s2": "In Impostazioni → Categorie, aggiungi un elenco di categorie come <em>Concentrazione</em> con due categorie, <em>Lavoro profondo</em> e <em>Lavoro superficiale</em>, e tocca ogni attività per metterla in una delle due.",
+        "s3": "Durante il giorno, tocca l’attività che inizi. La sera apri il Riepilogo e scegli <strong>Raggruppa per → Concentrazione</strong>."
+      },
+      "p1": "Tutta qui la configurazione. Le categorie non cambiano il modo di tracciare: tocchi sempre un pulsante per cambio, e il riepilogo fa lo smistamento."
+    },
+    "hours": {
+      "q": "Che cosa conta come ora di concentrazione?",
+      "p1": "Ciò che metti nella categoria lavoro profondo. La definizione di Cal Newport è un buon inizio: lavoro cognitivamente impegnativo, svolto senza distrazioni, difficile da copiare. Scrivere, progettare, programmare e studiare di solito ne fanno parte; email, chat e riunioni di aggiornamento di solito no.",
+      "p2": "Poiché l’orologio corre solo sull’attività che hai scelto, un’ora di concentrazione qui è un’ora passata in un’attività di lavoro profondo, non un’ora in cui un timer è rimasto acceso mentre rispondevi ai messaggi."
+    },
+    "target": {
+      "q": "Posso fissare un obiettivo giornaliero di lavoro profondo?",
+      "p1": "Sì. Ogni attività può avere un <strong>obiettivo giornaliero</strong>, come tre ore di Scrittura. Il suo pulsante mostra quanto manca e il riepilogo mostra se l’hai raggiunto. Se il lavoro profondo è diviso tra più attività, dai a ognuna la sua parte, oppure tieni un’attività chiamata <em>Lavoro profondo</em> con l’obiettivo."
+    },
+    "shallow": {
+      "q": "Perché tracciare anche il lavoro superficiale?",
+      "p1": "Tracciare solo le sessioni di concentrazione ti dice quanto lavoro profondo hai fatto, non perché non ce n’è stato di più. Con tutta la giornata su un unico orologio vedi che cosa ha preso il suo posto:",
+      "points": {
+        "meetings": "<strong>Riunioni</strong> che hanno spezzato la mattina in pezzi troppo corti per iniziare qualcosa.",
+        "switches": "<strong>Cambi di contesto</strong>: una fila di blocchi brevi sulla timeline, dove saltavi da un compito all’altro.",
+        "admin": "<strong>Email e chat</strong> passate da venti minuti a due ore senza che nessuno l’abbia deciso."
+      },
+      "p2": "Il riepilogo mette i giorni sullo stesso orologio, così vedi anche in quali ore sei concentrato e puoi proteggerle."
+    },
+    "pomodoro": {
+      "q": "In che cosa è diverso da un timer Pomodoro o di concentrazione?",
+      "p1": "Un timer di concentrazione conta alla rovescia una sessione e la registra. Tap Time Tracker conta in avanti e registra tutta la giornata, un’attività alla volta, quindi conta anche il tempo tra le sessioni. Non blocca app o siti; abbinalo a un blocker se ti serve. Guarda il confronto con <a href=\"{{@href:focus}}\">9 app per la concentrazione</a> e <a href=\"{{@href:pomodoro}}\">11 app Pomodoro</a>."
+    }
+  },
+  "faq": {
+    "items": {
+      "automatic": {
+        "q": "Rileva il lavoro profondo in automatico?",
+        "a": "No. Scegli l’attività con un tocco, quindi niente osserva lo schermo o indovina dai titoli delle finestre. Quel momento di scelta fa parte del restare concentrati, e conta anche il lavoro lontano dallo schermo, come leggere su carta."
+      },
+      "forgot": {
+        "q": "E se dimentico di cambiare?",
+        "a": "Tieni premuta l’attività che avrebbe dovuto essere in corso e indica quando è iniziata davvero, ad esempio “attiva dalle 10:40”. Il tempo passa da ciò che era in corso, così le ore di concentrazione restano giuste."
+      },
+      "week": {
+        "q": "Posso vedere le ore di concentrazione per settimana o mese?",
+        "a": "Sì. Il Riepilogo mostra un giorno, una settimana, un mese o qualsiasi intervallo, raggruppato per attività o per uno dei tuoi elenchi di categorie, come lavoro profondo e superficiale."
+      },
+      "cost": {
+        "q": "È gratis?",
+        "a": "Sì, senza account, senza pubblicità e senza versione a pagamento. Tutto ciò che tracci resta nel tuo browser, sul tuo dispositivo."
+      }
+    }
+  }
+}

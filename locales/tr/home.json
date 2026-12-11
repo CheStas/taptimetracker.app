@@ -26,7 +26,7 @@
   "focus": {
     "title": "Odaklanmama nasıl yardım eder?",
     "p1": "Zamanın sahip olduğun en değerli şeydir. Her dokunuş küçük bir karardır: zamanımı şimdi buna veriyorum. Bildirime değil, gelen kutusuna değil, en yüksek sesle isteyene değil, senin seçtiğin şeye.",
-    "p2": "Aynı anda tek bir şey çalıştığında onda kalır, o anda olursun. Bir şey seni çektiğinde geçiş bir dokunuşa mal olur; böylece sürüklenmek yerine geçişi fark edersin. Akşam özet, odak saatlerini ve günün ne kadarının derin çalışma olduğunu gösterir.",
+    "p2": "Aynı anda tek bir şey çalıştığında onda kalır, o anda olursun. Bir şey seni çektiğinde geçiş bir dokunuşa mal olur; böylece sürüklenmek yerine geçişi fark edersin. Akşam özet, <a href=\"{{@href:focus-tracker}}\">odak saatlerini ve günün ne kadarının derin çalışma olduğunu</a> gösterir.",
     "label": "Takip etmek odaklanmaya nasıl yardım eder",
     "choice": { "title": "Senin kararın", "text": "Bir etkinliği başlatmak senin seçimindir, bir uygulamanın senin yerine tahmin ettiği bir şey değil." },
     "one": { "title": "Bir seferde tek şey", "text": "Yalnızca bir saat çalışır; üç işin yarısında değil, tek bir işin içindesin." },
@@ -72,7 +72,7 @@
   },
   "privacy": {
     "title": "Kaydettiklerimi kim görebilir?",
-    "p1": "Sizden başka kimse. Çoğu zaman takip aracı bir hesap ister, sonra gününüzün her dakikasını kendi bulutuna yükler. Bunun gönderecek bir yeri yok. Oturumlarınız bu cihazdaki tarayıcınızın kendi depolamasında yaşar ve tek kopya odur.",
+    "p1": "Sizden başka kimse: bu <a href=\"{{@href:private}}\">gizli bir zaman takip aracı</a>. Çoğu zaman takip aracı bir hesap ister, sonra gününüzün her dakikasını kendi bulutuna yükler. Bunun gönderecek bir yeri yok. Oturumlarınız bu cihazdaki tarayıcınızın kendi depolamasında yaşar ve tek kopya odur.",
     "p2": "Kayıt yok, reklam yok, çerez yok. Dişçiyi, iş görüşmesini ve uzun öğle yemeğini, başka kimin göreceğini düşünmeden kaydedin."
   },
   "vault": {
@@ -124,11 +124,11 @@
     "items": {
       "free": { "q": "Tap Time Tracker ücretsiz mi?", "a": "Evet. Ücretsizdir; reklam, ücretli sürüm ya da hesap yoktur. Uygulamayı herhangi bir modern tarayıcıda açıp dokunmaya başlayın; canlı demo ile önce örnek verilerle deneyebilirsiniz." },
       "staysFree": { "q": "Ücretsiz kalacak mı?", "a": "Evet. Bugün yaptığı her şey ücretsiz kalacak. Bir gün ücretli ekstralar gelirse, bunlar ek olacak; şu an ücretsiz olan hiçbir şey ücretli olmayacak." },
-      "account": { "q": "Hesap gerekiyor mu?", "a": "Hayır. Kayıt, e-posta ya da parola yok. Takibiniz onu açtığınız tarayıcıda yaşar; giriş yapacak ya da unutacak bir şey yoktur." },
+      "account": { "q": "Hesap gerekiyor mu?", "a": "Hayır. <a href=\"{{@href:no-account}}\">Kayıt, e-posta ya da parola yok</a>. Takibiniz onu açtığınız tarayıcıda yaşar; giriş yapacak ya da unutacak bir şey yoktur." },
       "what": { "q": "Uygulamayla neleri takip edebilirim?", "a": "Ayarlar’dan eklediğiniz her etkinliği: toplantılar, görevler, incelemeler, e-posta, molalar, yol ya da pratik süresi. Onları İş ve Ev gibi gruplara ayırın, derin çalışma ya da müşteri gibi kendi kategorilerinizle etiketleyin ve istediğinize günlük bir hedef verin." },
       "clients": { "q": "Müşteriler veya faturalanabilir iş için zaman takibi yapabilir miyim?", "a": "Evet, kategorilerle: etkinlikleri bir müşteri, bir proje ya da faturalanabilir olup olmamasıyla etiketleyin; özet her biri için saatleri bir gün, hafta, ay ya da istediğiniz bir aralıkta gösterir. Yalnızca zamanı sayar; saatlik ücret veya fatura yoktur." },
-      "data": { "q": "Verilerim nerede saklanıyor?", "a": "Bu cihazdaki tarayıcınızın kendi depolamasında (IndexedDB), başka hiçbir yerde değil. Bu siteye bile asla yüklenmez. Tarayıcıdan çıkmasının tek yolu, kendiniz dışa aktardığınız bir yedek dosyasıdır." },
-      "offline": { "q": "Çevrimdışı çalışır mı?", "a": "Evet. Uygulamayı bir kez açtıktan sonra bağlantı olmadan da başlar; ana ekrana ya da masaüstüne yüklendiğinde diğer uygulamalar gibi çalışır. Hiçbir şey gönderilmediği için takip asla internete ihtiyaç duymaz." },
+      "data": { "q": "Verilerim nerede saklanıyor?", "a": "<a href=\"{{@href:local}}\">Bu cihazdaki tarayıcınızın kendi depolamasında</a> (IndexedDB), başka hiçbir yerde değil. Bu siteye bile asla yüklenmez. Tarayıcıdan çıkmasının tek yolu, kendiniz dışa aktardığınız bir yedek dosyasıdır." },
+      "offline": { "q": "Çevrimdışı çalışır mı?", "a": "Evet. Uygulamayı bir kez açtıktan sonra <a href=\"{{@href:offline}}\">bağlantı olmadan da başlar</a>; ana ekrana ya da masaüstüne yüklendiğinde diğer uygulamalar gibi çalışır. Hiçbir şey gönderilmediği için takip asla internete ihtiyaç duymaz." },
       "move": { "q": "Verilerimi başka bir cihaza nasıl taşırım?", "a": "Bir yedek dışa aktarın: uygulamada Ayarlar → Yedek’i açıp JSON dışa aktar’a dokunun. Dosyayı diğer cihaza kopyalayın, orada uygulamayı açın ve aynı yerdeki JSON içe aktar’ı kullanın. İçe aktarma o profilin verilerinin yerini alır; profilde veri varsa önce dışa aktarın." },
       "csv": { "q": "CSV veya Excel’e aktarabilir miyim?", "a": "Henüz değil: CSV dışa aktarma gelecek bir sürüm için planlanıyor. Bugün dışa aktarma, her şeyi içeren ve her cihaza içe aktarılabilen bir JSON yedek dosyasıdır (Ayarlar → Yedek → JSON dışa aktar); özet de etkinlik, grup veya kategori başına toplamları gösterir." },
       "several": { "q": "İki etkinlik aynı anda çalışabilir mi?", "a": "Hayır, bu bilerek böyle. Satranç saatinde olduğu gibi bir etkinliği başlatmak diğerini durdurur; böylece gün asla 24 saati aşmaz. Takibi tamamen durdurmak için çalışan etkinliğe dokunun." },

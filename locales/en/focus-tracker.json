@@ -1,0 +1,49 @@
+{
+  "title": "Track deep work and focus hours — Tap Time Tracker",
+  "description": "Track deep work against shallow work: one tap per switch, categories for focus, a daily target, and your focus hours per day, week or month. Free.",
+  "heading": "Track deep work and your focus hours",
+  "answer": "To track deep work, make an activity for each kind of work, tag each one <strong>deep</strong> or <strong>shallow</strong>, and tap the one you are doing whenever you switch. Tap Time Tracker then adds up your focus hours per day, week or month and shows them next to the meetings and email that filled the rest of the day. It is free, runs in the browser and needs no account.",
+  "sections": {
+    "setup": {
+      "q": "How do I set up deep work tracking?",
+      "howto": "How to track deep work with Tap Time Tracker",
+      "steps": {
+        "s1": "Open the app and add your activities in Settings, such as <em>Writing</em>, <em>Coding</em>, <em>Meetings</em>, <em>Email</em> and <em>Break</em>.",
+        "s2": "In Settings → Categories, add a category list such as <em>Focus</em> with two categories, <em>Deep work</em> and <em>Shallow work</em>, and tap each activity into one of them.",
+        "s3": "During the day, tap the activity you start. In the evening open Summary and set <strong>Group by → Focus</strong>."
+      },
+      "p1": "That is all the setup. The categories never change how you track: you still tap one button per switch, and the summary does the sorting."
+    },
+    "hours": {
+      "q": "What counts as a focus hour?",
+      "p1": "Whatever you put in the deep work category. Cal Newport’s definition of deep work is a useful start: cognitively demanding work done without distraction, the kind that is hard to copy. Writing, designing, coding and studying usually qualify; email, chat and status meetings usually don’t.",
+      "p2": "Because the clock runs only on the activity you chose, a focus hour here is an hour you spent in one deep work activity, not an hour a timer was left running while you answered messages."
+    },
+    "target": {
+      "q": "Can I set a daily deep work target?",
+      "p1": "Yes. Any activity can have a <strong>daily target</strong>, such as three hours of Writing. Its button shows how much is left, and the summary shows whether you reached it. If deep work spans several activities, give each its own share, or keep one activity named <em>Deep work</em> with the target on it."
+    },
+    "shallow": {
+      "q": "Why track shallow work too?",
+      "p1": "Tracking only focus sessions tells you how much deep work you did, not why there wasn’t more. With the whole day on one clock you see what took its place:",
+      "points": {
+        "meetings": "<strong>Meetings</strong> that broke a morning into pieces too short to start anything.",
+        "switches": "<strong>Context switching</strong>: a row of short blocks on the timeline where you kept jumping between tasks.",
+        "admin": "<strong>Email and chat</strong> that grew from twenty minutes to two hours without anyone deciding it should."
+      },
+      "p2": "The summary puts days on the same clock, so you can also see when your focus hours happen, and protect those hours."
+    },
+    "pomodoro": {
+      "q": "How is this different from a Pomodoro or focus timer?",
+      "p1": "A focus timer counts down a session and records it. Tap Time Tracker counts up and records the whole day, one activity at a time, so time between sessions is counted too. It does not block apps or websites; pair it with a blocker if you need one. See how it compares with <a href=\"{{@href:focus}}\">9 focus apps</a> and <a href=\"{{@href:pomodoro}}\">11 Pomodoro apps</a>."
+    }
+  },
+  "faq": {
+    "items": {
+      "automatic": { "q": "Does it detect deep work automatically?", "a": "No. You choose the activity with a tap, so nothing watches your screen or guesses from window titles. That moment of choosing is part of staying focused, and it also counts work away from the screen, such as reading on paper." },
+      "forgot": { "q": "What if I forget to switch?", "a": "Hold the activity that should have been running and set when it really started, such as “active since 10:40”. The time moves over from whatever was running, so the focus hours stay right." },
+      "week": { "q": "Can I see focus hours per week or month?", "a": "Yes. Summary shows a day, a week, a month or any range, grouped by activity or by any of your category lists, such as deep vs. shallow work." },
+      "cost": { "q": "Is it free?", "a": "Yes, with no account, no ads and no paid tier. Everything you track stays in your browser on your device." }
+    }
+  }
+}

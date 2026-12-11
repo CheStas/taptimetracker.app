@@ -1,0 +1,45 @@
+{
+  "title": "Toggl Track alternative, no account — Tap Time Tracker",
+  "description": "A free Toggl Track alternative for personal time tracking: one tap per activity, no account, no cloud, works offline. Your data stays on your device.",
+  "heading": "A private Toggl Track alternative for your own time",
+  "answer": "If you use Toggl Track only to see where your own day goes, Tap Time Tracker is a simpler, private alternative: one big button per activity instead of timers and projects, no account, and nothing uploaded. If you bill clients, share hours with a team or need integrations, stay with Toggl Track.",
+  "them": "Toggl Track",
+  "table": {
+    "q": "How does Tap Time Tracker compare with Toggl Track?",
+    "a": "Toggl Track is a cloud time tracker for freelancers and teams; Tap Time Tracker is a personal tracker that stays on your device.",
+    "feature": "Feature",
+    "rows": {
+      "built": { "feature": "Built for", "us": "Seeing where your own day goes", "them": "Freelancers and teams tracking project time" },
+      "account": { "feature": "Account", "us": "None", "them": "Required; time is stored on Toggl’s servers" },
+      "price": { "feature": "Price", "us": "Free, with no paid tier", "them": "Free plan with limits; paid plans per user and month" },
+      "tracking": { "feature": "How you track", "us": "Tap an activity; the next tap switches", "them": "Start a timer with a description, project and tags, or add entries by hand" },
+      "day": { "feature": "Whole-day view", "us": "Every day on one clock, gaps included", "them": "Timeline and calendar views of entries" },
+      "billing": { "feature": "Clients and billing", "us": "Categories for clients or billable work; hours only, no rates", "them": "Clients, projects, billable rates (paid plans) and client reports" },
+      "team": { "feature": "Team features", "us": "None", "them": "Workspaces, shared reports, admin roles" },
+      "offline": { "feature": "Offline", "us": "Fully offline; nothing to sync", "them": "Desktop and mobile apps sync to the cloud" }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "Who should use Tap Time Tracker instead?",
+      "points": {
+        "personal": "You track for <strong>yourself</strong>, to understand your day, not to send a timesheet.",
+        "fast": "You want switching to take <strong>one tap</strong>, with no description or project to fill in.",
+        "private": "You don’t want an <strong>account</strong> or your day on someone else’s server.",
+        "focus": "You want to see <a href=\"{{@href:focus-tracker}}\">deep work against shallow work</a> over the whole day."
+      }
+    },
+    "stay": {
+      "q": "When is Toggl Track the better choice?",
+      "p1": "When hours have to leave your device: billing clients, reporting to a team, syncing between computers or connecting to other tools. Tap Time Tracker does none of that on purpose. Many people use both: Toggl Track for billable hours, Tap Time Tracker for the shape of the whole day."
+    }
+  },
+  "faq": {
+    "items": {
+      "free": { "q": "Is there a free Toggl alternative without an account?", "a": "Yes. Tap Time Tracker is free, has no account and no paid tier, and runs in any browser." },
+      "import": { "q": "Can I import my Toggl history?", "a": "Not yet. Recreate your projects as activities (paste a list in Settings) and start from today." },
+      "pomodoro": { "q": "Does it have a Pomodoro timer like Toggl’s desktop app?", "a": "No; it counts up, not down. See <a href=\"{{@href:pomodoro}}\">how it compares with 11 Pomodoro apps</a>." }
+    }
+  },
+  "sources": "Researched in December 2026 from Toggl’s website and third-party reviews. Nothing was installed or tested; plans and prices change, so check Toggl’s own pricing page."
+}

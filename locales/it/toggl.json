@@ -1,0 +1,86 @@
+{
+  "title": "Alternativa a Toggl Track senza account — Tap Time Tracker",
+  "description": "Un’alternativa gratis a Toggl Track per il tuo tempo: un tocco per attività, niente account, niente cloud, funziona offline. I dati restano sul tuo dispositivo.",
+  "heading": "Un’alternativa privata a Toggl Track per il tuo tempo",
+  "answer": "Se usi Toggl Track solo per vedere dove va la tua giornata, Tap Time Tracker è un’alternativa più semplice e privata: un grande pulsante per attività invece di timer e progetti, niente account e niente caricato. Se fatturi ai clienti, condividi le ore con un team o ti servono integrazioni, resta con Toggl Track.",
+  "them": "Toggl Track",
+  "table": {
+    "q": "Come si confronta Tap Time Tracker con Toggl Track?",
+    "a": "Toggl Track è un time tracker nel cloud per freelance e team; Tap Time Tracker è un tracker personale che resta sul tuo dispositivo.",
+    "feature": "Funzione",
+    "rows": {
+      "built": {
+        "feature": "Pensato per",
+        "us": "Vedere dove va la tua giornata",
+        "them": "Freelance e team che tracciano il tempo per progetto"
+      },
+      "account": {
+        "feature": "Account",
+        "us": "Nessuno",
+        "them": "Obbligatorio; il tempo è salvato sui server di Toggl"
+      },
+      "price": {
+        "feature": "Prezzo",
+        "us": "Gratis, senza versione a pagamento",
+        "them": "Piano gratuito con limiti; piani a pagamento per utente al mese"
+      },
+      "tracking": {
+        "feature": "Come tracci",
+        "us": "Tocca un’attività; il tocco successivo cambia",
+        "them": "Avvia un timer con descrizione, progetto e tag, o aggiungi voci a mano"
+      },
+      "day": {
+        "feature": "Vista della giornata intera",
+        "us": "Ogni giorno sullo stesso orologio, vuoti compresi",
+        "them": "Viste timeline e calendario delle voci"
+      },
+      "billing": {
+        "feature": "Clienti e fatturazione",
+        "us": "Categorie per clienti o lavoro fatturabile; solo ore, niente tariffe",
+        "them": "Clienti, progetti, tariffe fatturabili (piani a pagamento) e report per cliente"
+      },
+      "team": {
+        "feature": "Funzioni per team",
+        "us": "Nessuna",
+        "them": "Workspace, report condivisi, ruoli di amministratore"
+      },
+      "offline": {
+        "feature": "Offline",
+        "us": "Completamente offline; niente da sincronizzare",
+        "them": "Le app desktop e mobile si sincronizzano con il cloud"
+      }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "Chi dovrebbe usare invece Tap Time Tracker?",
+      "points": {
+        "personal": "Tracci per <strong>te</strong>, per capire la tua giornata, non per consegnare un foglio ore.",
+        "fast": "Vuoi che cambiare sia <strong>un tocco</strong>, senza descrizioni o progetti da compilare.",
+        "private": "Non vuoi un <strong>account</strong> né la tua giornata sul server di qualcun altro.",
+        "focus": "Vuoi vedere il <a href=\"{{@href:focus-tracker}}\">lavoro profondo rispetto a quello superficiale</a> su tutta la giornata."
+      }
+    },
+    "stay": {
+      "q": "Quando è meglio Toggl Track?",
+      "p1": "Quando le ore devono lasciare il dispositivo: fatturare ai clienti, riferire a un team, sincronizzare più computer o collegarsi ad altri strumenti. Tap Time Tracker non fa nulla di tutto questo, di proposito. Molti usano entrambi: Toggl Track per le ore fatturabili, Tap Time Tracker per la forma dell’intera giornata."
+    }
+  },
+  "faq": {
+    "items": {
+      "free": {
+        "q": "Esiste un’alternativa gratis a Toggl senza account?",
+        "a": "Sì. Tap Time Tracker è gratis, senza account né versione a pagamento, e funziona in qualsiasi browser."
+      },
+      "import": {
+        "q": "Posso importare lo storico di Toggl?",
+        "a": "Non ancora. Ricrea i tuoi progetti come attività (incolla un elenco in Impostazioni) e inizia da oggi."
+      },
+      "pomodoro": {
+        "q": "Ha un timer Pomodoro come l’app desktop di Toggl?",
+        "a": "No; conta in avanti, non alla rovescia. Vedi <a href=\"{{@href:pomodoro}}\">il confronto con 11 app Pomodoro</a>."
+      }
+    }
+  },
+  "sources": "Ricerca di dicembre 2026 dal sito di Toggl e da recensioni indipendenti. Nulla è stato installato o testato; piani e prezzi cambiano, quindi controlla la pagina prezzi di Toggl."
+}

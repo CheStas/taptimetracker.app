@@ -1,0 +1,54 @@
+{
+  "title": "Controle de tempo local, sem nuvem — Tap Time Tracker",
+  "description": "Um controle de tempo local-first: cada sessão fica no navegador do seu dispositivo, sem cópia na nuvem e sem servidor. Backup num arquivo que é seu. Grátis.",
+  "heading": "Um controle de tempo local: sem nuvem, seus dados no seu dispositivo",
+  "answer": "O Tap Time Tracker é local-first: a única cópia dos seus dados está no seu dispositivo, no armazenamento IndexedDB do navegador. Não há cópia na nuvem nem servidor, e ele funciona igual com ou sem conexão. O backup também é seu: um arquivo JSON simples que você mesmo exporta e guarda.",
+  "sections": {
+    "means": {
+      "q": "O que “local” quer dizer aqui?",
+      "points": {
+        "storage": "<strong>Guardado localmente:</strong> atividades, sessões, categorias e configurações ficam no navegador deste dispositivo.",
+        "compute": "<strong>Calculado localmente:</strong> totais, linhas do tempo e o resumo são calculados no seu dispositivo, não num servidor.",
+        "file": "<strong>Backup local:</strong> um arquivo JSON que você exporta, guarda e importa onde quiser."
+      }
+    },
+    "why": {
+      "q": "Por que manter um registro de tempo local?",
+      "p1": "A linha do tempo de um dia diz muito sobre você: quando você começa, quanto dura o almoço, quando vai ao médico. Guardada localmente, ela não vaza no incidente de outra empresa, não é lida por um administrador e não some quando um serviço fecha. E é rápido: cada toque é salvo na hora no dispositivo, sem ida e volta."
+    },
+    "backup": {
+      "q": "Como faço backup de um registro local?",
+      "howto": "Como fazer backup e restaurar seu registro local",
+      "steps": {
+        "s1": "No app, abra Configurações → Backup e toque em <strong>Exportar JSON</strong>.",
+        "s2": "Guarde o arquivo onde você guarda outros arquivos importantes: um pen drive, sua própria pasta na nuvem, outro computador.",
+        "s3": "Para restaurar, ou mudar de dispositivo, abra o app lá e use <strong>Importar JSON</strong> no mesmo lugar."
+      },
+      "p1": "A importação substitui os dados do perfil aberto, então exporte antes desse perfil se ele já tiver algo."
+    },
+    "limits": {
+      "q": "Quais são os limites?",
+      "p1": "Cada navegador tem seu próprio registro, e não há sincronização automática entre dispositivos. Limpar os dados do site no navegador apaga o registro, então mantenha um backup recente. Ainda não há exportação para CSV; ela está planejada."
+    }
+  },
+  "faq": {
+    "items": {
+      "selfhost": {
+        "q": "Preciso rodar um servidor?",
+        "a": "Não. O app é uma página web estática; o navegador faz todo o trabalho. Não há nada para hospedar ou manter."
+      },
+      "browsers": {
+        "q": "Quais navegadores guardam os dados?",
+        "a": "Qualquer navegador moderno: Chrome, Edge, Firefox e Safari, no computador e no celular. Cada um guarda sua própria cópia."
+      },
+      "offline": {
+        "q": "Um controle de tempo local funciona offline?",
+        "a": "Sim. Veja <a href=\"{{@href:offline}}\">o controle de tempo offline</a> para preparar."
+      },
+      "private": {
+        "q": "Local é o mesmo que privado?",
+        "a": "Aqui, sim: nada é enviado, então ninguém mais pode ler. Veja <a href=\"{{@href:private}}\">o controle de tempo privado</a>."
+      }
+    }
+  }
+}

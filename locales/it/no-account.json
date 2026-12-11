@@ -1,0 +1,50 @@
+{
+  "title": "Time tracker senza account — Tap Time Tracker",
+  "description": "Un time tracker gratis senza account né registrazione: niente email, niente password. Aprilo nel browser e inizia in pochi secondi. Non viene caricato nulla.",
+  "heading": "Un time tracker senza account",
+  "answer": "Sì, puoi tracciare il tempo senza registrarti. Tap Time Tracker non ha alcun account: niente email, niente password, niente prova. Apri <strong>taptimetracker.app/app/</strong>, aggiungi qualche attività e tocca quella che inizi. I tuoi dati sono salvati nel browser del tuo dispositivo, quindi non c’è niente in cui accedere.",
+  "sections": {
+    "start": {
+      "q": "Come inizio senza registrarmi?",
+      "howto": "Come iniziare a tracciare il tempo senza account",
+      "steps": {
+        "s1": "Apri <strong>taptimetracker.app/app/</strong> in un browser moderno, su portatile, tablet o telefono.",
+        "s2": "Aggiungi le tue attività in Impostazioni, una alla volta o un intero elenco in una volta.",
+        "s3": "Tocca un’attività per avviarla. Toccane un’altra per cambiare; tocca quella in corso per fermarti."
+      },
+      "p1": "Vuoi dare prima un’occhiata? La <a href=\"{{@app}}?demo\">demo dal vivo</a> si apre su tre settimane di dati di esempio nel suo spazio separato, anche lei senza registrazione."
+    },
+    "why": {
+      "q": "Perché gli altri time tracker vogliono un account?",
+      "p1": "Perché tengono il tuo tempo sui loro server: l’account è la chiave, e serve a sincronizzare i dispositivi, condividere con un team e far pagare un abbonamento. Tap Time Tracker tiene il tuo tempo nel browser, quindi non serve alcuna chiave. In cambio non c’è sincronizzazione automatica; un file di backup sposta i dati quando serve."
+    },
+    "lost": {
+      "q": "Senza account, posso perdere i miei dati?",
+      "p1": "I dati restano finché il browser conserva i dati del sito. Cancellare i dati di navigazione del sito o disinstallare il browser li elimina. Esporta un backup ogni tanto (Impostazioni → Backup → Esporta JSON) e tieni il file al sicuro; importandolo torna tutto, su questo dispositivo o su un altro."
+    },
+    "free": {
+      "q": "Dov’è la fregatura?",
+      "p1": "Nessun muro di registrazione, nessuna prova che scade, nessuna pubblicità. È gratis, e tutto ciò che fa oggi resterà gratis. Il sito conta le visite in modo anonimo, così so che vale la pena mantenerlo, e puoi disattivarlo."
+    }
+  },
+  "faq": {
+    "items": {
+      "email": {
+        "q": "Devo dare un indirizzo email?",
+        "a": "No. Niente chiede email, nome o password, nemmeno per inviare un feedback."
+      },
+      "devices": {
+        "q": "Posso usarlo su due dispositivi senza account?",
+        "a": "Sì, ma ogni browser ha il suo tracker. Esporta un backup su uno e importalo sull’altro per spostare i dati."
+      },
+      "install": {
+        "q": "Devo installare qualcosa?",
+        "a": "No. Funziona nel browser. Puoi aggiungerlo alla schermata Home o al desktop per aprirlo come un’app, sempre senza account."
+      },
+      "private": {
+        "q": "È privato?",
+        "a": "Sì: ciò che tracci non viene mai caricato. Vedi <a href=\"{{@href:private}}\">il time tracker privato</a> per sapere cosa viene salvato e dove."
+      }
+    }
+  }
+}

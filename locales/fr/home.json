@@ -26,7 +26,7 @@
   "focus": {
     "title": "Comment m’aide-t-il à me concentrer ?",
     "p1": "Votre temps est ce que vous avez de plus précieux. Chaque geste est une petite décision : c’est à ceci que je donne mon temps maintenant. Pas à la notification, pas à la boîte de réception, pas à celui qui demande le plus fort, mais à ce que vous avez choisi.",
-    "p2": "Avec une seule chose en cours, vous y restez et vous êtes pleinement présent. Quand quelque chose vous tire ailleurs, changer coûte un geste : vous remarquez le changement au lieu de dériver. Le soir, le résumé montre vos heures de concentration et la part de la journée passée en travail profond.",
+    "p2": "Avec une seule chose en cours, vous y restez et vous êtes pleinement présent. Quand quelque chose vous tire ailleurs, changer coûte un geste : vous remarquez le changement au lieu de dériver. Le soir, le résumé montre <a href=\"{{@href:focus-tracker}}\">vos heures de concentration et la part de la journée passée en travail profond</a>.",
     "label": "Comment le suivi aide à se concentrer",
     "choice": { "title": "Votre décision", "text": "Lancer une activité est un choix que vous faites, pas une chose qu’une appli devine pour vous." },
     "one": { "title": "Une chose à la fois", "text": "Une seule horloge tourne : vous êtes dans une tâche, pas à moitié dans trois." },
@@ -72,7 +72,7 @@
   },
   "privacy": {
     "title": "Qui peut voir ce que j’enregistre ?",
-    "p1": "Personne d’autre que vous. La plupart des outils de suivi demandent un compte, puis envoient chaque minute de votre journée dans leur cloud. Celui-ci n’a nulle part où l’envoyer. Vos sessions vivent dans le stockage de votre navigateur sur cet appareil, et c’est la seule copie.",
+    "p1": "Personne d’autre que vous : c’est un <a href=\"{{@href:private}}\">suivi du temps privé</a>. La plupart des outils de suivi demandent un compte, puis envoient chaque minute de votre journée dans leur cloud. Celui-ci n’a nulle part où l’envoyer. Vos sessions vivent dans le stockage de votre navigateur sur cet appareil, et c’est la seule copie.",
     "p2": "Pas d’inscription, pas de pub, pas de cookies. Suivez le dentiste, l’entretien d’embauche et le long déjeuner sans vous demander qui d’autre peut les voir."
   },
   "vault": {
@@ -124,11 +124,11 @@
     "items": {
       "free": { "q": "Tap Time Tracker est-il gratuit ?", "a": "Oui. Il est gratuit, sans publicité, sans version payante et sans compte. Ouvrez l’app dans n’importe quel navigateur récent et commencez ; la démo en direct permet de l’essayer d’abord sur des données d’exemple." },
       "staysFree": { "q": "Restera-t-il gratuit ?", "a": "Oui. Tout ce qu’il fait aujourd’hui restera gratuit. Si des options payantes arrivent un jour, elles s’ajouteront, sans jamais rendre payant ce qui est gratuit aujourd’hui." },
-      "account": { "q": "Faut-il un compte ?", "a": "Non. Pas d’inscription, pas d’e-mail, pas de mot de passe. Votre suivi vit dans le navigateur où vous l’ouvrez : rien à quoi se connecter, rien à oublier." },
+      "account": { "q": "Faut-il un compte ?", "a": "Non. <a href=\"{{@href:no-account}}\">Pas d’inscription</a>, pas d’e-mail, pas de mot de passe. Votre suivi vit dans le navigateur où vous l’ouvrez : rien à quoi se connecter, rien à oublier." },
       "what": { "q": "Que puis-je suivre avec l’app ?", "a": "Toute activité que vous ajoutez dans les Réglages : réunions, tâches, revues, e-mails, pauses, trajets ou temps d’entraînement. Rangez-les en groupes comme Travail et Maison, étiquetez-les avec vos propres catégories comme travail de fond ou un client, et donnez à chacune un objectif quotidien si vous le souhaitez." },
       "clients": { "q": "Puis-je suivre le temps passé pour des clients ou du travail facturable ?", "a": "Oui, avec les catégories : étiquetez les activités avec un client, un projet ou facturable ou non, et le résumé affiche les heures de chacun sur une journée, une semaine, un mois ou n’importe quelle période. Il compte le temps seulement ; il n’y a ni taux horaire ni facture." },
-      "data": { "q": "Où sont stockées mes données ?", "a": "Dans le stockage propre de votre navigateur (IndexedDB) sur cet appareil, et nulle part ailleurs. Elles ne sont jamais envoyées, pas même à ce site. Elles ne quittent le navigateur que dans un fichier de sauvegarde que vous exportez vous-même." },
-      "offline": { "q": "Fonctionne-t-il hors ligne ?", "a": "Oui. Une fois l’app ouverte, elle démarre sans connexion, et installée sur l’écran d’accueil ou le bureau, elle fonctionne comme n’importe quelle app. Le suivi n’a jamais besoin d’internet, puisque rien n’est envoyé." },
+      "data": { "q": "Où sont stockées mes données ?", "a": "Dans le stockage propre de votre navigateur (IndexedDB) <a href=\"{{@href:local}}\">sur cet appareil</a>, et nulle part ailleurs. Elles ne sont jamais envoyées, pas même à ce site. Elles ne quittent le navigateur que dans un fichier de sauvegarde que vous exportez vous-même." },
+      "offline": { "q": "Fonctionne-t-il hors ligne ?", "a": "Oui. Une fois l’app ouverte, <a href=\"{{@href:offline}}\">elle démarre sans connexion</a>, et installée sur l’écran d’accueil ou le bureau, elle fonctionne comme n’importe quelle app. Le suivi n’a jamais besoin d’internet, puisque rien n’est envoyé." },
       "move": { "q": "Comment transférer mes données sur un autre appareil ?", "a": "Exportez une sauvegarde : dans l’app, ouvrez Réglages → Sauvegarde et touchez Exporter en JSON. Copiez le fichier sur l’autre appareil, ouvrez-y l’app et utilisez Importer un JSON au même endroit. L’import remplace les données de ce profil : exportez-les d’abord s’il en a." },
       "csv": { "q": "Puis-je exporter en CSV ou vers Excel ?", "a": "Pas encore : l’export CSV est prévu dans une prochaine version. Aujourd’hui, l’export est un fichier de sauvegarde JSON (Réglages → Sauvegarde → Exporter en JSON) qui contient tout et s’importe sur n’importe quel appareil, et le résumé affiche les totaux par activité, groupe ou catégorie." },
       "several": { "q": "Deux activités peuvent-elles tourner en même temps ?", "a": "Non, et c’est voulu. Comme avec une pendule d’échecs, lancer une activité arrête l’autre, donc la journée ne dépasse jamais 24 heures. Touchez celle qui tourne pour tout arrêter." },

@@ -1,0 +1,90 @@
+{
+  "title": "aTimeLogger-alternatief in de browser — Tap Time Tracker",
+  "description": "Op zoek naar een alternatief voor aTimeLogger? Tap Time Tracker is een gratis tijdregistratie met één tik in de browser: geen account, geen abonnement.",
+  "heading": "Een alternatief voor aTimeLogger dat in elke browser werkt",
+  "answer": "Vind je het registreren met één tik van aTimeLogger fijn, maar wil je het op elk apparaat, zonder abonnement voor de extra's? Probeer Tap Time Tracker. Het werkt op dezelfde manier, één tik per activiteit, en draait in de browser op een laptop, tablet of telefoon. Het is gratis, heeft geen account nodig en houdt je gegevens op je apparaat.",
+  "them": "aTimeLogger",
+  "table": {
+    "q": "Hoe verhoudt Tap Time Tracker zich tot aTimeLogger?",
+    "a": "De belangrijkste verschillen naast elkaar.",
+    "feature": "Functie",
+    "rows": {
+      "platform": {
+        "feature": "Waar het draait",
+        "us": "Elke moderne browser: laptop, tablet, telefoon, wandscherm; installeerbaar",
+        "them": "Native app voor iPhone en iPad; een web-app bij het abonnement"
+      },
+      "price": {
+        "feature": "Prijs",
+        "us": "Gratis, zonder betaalde versie",
+        "them": "Gratis versie; premiumfuncties en synchronisatie zijn betaald (eenmalig of abonnement)"
+      },
+      "account": {
+        "feature": "Account",
+        "us": "Geen",
+        "them": "Nodig voor synchronisatie tussen apparaten"
+      },
+      "running": {
+        "feature": "Activiteiten tegelijk",
+        "us": "Eén, zoals een schaakklok: de ene starten stopt de andere",
+        "them": "Eén, of meerdere tegelijk als je dat aanzet"
+      },
+      "backdate": {
+        "feature": "Wissel vergeten",
+        "us": "‘Actief sinds 10:40’ haalt de tijd weg bij wat er liep",
+        "them": "Invoer achteraf bewerken"
+      },
+      "categories": {
+        "feature": "Groeperen",
+        "us": "Groepen en eigen categorielijsten, bijv. diep of oppervlakkig werk",
+        "them": "Activiteitengroepen"
+      },
+      "goals": {
+        "feature": "Doelen",
+        "us": "Een dagdoel per activiteit",
+        "them": "Doelen, deels in premium"
+      },
+      "export": {
+        "feature": "Export",
+        "us": "JSON-back-up; CSV gepland",
+        "them": "CSV-rapporten en back-ups"
+      }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "Voor wie is overstappen van aTimeLogger zinvol?",
+      "points": {
+        "devices": "Je houdt net zo vaak tijd bij op de <strong>computer</strong> als op je telefoon, of op een tablet naast je bureau.",
+        "free": "Je wilt alle functies <strong>gratis</strong>, zonder premiumniveau.",
+        "private": "Je wilt <strong>geen account</strong> en geen kopie van je dag in de cloud.",
+        "one": "Je wilt een strikte log met <strong>één activiteit tegelijk</strong>, waarin de dag precies 24 uur telt."
+      }
+    },
+    "stay": {
+      "q": "Wanneer is aTimeLogger de betere keuze?",
+      "p1": "Als je vooral op een iPhone bijhoudt en een native app wilt met Pomodoro, locatieherinneringen en automatische synchronisatie tussen je Apple-apparaten, doet aTimeLogger daar meer. Het heeft ook al CSV-rapporten, die Tap Time Tracker nog niet heeft."
+    },
+    "move": {
+      "q": "Hoe stap ik over?",
+      "p1": "Een import voor aTimeLogger-bestanden is er nog niet. Maak je activiteiten opnieuw aan in Instellingen (plak de hele lijst in één keer, één naam per regel) en begin met bijhouden; bewaar je aTimeLogger-geschiedenis als CSV-export om terug te kijken."
+    }
+  },
+  "faq": {
+    "items": {
+      "same": {
+        "q": "Is Tap Time Tracker een tijdregistratie met één tik zoals aTimeLogger?",
+        "a": "Ja. Elke activiteit is een grote knop: tik om te starten, tik op een andere om te wisselen en tik op de lopende om te stoppen."
+      },
+      "iphone": {
+        "q": "Kan ik het op mijn iPhone gebruiken?",
+        "a": "Ja. Open taptimetracker.app/app/ in Safari en zet het op je beginscherm: het opent als een app en werkt offline."
+      },
+      "sync": {
+        "q": "Synchroniseert het tussen apparaten?",
+        "a": "Nee. Elke browser heeft zijn eigen registratie; gegevens verhuizen met een geëxporteerd back-upbestand. Dat is de prijs van geen account."
+      }
+    }
+  },
+  "sources": "Onderzocht in december 2026 aan de hand van de App Store-pagina's van aTimeLogger. Niets is geïnstalleerd of getest; functies en prijzen veranderen, dus kijk op de pagina van de app zelf."
+}

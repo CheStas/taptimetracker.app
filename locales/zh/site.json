@@ -13,11 +13,33 @@
     "pomodoro": "番茄钟应用",
     "privacy": "隐私",
     "terms": "使用条款",
-    "english": "（英文）"
+    "english": "（英文）",
+    "demo": "在线演示",
+    "focus-tracker": "深度工作记录",
+    "private": "私密的时间记录",
+    "no-account": "免注册的时间记录",
+    "offline": "离线时间记录",
+    "local": "本地时间记录",
+    "atimelogger": "aTimeLogger 替代品",
+    "toggl": "Toggl Track 替代品",
+    "clockify": "Clockify 替代品",
+    "groups": {
+      "site": "Tap Time Tracker",
+      "uses": "记录你的时间",
+      "compare": "对比",
+      "about": "关于"
+    }
   },
   "banner": {
     "text": "本页面提供中文版本。",
     "go": "查看中文版",
     "close": "关闭"
+  },
+  "topic": {
+    "demo": "试用在线演示",
+    "faq": "问题与解答",
+    "related": "更多用法",
+    "compare": "更多对比",
+    "alternatives": "想从某款应用换过来？"
   }
 }

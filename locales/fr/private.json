@@ -1,0 +1,49 @@
+{
+  "title": "Suivi du temps privé, rien n’est envoyé — Tap Time Tracker",
+  "description": "Un suivi du temps privé : sans compte, sans cloud, sans pub, sans cookies. Ce que vous suivez reste dans votre navigateur et n’est jamais envoyé. Gratuit.",
+  "heading": "Un suivi du temps privé : votre journée reste sur votre appareil",
+  "answer": "Tap Time Tracker est privé parce qu’il n’a nulle part où envoyer vos données. Il n’y a ni compte ni serveur qui stocke ce que vous suivez : chaque activité et chaque session vit dans le stockage de votre navigateur, sur votre appareil, et c’est la seule copie. Sans publicité, sans cookies, gratuit.",
+  "sections": {
+    "who": {
+      "q": "Qui peut voir ce que je suis ?",
+      "p1": "Vous seul, sur l’appareil où vous suivez. La plupart des outils de suivi du temps sont des services cloud : vous vous inscrivez, et chaque entrée part sur leurs serveurs, où elle est conservée, sauvegardée et, dans une offre d’équipe, visible par un administrateur. Ici rien n’est envoyé, pas même à ce site.",
+      "p2": "Vous pouvez donc suivre les moments que vous ne mettriez jamais dans un outil de travail : le rendez-vous chez le médecin, l’entretien d’embauche, le long déjeuner ou l’heure sur les réseaux sociaux."
+    },
+    "stored": {
+      "q": "Qu’est-ce qui est stocké, et où ?",
+      "points": {
+        "device": "<strong>Sur votre appareil :</strong> vos activités, sessions, groupes, catégories, profils et réglages, dans le stockage IndexedDB du navigateur.",
+        "nowhere": "<strong>Nulle part ailleurs :</strong> il n’existe aucune base de données à vous sur un serveur, donc rien qui puisse fuiter, être vendu ou remis.",
+        "stats": "<strong>Comptage anonyme des visites :</strong> le site compte les pages vues et l’usage des fonctions sans cookies, jamais ce que vous suivez, et vous pouvez le désactiver. La <a href=\"{{@href:privacy}}\">page confidentialité</a> liste chaque champ."
+      }
+    },
+    "account": {
+      "q": "Pourquoi n’y a-t-il pas de compte ?",
+      "p1": "Un compte sert à garder vos données sur un serveur. Sans serveur, il n’y a rien où se connecter : pas d’e-mail, pas de mot de passe, pas de lien de réinitialisation. Ouvrez l’app et touchez. Pour en savoir plus : <a href=\"{{@href:no-account}}\">un suivi du temps sans compte</a>."
+    },
+    "cost": {
+      "q": "Que me coûte la confidentialité ?",
+      "p1": "Deux choses, honnêtement. Il n’y a pas de synchronisation : chaque navigateur garde son propre suivi ; on passe d’un appareil à l’autre avec un fichier de sauvegarde que vous exportez vous-même. Et si vous effacez les données du site dans le navigateur, le suivi part avec, alors exportez une sauvegarde de temps en temps. Les deux découlent du même choix : la seule copie est la vôtre."
+    }
+  },
+  "faq": {
+    "items": {
+      "employer": {
+        "q": "Mon employeur peut-il voir mon temps ?",
+        "a": "Non. Il n’y a ni équipe, ni administrateur, ni espace partagé, et rien n’atteint un serveur. Si vous devez déclarer des heures, lisez les totaux dans le résumé et ne transmettez que ce que vous voulez."
+      },
+      "ai": {
+        "q": "Mes données servent-elles à entraîner une IA ou à la pub ?",
+        "a": "Non. Vos données ne quittent jamais votre appareil : elles ne peuvent servir à rien d’autre. Le site n’affiche aucune publicité."
+      },
+      "export": {
+        "q": "Puis-je emporter mes données ?",
+        "a": "Oui. Réglages → Sauvegarde → Exporter en JSON enregistre tout dans un fichier que vous gardez. Importez-le dans l’app sur n’importe quel autre appareil."
+      },
+      "open": {
+        "q": "Fonctionne-t-il hors ligne ?",
+        "a": "Oui. Une fois ouverte, l’app démarre sans connexion, car elle n’en a jamais eu besoin pour suivre. Voir <a href=\"{{@href:offline}}\">le suivi du temps hors ligne</a>."
+      }
+    }
+  }
+}

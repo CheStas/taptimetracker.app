@@ -1,0 +1,86 @@
+{
+  "title": "免账号的 Toggl Track 替代品 — Tap Time Tracker",
+  "description": "为自己记录时间的免费 Toggl Track 替代品：每个活动点一下，没有账号，没有云端，可离线使用。数据留在你的设备上。",
+  "heading": "为你自己的时间准备的私密 Toggl Track 替代品",
+  "answer": "如果你用 Toggl Track 只是为了看清自己的一天去了哪里，Tap Time Tracker 是更简单、更私密的替代：每个活动一个大按钮，而不是计时器和项目；没有账号，什么都不上传。如果你要给客户开账单、和团队共享工时或需要各种集成，请继续用 Toggl Track。",
+  "them": "Toggl Track",
+  "table": {
+    "q": "Tap Time Tracker 和 Toggl Track 比起来怎么样？",
+    "a": "Toggl Track 是面向自由职业者和团队的云端时间记录；Tap Time Tracker 是留在你设备上的个人记录工具。",
+    "feature": "功能",
+    "rows": {
+      "built": {
+        "feature": "适合",
+        "us": "看清自己的一天去了哪里",
+        "them": "按项目记录时间的自由职业者和团队"
+      },
+      "account": {
+        "feature": "账号",
+        "us": "无",
+        "them": "必须；时间存储在 Toggl 的服务器上"
+      },
+      "price": {
+        "feature": "价格",
+        "us": "免费，没有付费版",
+        "them": "有限制的免费方案；付费方案按用户每月计费"
+      },
+      "tracking": {
+        "feature": "记录方式",
+        "us": "点一个活动；下一次点按就切换",
+        "them": "带描述、项目和标签启动计时器，或手动添加记录"
+      },
+      "day": {
+        "feature": "整天视图",
+        "us": "每天放在同一个时钟上，空档也算",
+        "them": "记录的时间线和日历视图"
+      },
+      "billing": {
+        "feature": "客户与计费",
+        "us": "用分类区分客户或可计费工作；只计时长，没有费率",
+        "them": "客户、项目、计费费率（付费方案）和客户报告"
+      },
+      "team": {
+        "feature": "团队功能",
+        "us": "无",
+        "them": "工作区、共享报告、管理员角色"
+      },
+      "offline": {
+        "feature": "离线",
+        "us": "完全离线；没有要同步的东西",
+        "them": "桌面和手机应用与云端同步"
+      }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "哪些人更适合用 Tap Time Tracker？",
+      "points": {
+        "personal": "你是为<strong>自己</strong>记录，想看懂自己的一天，而不是为了交工时表。",
+        "fast": "你希望切换只需<strong>点一下</strong>，不用填描述或项目。",
+        "private": "你不想要<strong>账号</strong>，也不想把自己的一天放在别人的服务器上。",
+        "focus": "你想在一整天里看到<a href=\"{{@href:focus-tracker}}\">深度工作与浅层工作</a>的对比。"
+      }
+    },
+    "stay": {
+      "q": "什么时候 Toggl Track 更合适？",
+      "p1": "当工时必须离开你的设备时：给客户开账单、向团队汇报、在多台电脑之间同步，或连接其他工具。Tap Time Tracker 有意不做这些。很多人两个一起用：Toggl Track 记可计费工时，Tap Time Tracker 看整天的样子。"
+    }
+  },
+  "faq": {
+    "items": {
+      "free": {
+        "q": "有免账号的免费 Toggl 替代品吗？",
+        "a": "有。Tap Time Tracker 免费，没有账号，也没有付费版，在任何浏览器中都能运行。"
+      },
+      "import": {
+        "q": "能导入我的 Toggl 历史吗？",
+        "a": "暂时不能。把你的项目重新建成活动（可以在设置里粘贴一张列表），从今天开始记录。"
+      },
+      "pomodoro": {
+        "q": "它有像 Toggl 桌面应用那样的番茄钟吗？",
+        "a": "没有；它正向计时，而不是倒计时。看看<a href=\"{{@href:pomodoro}}\">它和 11 款番茄钟应用的对比</a>。"
+      }
+    }
+  },
+  "sources": "2026 年 12 月根据 Toggl 官网和第三方评测整理。没有安装或测试任何应用；方案和价格会变化，请以 Toggl 的价格页面为准。"
+}

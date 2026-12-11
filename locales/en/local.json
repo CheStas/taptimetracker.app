@@ -1,0 +1,42 @@
+{
+  "title": "Local time tracker: data on your device — Tap Time Tracker",
+  "description": "A local-first time tracker: every session is stored in your browser on your device, with no cloud copy and no server. Back up to a file you own. Free.",
+  "heading": "A local time tracker: no cloud, your data on your device",
+  "answer": "Tap Time Tracker is local-first: the only copy of your data is on your device, in your browser’s IndexedDB storage. There is no cloud copy and no server, and it works the same with or without a connection. You own the backup too: it is a plain JSON file you export and keep yourself.",
+  "sections": {
+    "means": {
+      "q": "What does “local” mean here?",
+      "points": {
+        "storage": "<strong>Stored locally:</strong> activities, sessions, categories and settings live in the browser on this device.",
+        "compute": "<strong>Computed locally:</strong> totals, timelines and the summary are worked out on your device, not on a server.",
+        "file": "<strong>Backed up locally:</strong> a JSON file you export, keep and import wherever you like."
+      }
+    },
+    "why": {
+      "q": "Why keep a time log local?",
+      "p1": "A day’s timeline says a lot about you: when you start, how long you take for lunch, when you see a doctor. Kept locally, it cannot leak in someone else’s breach, be read by an admin or disappear when a service shuts down. It is also fast: every tap is saved on the device at once, with no round trip."
+    },
+    "backup": {
+      "q": "How do I back up a local tracker?",
+      "howto": "How to back up and restore your local tracker",
+      "steps": {
+        "s1": "In the app, open Settings → Backup and tap <strong>Export JSON</strong>.",
+        "s2": "Keep the file where you keep other important files: a USB drive, your own cloud folder, another computer.",
+        "s3": "To restore, or move to another device, open the app there and use <strong>Import JSON</strong> in the same place."
+      },
+      "p1": "Import replaces the open profile’s data, so export from that profile first if it holds anything."
+    },
+    "limits": {
+      "q": "What are the limits?",
+      "p1": "Each browser has its own tracker and there is no automatic sync between devices. Clearing the site’s data in the browser deletes the tracker, so keep a recent backup. There is no CSV export yet; it is planned."
+    }
+  },
+  "faq": {
+    "items": {
+      "selfhost": { "q": "Do I need to run a server?", "a": "No. The app is a static web page; your browser does all the work. There is nothing to host or maintain." },
+      "browsers": { "q": "Which browsers keep the data?", "a": "Any modern browser: Chrome, Edge, Firefox and Safari, on desktop and mobile. Each one keeps its own copy." },
+      "offline": { "q": "Does a local tracker work offline?", "a": "Yes. See <a href=\"{{@href:offline}}\">the offline time tracker</a> for how to set it up." },
+      "private": { "q": "Is local the same as private?", "a": "Here, yes: nothing is uploaded, so nobody else can read it. See <a href=\"{{@href:private}}\">the private time tracker</a>." }
+    }
+  }
+}

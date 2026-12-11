@@ -1,0 +1,41 @@
+{
+  "title": "Offline time tracker, no internet needed — Tap Time Tracker",
+  "description": "A free offline time tracker: once loaded, it opens and tracks without a connection, on a laptop, tablet or phone. No account; nothing to sync.",
+  "heading": "An offline time tracker that never needs the internet",
+  "answer": "Tap Time Tracker works fully offline. Open it while online and your browser keeps a copy; from then on it starts, tracks, edits and shows the summary without a connection. Tracking never used the internet anyway: what you track is stored on your device and is never sent anywhere.",
+  "sections": {
+    "how": {
+      "q": "How do I use it offline?",
+      "howto": "How to set up Tap Time Tracker for offline use",
+      "steps": {
+        "s1": "Open <strong>taptimetracker.app/app/</strong> while you are online, then reload the page once, so your browser saves a copy.",
+        "s2": "Optional: add it to your home screen or desktop (Share → Add to Home Screen on iPhone, Install app in Chrome or Edge).",
+        "s3": "Open it any time from the icon or the same address. It starts without a connection."
+      }
+    },
+    "what": {
+      "q": "What works without a connection?",
+      "p1": "Everything: tapping between activities, fixing a switch you forgot, editing past days, the summary, settings, themes and the backup export. There is no part that waits for a server, because there is no server holding your data."
+    },
+    "sync": {
+      "q": "Is there anything to sync when I’m back online?",
+      "p1": "No. Many trackers have an offline mode that queues entries and uploads them later, which can fail or create duplicates. Here there is no upload at all, so there is no sync to wait for or to go wrong. To move data to another device, export a backup file and import it there."
+    },
+    "where": {
+      "q": "Where is it useful?",
+      "points": {
+        "travel": "<strong>On the road:</strong> flights, trains and places with bad signal.",
+        "wall": "<strong>On a wall screen or tablet</strong> in a workshop, a studio or a lab without Wi-Fi.",
+        "focus": "<strong>With the internet off on purpose</strong>, for a morning of <a href=\"{{@href:focus-tracker}}\">deep work</a>."
+      }
+    }
+  },
+  "faq": {
+    "items": {
+      "first": { "q": "Do I need the internet the first time?", "a": "Yes, to load the app: open it and reload it once while online. After that your browser has a copy and it opens offline." },
+      "updates": { "q": "How does it update?", "a": "Whenever you open it online, it loads the latest version and keeps that copy for offline use. Your data is not touched." },
+      "phone": { "q": "Does it work offline on a phone?", "a": "Yes, in Safari on iPhone and iPad and in Chrome on Android, best added to the home screen." },
+      "local": { "q": "Where is my data while offline?", "a": "In the browser’s storage on your device, the same as online. See <a href=\"{{@href:local}}\">the local time tracker</a>." }
+    }
+  }
+}

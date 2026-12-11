@@ -13,11 +13,33 @@
     "pomodoro": "ポモドーロアプリ",
     "privacy": "プライバシー",
     "terms": "利用規約",
-    "english": "（英語）"
+    "english": "（英語）",
+    "demo": "ライブデモ",
+    "focus-tracker": "ディープワークの記録",
+    "private": "プライベートな時間記録",
+    "no-account": "登録不要の時間記録",
+    "offline": "オフラインの時間記録",
+    "local": "ローカルの時間記録",
+    "atimelogger": "aTimeLogger の代わりに",
+    "toggl": "Toggl Track の代わりに",
+    "clockify": "Clockify の代わりに",
+    "groups": {
+      "site": "Tap Time Tracker",
+      "uses": "時間を記録する",
+      "compare": "比較",
+      "about": "このサイトについて"
+    }
   },
   "banner": {
     "text": "このページは日本語でもご覧いただけます。",
     "go": "日本語で見る",
     "close": "閉じる"
+  },
+  "topic": {
+    "demo": "ライブデモを試す",
+    "faq": "質問と回答",
+    "related": "ほかの使い方",
+    "compare": "ほかの比較",
+    "alternatives": "特定のアプリから乗り換えますか？"
   }
 }

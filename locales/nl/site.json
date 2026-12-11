@@ -13,11 +13,33 @@
     "pomodoro": "Pomodoro-apps",
     "privacy": "Privacy",
     "terms": "Gebruiksvoorwaarden",
-    "english": "(in het Engels)"
+    "english": "(in het Engels)",
+    "demo": "Live demo",
+    "focus-tracker": "Diep werk bijhouden",
+    "private": "Privé tijdregistratie",
+    "no-account": "Tijdregistratie zonder aanmelden",
+    "offline": "Offline tijdregistratie",
+    "local": "Lokale tijdregistratie",
+    "atimelogger": "Alternatief voor aTimeLogger",
+    "toggl": "Alternatief voor Toggl Track",
+    "clockify": "Alternatief voor Clockify",
+    "groups": {
+      "site": "Tap Time Tracker",
+      "uses": "Je tijd bijhouden",
+      "compare": "Vergelijkingen",
+      "about": "Over"
+    }
   },
   "banner": {
     "text": "Deze pagina is ook in het Nederlands beschikbaar.",
     "go": "Lees in het Nederlands",
     "close": "Sluiten"
+  },
+  "topic": {
+    "demo": "Probeer de live demo",
+    "faq": "Vragen en antwoorden",
+    "related": "Meer manieren om het te gebruiken",
+    "compare": "Meer vergelijkingen",
+    "alternatives": "Overstappen van een bepaalde app?"
   }
 }

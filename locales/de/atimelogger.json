@@ -1,0 +1,90 @@
+{
+  "title": "aTimeLogger-Alternative im Browser — Tap Time Tracker",
+  "description": "Eine aTimeLogger-Alternative: Tap Time Tracker ist eine kostenlose Ein-Tipp-Zeiterfassung im Browser. Kein Konto, kein Abo, Daten auf dem Gerät.",
+  "heading": "Eine aTimeLogger-Alternative, die in jedem Browser läuft",
+  "answer": "Wenn dir das Ein-Tipp-Protokoll von aTimeLogger gefällt, du es aber auf jedem Gerät willst, ohne Abo für die Extras, probier Tap Time Tracker. Er funktioniert genauso, ein Tipp pro Tätigkeit, und läuft im Browser auf Laptop, Tablet oder Handy. Er ist kostenlos, braucht kein Konto und behält deine Daten auf deinem Gerät.",
+  "them": "aTimeLogger",
+  "table": {
+    "q": "Wie schneidet Tap Time Tracker gegen aTimeLogger ab?",
+    "a": "Die wichtigsten Unterschiede nebeneinander.",
+    "feature": "Funktion",
+    "rows": {
+      "platform": {
+        "feature": "Wo es läuft",
+        "us": "Jeder aktuelle Browser: Laptop, Tablet, Handy, Wandbildschirm; installierbar",
+        "them": "Native App für iPhone und iPad; eine Web-App mit dem Abo"
+      },
+      "price": {
+        "feature": "Preis",
+        "us": "Kostenlos, ohne Bezahlversion",
+        "them": "Kostenlose Version; Premium-Funktionen und Synchronisierung kosten (einmalig oder im Abo)"
+      },
+      "account": {
+        "feature": "Konto",
+        "us": "Keins",
+        "them": "Nötig für die Synchronisierung zwischen Geräten"
+      },
+      "running": {
+        "feature": "Tätigkeiten gleichzeitig",
+        "us": "Eine, wie bei einer Schachuhr: Eine starten stoppt die andere",
+        "them": "Eine, oder mehrere gleichzeitig, wenn du das einschaltest"
+      },
+      "backdate": {
+        "feature": "Wechsel vergessen",
+        "us": "„Aktiv seit 10:40“ holt die Zeit von dem, was lief",
+        "them": "Einträge nachträglich bearbeiten"
+      },
+      "categories": {
+        "feature": "Gruppierung",
+        "us": "Gruppen und eigene Kategorienlisten, z. B. Deep vs. Shallow Work",
+        "them": "Tätigkeitsgruppen"
+      },
+      "goals": {
+        "feature": "Ziele",
+        "us": "Ein Tagesziel pro Tätigkeit",
+        "them": "Ziele, teils in Premium"
+      },
+      "export": {
+        "feature": "Export",
+        "us": "JSON-Sicherung; CSV ist geplant",
+        "them": "CSV-Berichte und Sicherungen"
+      }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "Für wen lohnt sich der Wechsel von aTimeLogger?",
+      "points": {
+        "devices": "Du erfasst am <strong>Computer</strong> genauso viel wie am Handy, oder auf einem Tablet am Schreibtisch.",
+        "free": "Du willst den vollen Funktionsumfang <strong>kostenlos</strong>, ohne Premium-Stufe.",
+        "private": "Du willst <strong>kein Konto</strong> und keine Cloud-Kopie deines Tages.",
+        "one": "Du willst ein strenges Protokoll mit <strong>einer Tätigkeit zur Zeit</strong>, in dem der Tag genau 24 Stunden ergibt."
+      }
+    },
+    "stay": {
+      "q": "Wann ist aTimeLogger die bessere Wahl?",
+      "p1": "Wenn du vor allem auf dem iPhone erfasst und eine native App mit Pomodoro, Ortserinnerungen und automatischer Synchronisierung zwischen deinen Apple-Geräten willst, kann aTimeLogger dort mehr. Er hat außerdem schon CSV-Berichte, die Tap Time Tracker noch nicht hat."
+    },
+    "move": {
+      "q": "Wie ziehe ich um?",
+      "p1": "Einen Import für aTimeLogger-Dateien gibt es noch nicht. Lege deine Tätigkeiten in den Einstellungen neu an (füge die ganze Liste auf einmal ein, ein Name pro Zeile) und fang an zu erfassen; behalte deinen aTimeLogger-Verlauf als CSV-Export zum Nachschlagen."
+    }
+  },
+  "faq": {
+    "items": {
+      "same": {
+        "q": "Ist Tap Time Tracker eine Ein-Tipp-Zeiterfassung wie aTimeLogger?",
+        "a": "Ja. Jede Tätigkeit ist eine große Taste: Tippe zum Starten, auf eine andere zum Wechseln und auf die laufende zum Stoppen."
+      },
+      "iphone": {
+        "q": "Kann ich es auf meinem iPhone nutzen?",
+        "a": "Ja. Öffne taptimetracker.app/app/ in Safari und füge es zum Home-Bildschirm hinzu: Es öffnet sich wie eine App und funktioniert offline."
+      },
+      "sync": {
+        "q": "Synchronisiert es zwischen Geräten?",
+        "a": "Nein. Jeder Browser hat seinen eigenen Tracker; Daten ziehen mit einer exportierten Sicherungsdatei um. Das ist der Preis dafür, kein Konto zu haben."
+      }
+    }
+  },
+  "sources": "Recherchiert im Dezember 2026 anhand der App-Store-Einträge von aTimeLogger. Nichts wurde installiert oder getestet; Funktionen und Preise ändern sich, prüfe also die Seite der App selbst."
+}

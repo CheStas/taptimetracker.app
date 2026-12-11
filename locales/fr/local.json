@@ -1,0 +1,54 @@
+{
+  "title": "Suivi du temps local, sans cloud — Tap Time Tracker",
+  "description": "Un suivi du temps local d’abord : chaque session est stockée dans le navigateur de votre appareil, sans cloud ni serveur. Sauvegarde dans un fichier à vous.",
+  "heading": "Un suivi du temps local : pas de cloud, vos données sur votre appareil",
+  "answer": "Tap Time Tracker est local d’abord : la seule copie de vos données est sur votre appareil, dans le stockage IndexedDB de votre navigateur. Il n’y a ni copie dans le cloud ni serveur, et il fonctionne pareil avec ou sans connexion. La sauvegarde vous appartient aussi : un simple fichier JSON que vous exportez et conservez vous-même.",
+  "sections": {
+    "means": {
+      "q": "Que veut dire « local » ici ?",
+      "points": {
+        "storage": "<strong>Stocké localement :</strong> activités, sessions, catégories et réglages vivent dans le navigateur de cet appareil.",
+        "compute": "<strong>Calculé localement :</strong> totaux, frises et résumé sont calculés sur votre appareil, pas sur un serveur.",
+        "file": "<strong>Sauvegardé localement :</strong> un fichier JSON que vous exportez, gardez et importez où vous voulez."
+      }
+    },
+    "why": {
+      "q": "Pourquoi garder un journal du temps en local ?",
+      "p1": "La frise d’une journée en dit long sur vous : à quelle heure vous commencez, combien dure votre déjeuner, quand vous voyez un médecin. Gardée en local, elle ne peut pas fuiter dans la faille de quelqu’un d’autre, être lue par un administrateur ou disparaître quand un service ferme. C’est aussi rapide : chaque toucher est enregistré tout de suite sur l’appareil, sans aller-retour."
+    },
+    "backup": {
+      "q": "Comment sauvegarder un suivi local ?",
+      "howto": "Comment sauvegarder et restaurer votre suivi local",
+      "steps": {
+        "s1": "Dans l’app, ouvrez Réglages → Sauvegarde et touchez <strong>Exporter en JSON</strong>.",
+        "s2": "Rangez le fichier là où vous gardez vos fichiers importants : une clé USB, votre propre dossier cloud, un autre ordinateur.",
+        "s3": "Pour restaurer, ou passer à un autre appareil, ouvrez-y l’app et utilisez <strong>Importer un JSON</strong> au même endroit."
+      },
+      "p1": "L’import remplace les données du profil ouvert : exportez d’abord depuis ce profil s’il contient déjà quelque chose."
+    },
+    "limits": {
+      "q": "Quelles sont les limites ?",
+      "p1": "Chaque navigateur a son propre suivi et il n’y a pas de synchronisation automatique entre appareils. Effacer les données du site dans le navigateur supprime le suivi, gardez donc une sauvegarde récente. Il n’y a pas encore d’export CSV ; il est prévu."
+    }
+  },
+  "faq": {
+    "items": {
+      "selfhost": {
+        "q": "Dois-je faire tourner un serveur ?",
+        "a": "Non. L’app est une page web statique ; votre navigateur fait tout le travail. Il n’y a rien à héberger ni à maintenir."
+      },
+      "browsers": {
+        "q": "Quels navigateurs gardent les données ?",
+        "a": "Tout navigateur récent : Chrome, Edge, Firefox et Safari, sur ordinateur et mobile. Chacun garde sa propre copie."
+      },
+      "offline": {
+        "q": "Un suivi local fonctionne-t-il hors ligne ?",
+        "a": "Oui. Voir <a href=\"{{@href:offline}}\">le suivi du temps hors ligne</a> pour le préparer."
+      },
+      "private": {
+        "q": "Local, c’est la même chose que privé ?",
+        "a": "Ici, oui : rien n’est envoyé, donc personne d’autre ne peut le lire. Voir <a href=\"{{@href:private}}\">le suivi du temps privé</a>."
+      }
+    }
+  }
+}

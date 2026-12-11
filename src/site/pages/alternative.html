@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description|attr}}">
+  {{@seo}}
+  {{@ld}}
+  <link rel="icon" href="{{@root}}favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/src/site/site.css">
+  <script type="module" src="/src/site/site.ts"></script>
+</head>
+<body>
+  {{@banner}}
+  {{@header}}
+  <main>
+    <h1>{{heading}}</h1>
+    <p class="lead answer">{{answer}}</p>
+    <div class="actions">
+      <a class="button primary" href="{{@app}}">{{openApp}}</a>
+      <a class="button" href="{{@app}}?demo">{{topic.demo}}</a>
+    </div>
+    <section>
+      <h2>{{table.q}}</h2>
+      <p>{{table.a}}</p>
+      <div class="compare">
+        <table class="versus">
+          <thead>
+            <tr>
+              <th scope="col"><span class="sr">{{table.feature}}</span></th>
+              <th scope="col">{{brand}}</th>
+              <th scope="col">{{them}}</th>
+            </tr>
+          </thead>
+          <tbody>
+        {{@rows}}
+          </tbody>
+        </table>
+      </div>
+    </section>
+    {{@sections}}
+    <section class="faq" id="faq">
+      <h2>{{topic.faq}}</h2>
+      <div class="qa-list">
+        {{@faq}}
+      </div>
+    </section>
+    <nav class="related" aria-label="{{topic.compare|attr}}">
+      <h2>{{topic.compare}}</h2>
+      {{@links:alternatives+compare}}
+    </nav>
+    <p class="fine">{{sources}}</p>
+    {{@updated}}
+  </main>
+  {{@footer}}
+</body>
+</html>

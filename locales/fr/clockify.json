@@ -1,0 +1,86 @@
+{
+  "title": "Alternative à Clockify sans compte — Tap Time Tracker",
+  "description": "Une alternative gratuite à Clockify pour votre propre temps : un toucher par activité, sans compte, sans cloud, hors ligne. Vos données restent chez vous.",
+  "heading": "Une alternative simple à Clockify, sans compte",
+  "answer": "Pour suivre votre propre journée, Tap Time Tracker est une alternative plus légère à Clockify : un bouton par activité au lieu de minuteurs et de feuilles de temps à remplir, sans compte et sans cloud. Clockify reste le meilleur choix pour les équipes, les feuilles de temps et la paie ; Tap Time Tracker est pour une personne qui veut voir où passe son temps.",
+  "them": "Clockify",
+  "table": {
+    "q": "Comment Tap Time Tracker se compare-t-il à Clockify ?",
+    "a": "Clockify est une feuille de temps dans le cloud pour les équipes ; Tap Time Tracker est un suivi personnel qui reste sur votre appareil.",
+    "feature": "Fonction",
+    "rows": {
+      "built": {
+        "feature": "Conçu pour",
+        "us": "Une personne qui veut voir où passe sa journée",
+        "them": "Les équipes : feuilles de temps, projets, présence"
+      },
+      "account": {
+        "feature": "Compte",
+        "us": "Aucun",
+        "them": "Obligatoire ; les données sont stockées dans le cloud de Clockify"
+      },
+      "price": {
+        "feature": "Prix",
+        "us": "Gratuit, sans version payante",
+        "them": "Offre gratuite limitée ; offres payantes par utilisateur et par mois"
+      },
+      "tracking": {
+        "feature": "Comment on suit",
+        "us": "Touchez une activité ; le toucher suivant change",
+        "them": "Minuteur avec description et projet, feuille de temps ou kiosque partagé"
+      },
+      "shared": {
+        "feature": "Écran partagé",
+        "us": "Affichage plein écran pour un écran mural ou une tablette, avec les activités d’une personne",
+        "them": "Kiosque pour plusieurs personnes avec connexion par code PIN (offres payantes)"
+      },
+      "billing": {
+        "feature": "Clients et facturation",
+        "us": "Catégories pour les clients ou le travail facturable ; heures seulement",
+        "them": "Taux facturables, dépenses et factures dans les offres payantes"
+      },
+      "offline": {
+        "feature": "Hors ligne",
+        "us": "Entièrement hors ligne ; rien à synchroniser",
+        "them": "Les apps peuvent suivre hors ligne et synchroniser ensuite"
+      },
+      "privacy": {
+        "feature": "Qui voit votre temps",
+        "us": "Vous seul, sur votre appareil",
+        "them": "Vous et les administrateurs de votre espace de travail"
+      }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "Qui devrait plutôt utiliser Tap Time Tracker ?",
+      "points": {
+        "personal": "Vous suivez votre temps <strong>pour vous</strong>, et feuilles de temps, validations et administrateurs, c’est plus qu’il ne vous faut.",
+        "fast": "Vous changez souvent de tâche et voulez que chaque changement soit <strong>un toucher</strong>.",
+        "private": "Vous ne voulez ni <strong>compte</strong> ni votre journée dans le cloud d’une entreprise.",
+        "day": "Vous voulez la <strong>journée entière</strong> sur une même horloge, réunions et pauses comprises."
+      }
+    },
+    "stay": {
+      "q": "Quand Clockify est-il le meilleur choix ?",
+      "p1": "Quand une équipe doit déclarer ses heures : feuilles de temps, validations, paie, factures, ou un kiosque où beaucoup de gens pointent. Tap Time Tracker n’a aucune fonction d’équipe et n’envoie jamais votre temps nulle part."
+    }
+  },
+  "faq": {
+    "items": {
+      "free": {
+        "q": "Existe-t-il une alternative gratuite à Clockify sans inscription ?",
+        "a": "Oui. Tap Time Tracker est gratuit et sans aucune inscription. Voir <a href=\"{{@href:no-account}}\">le suivi du temps sans compte</a>."
+      },
+      "csv": {
+        "q": "Puis-je exporter une feuille de temps ?",
+        "a": "Pas encore en CSV ; c’est prévu. Aujourd’hui vous pouvez exporter une sauvegarde JSON et lire les totaux par activité ou catégorie dans le résumé."
+      },
+      "team": {
+        "q": "Mon équipe peut-elle l’utiliser ?",
+        "a": "Chacun peut l’utiliser sur son propre appareil, mais il n’y a ni espace partagé ni rapport commun."
+      }
+    }
+  },
+  "sources": "Recherches de décembre 2026 à partir du site et de l’aide de Clockify, ainsi que d’avis indépendants. Rien n’a été installé ni testé ; offres et prix changent, vérifiez donc la page tarifs de Clockify."
+}

@@ -13,11 +13,33 @@
     "pomodoro": "Pomodoro apps",
     "privacy": "Privacy",
     "terms": "Terms of use",
-    "english": "(English)"
+    "english": "(English)",
+    "demo": "Live demo",
+    "focus-tracker": "Deep work tracker",
+    "private": "Private time tracker",
+    "no-account": "No sign-up time tracker",
+    "offline": "Offline time tracker",
+    "local": "Local time tracker",
+    "atimelogger": "aTimeLogger alternative",
+    "toggl": "Toggl Track alternative",
+    "clockify": "Clockify alternative",
+    "groups": {
+      "site": "Tap Time Tracker",
+      "uses": "Track your time",
+      "compare": "Compare",
+      "about": "About"
+    }
   },
   "banner": {
     "text": "This page is available in English.",
     "go": "Switch to English",
     "close": "Close"
+  },
+  "topic": {
+    "demo": "Try the live demo",
+    "faq": "Questions and answers",
+    "related": "More ways to use it",
+    "compare": "More comparisons",
+    "alternatives": "Switching from a specific app?"
   }
 }

@@ -1,0 +1,86 @@
+{
+  "title": "Hesapsız Clockify alternatifi — Tap Time Tracker",
+  "description": "Kendi zamanınız için ücretsiz bir Clockify alternatifi: etkinlik başına bir dokunuş, hesap yok, bulut yok, çevrimdışı çalışır. Verileriniz cihazınızda kalır.",
+  "heading": "Hesap gerektirmeyen basit bir Clockify alternatifi",
+  "answer": "Kendi gününüzü takip etmek için Tap Time Tracker, Clockify’a daha hafif bir alternatiftir: zamanlayıcı ve zaman çizelgesi doldurmak yerine her etkinlik için bir düğmeye dokunursunuz; hesap ve bulut yoktur. Ekipler, zaman çizelgeleri ve bordro için Clockify daha iyi seçim olmaya devam eder; Tap Time Tracker zamanın nereye gittiğini görmek isteyen tek bir kişi içindir.",
+  "them": "Clockify",
+  "table": {
+    "q": "Tap Time Tracker, Clockify ile nasıl karşılaştırılır?",
+    "a": "Clockify ekipler için bulut tabanlı bir zaman çizelgesidir; Tap Time Tracker cihazınızda kalan kişisel bir takip aracıdır.",
+    "feature": "Özellik",
+    "rows": {
+      "built": {
+        "feature": "Kimin için",
+        "us": "Günün nereye gittiğini görmek isteyen tek kişi",
+        "them": "Ekipler: zaman çizelgeleri, projeler, devam takibi"
+      },
+      "account": {
+        "feature": "Hesap",
+        "us": "Yok",
+        "them": "Zorunlu; veriler Clockify’ın bulutunda saklanır"
+      },
+      "price": {
+        "feature": "Fiyat",
+        "us": "Ücretsiz, ücretli sürümü yok",
+        "them": "Sınırlı ücretsiz plan; kullanıcı başına aylık ücretli planlar"
+      },
+      "tracking": {
+        "feature": "Nasıl takip edilir",
+        "us": "Bir etkinliğe dokunun; sonraki dokunuş geçiş yapar",
+        "them": "Açıklama ve projeli zamanlayıcı, zaman çizelgesi ya da ortak kiosk"
+      },
+      "shared": {
+        "feature": "Ortak ekran",
+        "us": "Duvar ekranı ya da tablet için, tek kişinin etkinlikleriyle tam ekran düzen",
+        "them": "PIN ile giriş yapılan, birden çok kişi için kiosk (ücretli planlar)"
+      },
+      "billing": {
+        "feature": "Müşteriler ve faturalama",
+        "us": "Müşteriler ya da faturalanabilir iş için kategoriler; yalnızca saat",
+        "them": "Ücretli planlarda faturalanabilir ücretler, giderler ve faturalar"
+      },
+      "offline": {
+        "feature": "Çevrimdışı",
+        "us": "Tamamen çevrimdışı; senkronize edilecek bir şey yok",
+        "them": "Uygulamalar çevrimdışı takip edip sonra senkronize edebilir"
+      },
+      "privacy": {
+        "feature": "Zamanınızı kim görür",
+        "us": "Yalnızca siz, cihazınızda",
+        "them": "Siz ve çalışma alanınızın yöneticileri"
+      }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "Kimler bunun yerine Tap Time Tracker kullanmalı?",
+      "points": {
+        "personal": "<strong>Kendiniz için</strong> takip ediyorsunuz; zaman çizelgeleri, onaylar ve yöneticiler ihtiyacınızdan fazla.",
+        "fast": "Sık sık geçiş yapıyor ve her geçişin <strong>tek dokunuş</strong> olmasını istiyorsunuz.",
+        "private": "<strong>Hesap</strong> ve gününüzün bir şirketin bulutunda olmasını istemiyorsunuz.",
+        "day": "Toplantılar ve molalar dahil <strong>tüm günü</strong> tek bir saatte görmek istiyorsunuz."
+      }
+    },
+    "stay": {
+      "q": "Clockify ne zaman daha iyi seçim?",
+      "p1": "Bir ekibin saat bildirmesi gerektiğinde: zaman çizelgeleri, onaylar, bordro, faturalar ya da pek çok kişinin giriş-çıkış yaptığı bir kiosk. Tap Time Tracker’ın ekip özellikleri yoktur ve zamanınızı hiçbir yere göndermez."
+    }
+  },
+  "faq": {
+    "items": {
+      "free": {
+        "q": "Kayıt gerektirmeyen ücretsiz bir Clockify alternatifi var mı?",
+        "a": "Evet. Tap Time Tracker ücretsizdir ve hiç kayıt gerektirmez. Bkz. <a href=\"{{@href:no-account}}\">hesapsız zaman takibi</a>."
+      },
+      "csv": {
+        "q": "Zaman çizelgesi dışa aktarabilir miyim?",
+        "a": "CSV olarak henüz değil; planlanıyor. Bugün JSON yedek dışa aktarabilir ve özetten etkinlik ya da kategori başına toplamları okuyabilirsiniz."
+      },
+      "team": {
+        "q": "Ekibim kullanabilir mi?",
+        "a": "Herkes kendi cihazında kullanabilir, ancak ortak bir çalışma alanı ya da birleşik bir rapor yoktur."
+      }
+    }
+  },
+  "sources": "Aralık 2026’da Clockify’ın web sitesi ve yardım sayfalarıyla bağımsız incelemelerden derlendi. Hiçbir şey yüklenmedi ya da test edilmedi; planlar ve fiyatlar değişir, Clockify’ın kendi fiyat sayfasını kontrol edin."
+}

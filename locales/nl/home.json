@@ -26,7 +26,7 @@
   "focus": {
     "title": "Hoe helpt het me focussen?",
     "p1": "Je tijd is het kostbaarste wat je hebt. Elke tik is een kleine beslissing: hier geef ik nu mijn tijd aan. Niet aan de melding, niet aan de inbox, niet aan wie het hardst vraagt, maar aan wat jij hebt gekozen.",
-    "p2": "Met één ding tegelijk blijf je erbij en ben je er helemaal. Trekt iets je weg, dan kost wisselen een tik, dus je merkt de wissel op in plaats van af te dwalen. ’s Avonds laat het overzicht je focusuren zien en hoeveel van de dag diep werk was.",
+    "p2": "Met één ding tegelijk blijf je erbij en ben je er helemaal. Trekt iets je weg, dan kost wisselen een tik, dus je merkt de wissel op in plaats van af te dwalen. ’s Avonds laat het overzicht <a href=\"{{@href:focus-tracker}}\">je focusuren zien en hoeveel van de dag diep werk was</a>.",
     "label": "Hoe bijhouden helpt bij focus",
     "choice": { "title": "Jouw beslissing", "text": "Een activiteit starten is jouw keuze, niet iets wat een app voor je raadt." },
     "one": { "title": "Eén ding tegelijk", "text": "Er loopt maar één klok, dus je zit in één taak, niet half in drie." },
@@ -72,7 +72,7 @@
   },
   "privacy": {
     "title": "Wie kan zien wat ik bijhoud?",
-    "p1": "Niemand behalve jij. De meeste tijdregistratie-apps willen een account en uploaden daarna elke minuut van je dag naar hun cloud. Deze kan het nergens heen sturen. Je sessies staan in de opslag van je browser op dit apparaat, en dat is de enige kopie.",
+    "p1": "Niemand behalve jij: dit is een <a href=\"{{@href:private}}\">privé tijdregistratie</a>. De meeste tijdregistratie-apps willen een account en uploaden daarna elke minuut van je dag naar hun cloud. Deze kan het nergens heen sturen. Je sessies staan in de opslag van je browser op dit apparaat, en dat is de enige kopie.",
     "p2": "Geen aanmelding, geen advertenties, geen cookies. Houd de tandarts, het sollicitatiegesprek en de lange lunch bij zonder je af te vragen wie er nog meekijkt."
   },
   "vault": {
@@ -124,11 +124,11 @@
     "items": {
       "free": { "q": "Is Tap Time Tracker gratis?", "a": "Ja. Het is gratis, zonder advertenties, zonder betaalde versie en zonder account. Open de app in een moderne browser en begin met tikken; met de live demo probeer je hem eerst op voorbeelddata." },
       "staysFree": { "q": "Blijft het gratis?", "a": "Ja. Alles wat het nu doet, blijft gratis. Komen er ooit betaalde extra’s, dan zijn dat toevoegingen, nooit een prijs voor wat nu gratis is." },
-      "account": { "q": "Heb ik een account nodig?", "a": "Nee. Geen registratie, geen e-mail, geen wachtwoord. Je tijdregistratie staat in de browser waarin je hem opent, dus er is niets om in te loggen en niets om te vergeten." },
+      "account": { "q": "Heb ik een account nodig?", "a": "Nee. <a href=\"{{@href:no-account}}\">Geen registratie</a>, geen e-mail, geen wachtwoord. Je tijdregistratie staat in de browser waarin je hem opent, dus er is niets om in te loggen en niets om te vergeten." },
       "what": { "q": "Wat kan ik ermee bijhouden?", "a": "Elke activiteit die je in Instellingen toevoegt: overleg, taken, reviews, e-mail, pauzes, woon-werkverkeer of oefentijd. Verdeel ze in groepen als Werk en Thuis, label ze met je eigen categorieën zoals diep werk of een klant, en geef elke activiteit een dagdoel als je wilt." },
       "clients": { "q": "Kan ik tijd bijhouden voor klanten of declarabel werk?", "a": "Ja, met categorieën: label activiteiten met een klant, een project of declarabel of niet, en het overzicht toont de uren per stuk over een dag, week, maand of elke periode. Het telt alleen tijd; uurtarieven of facturen zijn er niet." },
-      "data": { "q": "Waar worden mijn gegevens opgeslagen?", "a": "In de eigen opslag van je browser (IndexedDB) op dit apparaat, en nergens anders. Ze worden nooit geüpload, ook niet naar deze site. Ze verlaten de browser alleen in een back-upbestand dat je zelf exporteert." },
-      "offline": { "q": "Werkt het offline?", "a": "Ja. Als je de app één keer hebt geopend, start hij ook zonder verbinding, en op je beginscherm of bureaublad geïnstalleerd werkt hij als elke andere app. Bijhouden heeft nooit internet nodig, want er wordt niets verstuurd." },
+      "data": { "q": "Waar worden mijn gegevens opgeslagen?", "a": "In de eigen opslag van je browser (IndexedDB) <a href=\"{{@href:local}}\">op dit apparaat</a>, en nergens anders. Ze worden nooit geüpload, ook niet naar deze site. Ze verlaten de browser alleen in een back-upbestand dat je zelf exporteert." },
+      "offline": { "q": "Werkt het offline?", "a": "Ja. Als je de app één keer hebt geopend, <a href=\"{{@href:offline}}\">start hij ook zonder verbinding</a>, en op je beginscherm of bureaublad geïnstalleerd werkt hij als elke andere app. Bijhouden heeft nooit internet nodig, want er wordt niets verstuurd." },
       "move": { "q": "Hoe zet ik mijn gegevens over naar een ander apparaat?", "a": "Exporteer een back-up: open in de app Instellingen → Back-up en tik op JSON exporteren. Kopieer het bestand naar het andere apparaat, open daar de app en gebruik JSON importeren op dezelfde plek. Importeren vervangt de gegevens van dat profiel, dus exporteer eerst als er al iets in staat." },
       "csv": { "q": "Kan ik exporteren naar CSV of Excel?", "a": "Nog niet: CSV-export staat gepland voor een toekomstige versie. Nu is de export een JSON-back-upbestand (Instellingen → Back-up → JSON exporteren) dat alles bevat en op elk apparaat te importeren is, en het overzicht toont de totalen per activiteit, groep of categorie." },
       "several": { "q": "Kunnen twee activiteiten tegelijk lopen?", "a": "Nee, en dat is met opzet. Net als bij een schaakklok stopt het starten van de ene activiteit de andere, dus de dag telt nooit op tot meer dan 24 uur. Tik op de lopende om helemaal te stoppen." },

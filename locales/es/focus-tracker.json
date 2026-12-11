@@ -1,0 +1,61 @@
+{
+  "title": "Trabajo profundo y horas de concentración — Tap Time Tracker",
+  "description": "Registra el trabajo profundo frente al superficial: un toque por cambio, categorías, un objetivo diario y tus horas por día, semana o mes. Gratis.",
+  "heading": "Registra el trabajo profundo y tus horas de concentración",
+  "answer": "Para registrar el trabajo profundo, crea una actividad para cada tipo de trabajo, etiqueta cada una como <strong>profundo</strong> o <strong>superficial</strong> y toca la que estás haciendo cada vez que cambies. Tap Time Tracker suma tus horas de concentración por día, semana o mes y las muestra junto a las reuniones y el correo que llenaron el resto del día. Es gratis, funciona en el navegador y no necesita cuenta.",
+  "sections": {
+    "setup": {
+      "q": "¿Cómo configuro el registro del trabajo profundo?",
+      "howto": "Cómo registrar el trabajo profundo con Tap Time Tracker",
+      "steps": {
+        "s1": "Abre la app y añade tus actividades en Ajustes, por ejemplo <em>Escribir</em>, <em>Programar</em>, <em>Reuniones</em>, <em>Correo</em> y <em>Descanso</em>.",
+        "s2": "En Ajustes → Categorías, añade una lista de categorías como <em>Concentración</em> con dos categorías, <em>Trabajo profundo</em> y <em>Trabajo superficial</em>, y toca cada actividad para ponerla en una de ellas.",
+        "s3": "Durante el día, toca la actividad que empiezas. Por la tarde abre el Resumen y elige <strong>Agrupar por → Concentración</strong>."
+      },
+      "p1": "Eso es toda la configuración. Las categorías no cambian cómo registras: sigues tocando un botón por cambio y el resumen se encarga de ordenar."
+    },
+    "hours": {
+      "q": "¿Qué cuenta como hora de concentración?",
+      "p1": "Lo que pongas en la categoría de trabajo profundo. La definición de Cal Newport es un buen punto de partida: trabajo cognitivamente exigente, hecho sin distracciones, del tipo difícil de copiar. Escribir, diseñar, programar y estudiar suelen contar; el correo, el chat y las reuniones de seguimiento, no.",
+      "p2": "Como el reloj solo corre en la actividad que elegiste, una hora de concentración aquí es una hora dentro de una actividad de trabajo profundo, no una hora con un temporizador encendido mientras contestabas mensajes."
+    },
+    "target": {
+      "q": "¿Puedo poner un objetivo diario de trabajo profundo?",
+      "p1": "Sí. Cualquier actividad puede tener un <strong>objetivo diario</strong>, como tres horas de Escribir. Su botón muestra cuánto falta y el resumen muestra si lo alcanzaste. Si el trabajo profundo se reparte entre varias actividades, dale a cada una su parte, o usa una sola actividad llamada <em>Trabajo profundo</em> con el objetivo."
+    },
+    "shallow": {
+      "q": "¿Por qué registrar también el trabajo superficial?",
+      "p1": "Registrar solo las sesiones de concentración te dice cuánto trabajo profundo hiciste, no por qué no hubo más. Con todo el día en un mismo reloj ves qué ocupó su lugar:",
+      "points": {
+        "meetings": "<strong>Reuniones</strong> que partieron una mañana en trozos demasiado cortos para empezar nada.",
+        "switches": "<strong>Cambios de contexto</strong>: una fila de bloques cortos en la línea de tiempo donde saltabas de una tarea a otra.",
+        "admin": "<strong>Correo y chat</strong> que pasaron de veinte minutos a dos horas sin que nadie lo decidiera."
+      },
+      "p2": "El resumen pone los días en el mismo reloj, así también ves cuándo ocurren tus horas de concentración y puedes protegerlas."
+    },
+    "pomodoro": {
+      "q": "¿En qué se diferencia de un temporizador Pomodoro o de concentración?",
+      "p1": "Un temporizador de concentración cuenta hacia atrás una sesión y la guarda. Tap Time Tracker cuenta hacia delante y registra todo el día, una actividad cada vez, así que también cuenta el tiempo entre sesiones. No bloquea apps ni webs; combínalo con un bloqueador si lo necesitas. Mira cómo se compara con <a href=\"{{@href:focus}}\">9 apps de concentración</a> y <a href=\"{{@href:pomodoro}}\">11 apps Pomodoro</a>."
+    }
+  },
+  "faq": {
+    "items": {
+      "automatic": {
+        "q": "¿Detecta el trabajo profundo automáticamente?",
+        "a": "No. Eliges la actividad con un toque, así que nada vigila tu pantalla ni adivina por los títulos de las ventanas. Ese momento de elegir forma parte de mantener la concentración, y además cuenta el trabajo lejos de la pantalla, como leer en papel."
+      },
+      "forgot": {
+        "q": "¿Y si olvido cambiar?",
+        "a": "Mantén pulsada la actividad que debía estar en marcha e indica cuándo empezó de verdad, por ejemplo «activa desde las 10:40». El tiempo pasa desde lo que estaba en marcha, así tus horas de concentración siguen siendo correctas."
+      },
+      "week": {
+        "q": "¿Puedo ver las horas de concentración por semana o mes?",
+        "a": "Sí. El Resumen muestra un día, una semana, un mes o cualquier rango, agrupado por actividad o por cualquiera de tus listas de categorías, como trabajo profundo frente a superficial."
+      },
+      "cost": {
+        "q": "¿Es gratis?",
+        "a": "Sí, sin cuenta, sin anuncios y sin versión de pago. Todo lo que registras se queda en tu navegador, en tu dispositivo."
+      }
+    }
+  }
+}
