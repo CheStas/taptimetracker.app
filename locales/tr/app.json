@@ -484,7 +484,23 @@
     "charts": {
       "donut": "Halka",
       "bars": "Çubuklar"
-    }
+    },
+    "trend": "Eğilim",
+    "trendModes": {
+      "daily": "Günlük",
+      "cumulative": "Kümülatif toplam"
+    },
+    "trendDay": "gün boyunca biriken süre",
+    "trendHint": "bir günün değerleri için grafiğin üzerine gelin",
+    "allOf": "Tümü: {name}",
+    "heatmap": "Isı haritası",
+    "heatHint": "her hafta gününde saat başına ortalama süre",
+    "heatLast4": "son 4 hafta",
+    "heatAll": "Tümü",
+    "heatCell": "{day} {from}–{to} · ort. {avg} · toplam {total}",
+    "heatPeak": "en yoğun: {day} {time}",
+    "less": "Az",
+    "more": "Çok"
   },
   "dialogs": {
     "theActivity": "Etkinlik",

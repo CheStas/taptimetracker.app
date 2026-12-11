@@ -484,7 +484,23 @@
     "charts": {
       "donut": "Ring",
       "bars": "Balken"
-    }
+    },
+    "trend": "Verloop",
+    "trendModes": {
+      "daily": "Per dag",
+      "cumulative": "Lopend totaal"
+    },
+    "trendDay": "opgebouwde tijd door de dag heen",
+    "trendHint": "wijs de grafiek aan voor de cijfers van een dag",
+    "allOf": "Alles: {name}",
+    "heatmap": "Heatmap",
+    "heatHint": "gemiddelde tijd per uur per weekdag",
+    "heatLast4": "laatste 4 weken",
+    "heatAll": "Alles",
+    "heatCell": "{day} {from}–{to} · gem. {avg} · totaal {total}",
+    "heatPeak": "drukst: {day} {time}",
+    "less": "Minder",
+    "more": "Meer"
   },
   "dialogs": {
     "theActivity": "De activiteit",

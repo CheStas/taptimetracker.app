@@ -493,7 +493,23 @@
     "charts": {
       "donut": "Anneau",
       "bars": "Barres"
-    }
+    },
+    "trend": "Tendance",
+    "trendModes": {
+      "daily": "Par jour",
+      "cumulative": "Cumul"
+    },
+    "trendDay": "temps cumulé au fil de la journée",
+    "trendHint": "pointez le graphique pour les chiffres d’un jour",
+    "allOf": "Tout : {name}",
+    "heatmap": "Carte de chaleur",
+    "heatHint": "temps moyen par heure, pour chaque jour de la semaine",
+    "heatLast4": "4 dernières semaines",
+    "heatAll": "Tout",
+    "heatCell": "{day} {from}–{to} · moy. {avg} · total {total}",
+    "heatPeak": "le plus chargé : {day} {time}",
+    "less": "Moins",
+    "more": "Plus"
   },
   "dialogs": {
     "theActivity": "L’activité",

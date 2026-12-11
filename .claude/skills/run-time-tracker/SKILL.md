@@ -50,7 +50,7 @@ node .claude/skills/run-time-tracker/driver.mjs do --phone "ss check/phone-first
 | `text <sel>`, `eval <js>` | print innerText / the JSON of a page expression |
 
 Options: `--phone`, `--url <url>` (another server, e.g. `http://localhost:3000/app/`), `--out <dir>`.
-Useful selectors: `.act` (main buttons, `.act.active` running), `.prof` (profile button), `button[aria-label="Summary"|"Settings"|"Reset day"]`,
+Useful selectors: `.act` (main buttons, `.act.active` running), `.prof` (profile button), `header button.home` (the logo: Main from every page), `.trend-card`, `.heat-card`, `button[aria-label="Summary"|"Settings"|"Reset day"]`,
 `button[aria-label^="More"]` (phone), `.modal` / `.modal-confirm` (dialogs), `.period-kinds`, `.group-by`, `.period-label`, `.picker`,
 `button.day-row`, `.share-row.option`, `.blocks.big .block`.
 

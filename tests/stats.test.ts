@@ -102,3 +102,37 @@ test('the per-day axis is 08:00–20:00, widened to full hours; heat is relative
   assert.equal(heat(10 * H, 10 * H), 1);
   assert.ok(Math.abs(heat(30 * M, 0) - (0.18 + 0.82 / 16)) < 1e-9);
 });
+
+test('trend: per-day series by key, running sums, and a day as time so far over the clock', async () => {
+  const { dailySeries, cumulate, intradaySeries, valueAt, hourSteps } = await import('../src/stats.ts');
+  const byDay = splitDays([seg('a', at(26, 9), at(26, 11)), seg('b', at(26, 11), at(26, 12)), seg('a', at(28, 9), at(28, 10))], 0, at(28, 20));
+  const stats = periodStats({ kind: 'custom', from: OCT(26), to: OCT(28) }, byDay, 0);
+  const daily = dailySeries(stats.days, (id) => id);
+  assert.deepEqual(daily.get('a'), [2 * H, 0, H]);
+  assert.deepEqual(daily.get('b'), [H, 0, 0]);
+  assert.deepEqual(cumulate([1, 2, 3]), [1, 3, 6]);
+
+  const { xs, series } = intradaySeries(byDay.get(OCT(26))!, (id) => id);
+  assert.deepEqual(xs, [at(26, 9), at(26, 11), at(26, 12)]);
+  assert.deepEqual(series.get('a'), [0, 2 * H, 2 * H]);
+  assert.deepEqual(series.get('b'), [0, 0, H]);
+  assert.equal(valueAt(xs, series.get('a')!, at(26, 10)), H);
+  assert.equal(valueAt(xs, series.get('b')!, at(26, 13)), H);
+
+  assert.deepEqual(hourSteps(5 * H), [0, 2 * H, 4 * H, 6 * H]);
+  assert.deepEqual(hourSteps(40 * M), [0, 15 * M, 30 * M, 45 * M]);
+});
+
+test('heat map: time by weekday and clock hour, split at full hours, on the tracked day', async () => {
+  const { hourHeat } = await import('../src/stats.ts');
+  // Wed 28: 09:30–11:15. With the reset at 04:00, Thu 29 02:00–03:00 belongs to Wednesday.
+  const byDay = splitDays([seg('a', at(28, 9, 30), at(28, 11, 15)), seg('b', at(29, 2), at(29, 3))], 4, at(30, 12));
+  const stats = periodStats({ kind: 'custom', from: OCT(28), to: OCT(29) }, byDay, 4);
+  const { ms, days } = hourHeat(stats.days);
+  assert.equal(ms[3][9], 30 * M);
+  assert.equal(ms[3][10], H);
+  assert.equal(ms[3][11], 15 * M);
+  assert.equal(ms[3][2], H);
+  assert.deepEqual(days, [0, 0, 0, 1, 1, 0, 0]);
+  assert.equal(hourHeat(stats.days, (id) => id === 'b').ms[3][10], 0);
+});

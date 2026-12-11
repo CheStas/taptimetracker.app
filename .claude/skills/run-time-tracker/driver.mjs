@@ -78,7 +78,7 @@ async function newPage(browser, viewport) {
 // ---------- steps ----------
 
 const SAMPLE = join(tmpdir(), 'time-tracker-sample.json');
-const back = (page) => page.click('header button[aria-label="Back"]');
+const back = (page) => page.click('header button.home'); // the logo: Main from every page
 
 /** Seed through Settings: a second profile "Home", then import the sample into the open profile and name it "Work". */
 async function seed(page) {

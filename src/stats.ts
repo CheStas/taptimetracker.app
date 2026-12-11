@@ -301,3 +301,87 @@ export function heat(total: number, longest: number) {
   if (!total) return 0;
   return 0.18 + 0.82 * Math.min(1, total / Math.max(longest, 8 * HOUR));
 }
+
+// ---------- trend (the Summary's line chart) ----------
+
+/** Per-day totals by key, one value per day of `days` (0 where the key has nothing). */
+export function dailySeries(days: { byActivity: Map<string, number> }[], keyOf: (activityId: string) => string) {
+  const out = new Map<string, number[]>();
+  days.forEach((d, i) => {
+    for (const [id, ms] of d.byActivity) {
+      const k = keyOf(id);
+      const list = out.get(k) ?? out.set(k, new Array<number>(days.length).fill(0)).get(k)!;
+      list[i] += ms;
+    }
+  });
+  return out;
+}
+
+/** Running sums: [1, 2, 3] -> [1, 3, 6]. */
+export function cumulate(xs: number[]) {
+  let sum = 0;
+  return xs.map((x) => (sum += x));
+}
+
+/**
+ * One day's time so far by key, as a line over the clock: every piece start and end is a point (`xs`), and each key's
+ * value there is its tracked time up to that moment. Between two points a value grows linearly or stays flat, so the
+ * points draw the curve exactly.
+ */
+export function intradaySeries(pieces: Piece[], keyOf: (activityId: string) => string) {
+  const xs = [...new Set(pieces.flatMap((p) => [p.start, p.end]))].sort((a, b) => a - b);
+  const series = new Map<string, number[]>();
+  for (const p of pieces) {
+    const k = keyOf(p.activityId);
+    const list = series.get(k) ?? series.set(k, new Array<number>(xs.length).fill(0)).get(k)!;
+    xs.forEach((x, i) => (list[i] += Math.min(Math.max(x - p.start, 0), p.end - p.start)));
+  }
+  return { xs, series };
+}
+
+/** A line's value at x, between its points (xs ascending); flat before the first and after the last. */
+export function valueAt(xs: number[], ys: number[], x: number) {
+  if (!xs.length) return 0;
+  if (x <= xs[0]) return ys[0];
+  for (let i = 1; i < xs.length; i++) {
+    if (x <= xs[i]) return ys[i - 1] + ((ys[i] - ys[i - 1]) * (x - xs[i - 1])) / (xs[i] - xs[i - 1] || 1);
+  }
+  return ys[ys.length - 1];
+}
+
+/** Gridlines for a value axis of hours: a round step (15 min … days) giving at most `max` lines above zero. */
+export function hourSteps(top: number, max = 4) {
+  const steps = [0.25, 0.5, 1, 2, 3, 4, 6, 8, 12, 24, 48, 72, 120, 240, 480, 1000].map((h) => h * HOUR);
+  const step = steps.find((s) => Math.ceil(top / s) <= max) ?? Math.ceil(top / max / HOUR) * HOUR;
+  const n = Math.max(1, Math.ceil(top / step));
+  return Array.from({ length: n + 1 }, (_, i) => i * step);
+}
+
+// ---------- heat map: weekday × hour ----------
+
+/**
+ * Tracked time by weekday and clock hour: ms[weekday][hour] (weekday 0 = Sunday, of the tracked day, so a session after
+ * midnight but before the reset hour counts for the day it belongs to). `days[w]`: how many of the days are weekday w,
+ * to average by. Only pieces whose activity `keep` accepts.
+ */
+export function hourHeat(days: DayStats[], keep: (activityId: string) => boolean = () => true) {
+  const ms = Array.from({ length: 7 }, () => new Array<number>(24).fill(0));
+  const count = new Array<number>(7).fill(0);
+  for (const d of days) {
+    const w = weekday(d.day);
+    count[w]++;
+    for (const p of d.pieces) {
+      if (!keep(p.activityId)) continue;
+      for (let at = p.start; at < p.end;) {
+        const t = new Date(at);
+        // The next local full hour; a repeated DST hour can make that not later, so then one hour on.
+        let next = new Date(t.getFullYear(), t.getMonth(), t.getDate(), t.getHours() + 1).getTime();
+        if (next <= at) next = at + HOUR;
+        const stop = Math.min(p.end, next);
+        ms[w][t.getHours()] += stop - at;
+        at = stop;
+      }
+    }
+  }
+  return { ms, days: count };
+}
