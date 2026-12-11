@@ -5,6 +5,7 @@
 Key facts:
 
 - Works like a chess clock: tapping an activity starts it and stops the one that was running; only one runs at a time. Tapping the running one stops tracking.
+- Built for focus: each tap is a deliberate choice of what to spend time on, so the day shows focus hours, deep vs. shallow work and how often you switch context. It is manual by design, not automatic tracking: nothing watches your screen. It is not meant to be used every day forever; tracking a day or a week now and then is enough to learn from.
 - Forgotten switches are fixed afterwards: hold an activity and set when it really started ("active since 10:40"); the time moves over from whatever was running.
 - Privacy: no sign-up, no ads, no cookies. Everything is stored in the browser's own storage (IndexedDB) on the device and is never uploaded. The site counts visits anonymously (Umami, no cookies), never what is tracked, and that can be turned off.
 - What can be tracked: any activity the user adds in Settings (one name or a whole list at once), each with a color and an optional daily target. Activities can be sorted into groups (e.g. Work and Home, switched on and off), tagged with the user's own categories (e.g. deep vs. shallow work, a client), and hidden for the day.
@@ -20,6 +21,8 @@ Key facts:
 - [The app](https://taptimetracker.app/app/): the tracker itself
 - [Live demo](https://taptimetracker.app/app/?demo): the app on three weeks of sample data, in a sandbox
 - [Similar apps](https://taptimetracker.app/similar/): a ranked comparison of 13 similar time trackers and how they differ
+- [Focus apps](https://taptimetracker.app/focus-apps/): how 9 focus apps (Track Focus, Session, Rize, RescueTime, Forest, Opal, Freedom, Focusmate, deep-work timers) compare
+- [Pomodoro apps](https://taptimetracker.app/pomodoro-apps/): how 11 Pomodoro apps (TickTick, Pomodor, Flowtime timers, Toggl Track, Be Focused, Focus To-Do, Pomofocus and more) compare
 - [Privacy](https://taptimetracker.app/privacy/): what is stored where, and the anonymous usage stats
 - [Terms of use](https://taptimetracker.app/terms/)
 

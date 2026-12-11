@@ -12,7 +12,7 @@
   },
   "hero": {
     "title": "Wisse, wo dein Tag wirklich geblieben ist",
-    "lead": "Tap Time Tracker ist eine kostenlose Zeiterfassung mit einem Tipp: ein großer Knopf für alles, was du tust. Tippe, wenn du wechselst. Am Abend siehst du die Meetings, die Reviews und die „kurzen Fragen“ Stunde für Stunde – ohne einen einzigen Stundenzettel auszufüllen. Und es bleibt deins: kein Konto, und nichts, was du erfasst, verlässt jemals dein Gerät.",
+    "lead": "Tap Time Tracker ist eine kostenlose Zeiterfassung mit einem Tipp, die dir beim Fokussieren hilft: ein großer Knopf für alles, was du tust. Tippe, wenn du wechselst, und die Uhr folgt deiner Aufmerksamkeit. Abends siehst du deine Fokusstunden und Deep Work neben den Meetings, den Reviews und den „kurzen Fragen“, Stunde für Stunde, ohne einen einzigen Stundenzettel auszufüllen. Und alles bleibt deins: kein Konto, und nichts, was du erfasst, verlässt dein Gerät.",
     "demo": "Live-Demo ausprobieren",
     "fine": "Die Demo läuft mit drei Wochen Beispieldaten in einer eigenen Sandbox. Nichts, was du dort tust, berührt deine echte Erfassung. Kostenlos.",
     "imageAlt": "Wechsel zwischen Tätigkeiten: die laufende Kachel leuchtet auf und die heutige Zeitleiste wächst unten mit"
@@ -22,6 +22,31 @@
     "p1": "Es funktioniert wie eine Schachuhr. Tippe auf Meeting und die Uhr läuft für Meeting; tippe auf Aufgabe und sie springt weiter. Es läuft immer nur eins, also wird nichts doppelt gezählt und nichts fällt durchs Raster.",
     "p2": "Die Knöpfe sind groß genug, um sie ohne Hinsehen zu treffen – auf dem Laptop, auf einem Tablet am Schreibtisch oder auf einem Touchscreen an der Wand.",
     "imageAlt": "Der Hauptbildschirm im dunklen Theme Graphite: eine Kachel pro Tätigkeit mit der heutigen Zeit, die laufende hervorgehoben"
+  },
+  "focus": {
+    "title": "Wie hilft es mir, fokussiert zu bleiben?",
+    "p1": "Deine Zeit ist das Wertvollste, was du hast. Jeder Tipp ist eine kleine Entscheidung: Dem gebe ich jetzt meine Zeit. Nicht der Benachrichtigung, nicht dem Posteingang, nicht dem, der am lautesten fragt, sondern dem, was du gewählt hast.",
+    "p2": "Wenn immer nur eins läuft, bleibst du dabei und bist ganz da. Zieht dich etwas weg, kostet der Wechsel einen Tipp, also merkst du ihn, statt abzudriften. Abends zeigt die Übersicht deine Fokusstunden und wie viel vom Tag Deep Work war.",
+    "label": "Wie die Erfassung beim Fokussieren hilft",
+    "choice": { "title": "Deine Entscheidung", "text": "Eine Tätigkeit zu starten ist deine Wahl, nicht etwas, das eine App für dich errät." },
+    "one": { "title": "Eins nach dem anderen", "text": "Nur eine Uhr läuft, also bist du in einer Aufgabe und nicht halb in dreien." },
+    "deep": { "title": "Deep-Work-Stunden", "text": "Markiere Tätigkeiten als Deep oder Shallow Work und sieh deine Fokusstunden pro Tag, Woche oder Monat." },
+    "switches": { "title": "Jeder Wechsel ist sichtbar", "text": "Ein zerstreuter Vormittag erscheint auf der Zeitleiste als Reihe kurzer Blöcke." }
+  },
+  "manual": {
+    "title": "Ist das eine automatische Zeiterfassung?",
+    "p1": "Nein, und das ist Absicht. Automatische Zeiterfassungen beobachten deine Apps und Websites und raten, was du getan hast. Hier wählst <strong>du</strong> die Tätigkeit: deinen <strong>Fokus</strong>, deine Entscheidung, daran zu arbeiten. Genau dieser Moment der Wahl ist der Punkt.",
+    "p2": "Weil jeder Wechsel von dir kommt, zeigt die Zeitleiste, wie du wirklich zwischen Aufgaben wechselst: wie oft du den Kontext wechselst, wie lange du im <strong>Fokus</strong> bleibst, bevor etwas dazwischenkommt, und welche Stunden ruhig bleiben.",
+    "label": "Warum von Hand erfassen",
+    "choose": { "title": "Du wählst", "text": "Keine App, die deinen Bildschirm beobachtet, und keine Vermutungen, die du später korrigieren musst." },
+    "away": { "title": "Auch abseits vom Bildschirm", "text": "Meetings, Anrufe, eine Runde am Whiteboard oder ein Buch zählen wie alles andere." },
+    "context": { "title": "Sieh, wie du wechselst", "text": "Kurze Blöcke und häufige Wechsel zeigen, wo Kontextwechsel den Tag auffressen." },
+    "nothing": { "title": "Nichts wird gesammelt", "text": "Keine Bildschirmaufnahmen, keine Fenstertitel: nur deine Tipps, gespeichert auf deinem Gerät." }
+  },
+  "everyday": {
+    "title": "Sollte ich jeden Tag erfassen?",
+    "p1": "Du kannst, musst aber nicht. Erfasse einen Tag oder eine Woche, sieh dir das Ergebnis an und achte darauf, wie es sich angefühlt hat. Nimm mit, was du gelernt hast, ändere deine Arbeitsweise und hör auf.",
+    "p2": "Komm zurück, wenn du es brauchst: wenn sich die Tage zerstreut anfühlen, wenn du eine neue Routine ausprobierst und den Unterschied sehen willst, oder einfach zur Kontrolle. Dein Verlauf wartet auf dem Gerät auf das nächste Mal."
   },
   "backdate": {
     "title": "Wechsel vergessen? Wie korrigiere ich das?",
@@ -116,6 +141,8 @@
     "title": "Gib ihm einen Tag.",
     "lead": "Erfasse morgen alles vom ersten Kaffee bis zur letzten Nachricht und sieh dir abends die Zeitleiste an. Die meisten sind überrascht.",
     "demo": "Erst die Demo ausprobieren",
-    "compare": "Im Vergleich: 13 ähnliche Zeiterfassungen"
+    "compare": "Im Vergleich: 13 ähnliche Zeiterfassungen",
+    "focus": "Im Vergleich: 9 Fokus-Apps",
+    "pomodoro": "Im Vergleich: 11 Pomodoro-Apps"
   }
 }

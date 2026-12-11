@@ -12,7 +12,7 @@
   },
   "hero": {
     "title": "Know where your day actually went",
-    "lead": "Tap Time Tracker is a free one-tap time tracker: one big button for each thing you do. Tap when you switch. By evening you see the meetings, the reviews and the “quick questions” laid out hour by hour, without filling in a single timesheet. And it stays yours: no account, and nothing you track ever leaves your device.",
+    "lead": "Tap Time Tracker is a free one-tap time tracker that helps you focus: one big button for each thing you do. Tap when you switch, and the clock follows your attention. By evening you see your focus hours and deep work next to the meetings, the reviews and the “quick questions”, laid out hour by hour, without filling in a single timesheet. And it stays yours: no account, and nothing you track ever leaves your device.",
     "demo": "Try the live demo",
     "fine": "The demo runs on three weeks of sample data in its own sandbox. Nothing you do there touches your real tracker. Free.",
     "imageAlt": "Tapping between activities: the running tile lights up and today’s timeline grows along the bottom"
@@ -22,6 +22,31 @@
     "p1": "It works like a chess clock. Tap Meeting and the clock moves to Meeting; tap Task and it moves on. Only one thing runs at a time, so nothing gets counted twice and nothing slips through the cracks.",
     "p2": "The buttons are big enough to hit without looking, on a laptop, a tablet by the desk or a touchscreen on the wall.",
     "imageAlt": "The main screen in the dark Graphite theme: one tile per activity with today’s time, the running one highlighted"
+  },
+  "focus": {
+    "title": "How does it help me focus?",
+    "p1": "Your time is the most expensive thing you have. Every tap is a small decision: this is what I give my time to now. Not the notification, not the inbox, not whoever asks loudest, but the thing you chose.",
+    "p2": "With one thing running at a time, you stay with it and are present in it. When something pulls you away, switching takes a tap, so you notice the switch instead of drifting. In the evening the summary shows your focus hours and how much of the day was deep work.",
+    "label": "How tracking helps you focus",
+    "choice": { "title": "Your decision", "text": "Starting an activity is a choice you make, not something an app guesses for you." },
+    "one": { "title": "One thing at a time", "text": "Only one clock runs, so you are in one task, not half in three." },
+    "deep": { "title": "Deep work hours", "text": "Tag activities as deep or shallow work and see your focus hours per day, week or month." },
+    "switches": { "title": "Every switch shows", "text": "A scattered morning shows up on the timeline as a row of short blocks." }
+  },
+  "manual": {
+    "title": "Is it an automatic time tracker?",
+    "p1": "No, and that is by design. Automatic trackers watch your apps and websites and guess what you were doing. Here <strong>you</strong> choose the activity: your <strong>focus</strong>, your decision to work on it. That moment of choosing is the point.",
+    "p2": "Because each switch is yours, the timeline shows how you really move between tasks: how often you switch context, how long you stay in <strong>focus</strong> before something breaks in, and which hours stay calm.",
+    "label": "Why manual tracking",
+    "choose": { "title": "You choose", "text": "No app watching your screen, and no guesses to correct later." },
+    "away": { "title": "Away from the screen too", "text": "Meetings, calls, a whiteboard session or a book count like anything else." },
+    "context": { "title": "See how you switch", "text": "Short blocks and frequent switches show where context switching eats the day." },
+    "nothing": { "title": "Nothing collected", "text": "No screen recording and no window titles: only the taps you make, kept on your device." }
+  },
+  "everyday": {
+    "title": "Should I track every day?",
+    "p1": "You can, but you don’t have to. Track one day or one week, look at the result and notice how you felt. Take what you learned, change how you work, and stop.",
+    "p2": "Come back when you need it: when the days feel scattered, when you try a new routine and want to see the difference, or just to check in. Your history waits on the device for next time."
   },
   "backdate": {
     "title": "Forgot to switch? How do I fix it?",
@@ -116,6 +141,8 @@
     "title": "Give it one day.",
     "lead": "Track tomorrow from the first coffee to the last message and look at the timeline in the evening. Most people are surprised.",
     "demo": "Try the demo first",
-    "compare": "How it compares with 13 similar time trackers"
+    "compare": "How it compares with 13 similar time trackers",
+    "focus": "How it compares with 9 focus apps",
+    "pomodoro": "How it compares with 11 Pomodoro apps"
   }
 }

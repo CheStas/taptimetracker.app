@@ -1,0 +1,81 @@
+{
+  "title": "9 款专注应用对比 — Tap Time Tracker",
+  "description": "Track Focus、Session、Rize、RescueTime、Forest、Opal、Freedom、Focusmate 和深度工作计时器，按与 Tap Time Tracker 的相似程度排序。",
+  "heading": "专注应用对比",
+  "intro": "专注应用帮助你开始深度工作、远离干扰，并看到自己获得了多少专注时长。Tap Time Tracker 从另一面回答同一个问题：它记录<strong>一整天</strong>，一次一项活动，而“深度／浅层工作”这样的分类会显示其中有多少是专注。以下应用按记录内容<strong>从最相似到最不相似</strong>排列。",
+  "best": {
+    "q": "哪款专注应用最像 Tap Time Tracker？",
+    "a": "iPhone 和 iPad 上的 Track Focus：按分类记录的专注时段、每日深度专注目标、可事后补记忘了开始的时段，数据保存在设备上。Session（Apple）和深度工作计时器也很接近。它们都只记录专注时段，不记录一天中的其余时间，而且都不能在浏览器中运行。"
+  },
+  "different": {
+    "q": "Tap Time Tracker 能做而它们做不到的是什么？"
+  },
+  "takeaway": {
+    "lead": "<strong>简而言之：</strong>没有一款同时具备以下全部：",
+    "day": "整天都在一个时钟上：专注、会议、邮件和休息，而不只是专注时段",
+    "switch": "一点即可切换，无需开始、命名或结束一个时段",
+    "backdate": "“从……开始”的补记功能，会从正在进行的活动中扣除这段时间",
+    "web": "免费网页，可离线使用，无需账号，不上传任何内容"
+  },
+  "theirs": {
+    "q": "专注应用能做而 Tap Time Tracker 做不到的是什么？",
+    "a": "Tap Time Tracker 不会<strong>屏蔽</strong>应用或网站，它正向计时而不是倒计时，也不会发送提醒或时段结束的提示。如果你需要在手机上强制锁定，可以搭配 Opal 或 Freedom 这样的屏蔽工具；如果你想看看专注都去了哪里，Tap Time Tracker 的汇总会按你自己的分类整理一天。"
+  },
+  "compare": {
+    "q": "这 9 款应用对比如何？",
+    "a": "每一行显示应用运行的平台、与 Tap Time Tracker 的共同点以及不同之处。"
+  },
+  "rank": "#",
+  "app": "应用",
+  "platform": "平台",
+  "similar": "相似之处",
+  "differences": "主要区别",
+  "tools": {
+    "t1": {
+      "platform": "iPhone、iPad；免费 + 订阅",
+      "similar": "开始和停止专注时段，每个时段带有一个<strong>分类</strong>和简短的意图；<strong>每日深度专注目标</strong>；忘记开始的时段可以<strong>事后补记</strong>。按日、周、月、年的统计显示主要分类。本地备份，不收集数据。",
+      "differences": "只记录专注时段；不能在活动之间切换；仅限 Apple"
+    },
+    "t2": {
+      "platform": "Mac、iPhone、iPad；免费 + 订阅",
+      "similar": "每个时段都从一个<strong>意图</strong>和一个<strong>分类</strong>开始；统计显示专注时间的去向；Mac 菜单栏计时器。",
+      "differences": "倒计时时段；在 Mac 上屏蔽网站和应用；完整功能需订阅"
+    },
+    "t3": {
+      "platform": "iPhone、Mac；免费 + 订阅",
+      "similar": "<a href=\"https://apps.apple.com/app/id6758516296\">Deep Work: Focus &amp; Flow</a> 将时间分为<strong>深度工作和浅层工作</strong>，并显示每周的深度时长；<a href=\"https://apps.apple.com/app/id6759097605\">Deep Focus</a> 设定<strong>每日目标</strong>并显示热力图。与这里把活动标记为深度或浅层的思路相同。",
+      "differences": "预设的专注时段；之外的时间不记录；仅限 Apple"
+    },
+    "t4": {
+      "platform": "Mac、Windows；订阅",
+      "similar": "记录<strong>整个工作日</strong>并按分类和项目整理，提供专注评分和时段计时器（<a href=\"https://thebusinessdive.com/rize-review\">评测</a>）。",
+      "differences": "自动：监视你使用的应用和网站；只记录电脑时间；需要账号和订阅"
+    },
+    "t5": {
+      "platform": "Windows、Mac、手机；免费 + 高级版",
+      "similar": "把一天的时间归入<strong>分类</strong>并设定每日目标；高级版提供 Focus Sessions（<a href=\"https://help.rescuetime.com/article/387-rescuetime-plans\">方案</a>）。",
+      "differences": "自动记录应用和网站；云端账号；会议或离开屏幕的工作需要手动录入"
+    },
+    "t6": {
+      "platform": "iPhone（付费）、Android（免费 + 应用内购买）、浏览器扩展",
+      "similar": "每个时段可加<strong>标签</strong>和备注，按日和周显示每个标签的时长，以及过往时段的时间轴。",
+      "differences": "一棵不能离开的倒计时树；目的是让你远离手机"
+    },
+    "t7": {
+      "platform": "iPhone、Android；订阅",
+      "similar": "专注时段配有显示专注与分心时间的 <strong>Focus Score</strong> 和每周报告。",
+      "differences": "屏幕使用时间屏蔽工具：衡量的是手机使用情况，而不是你做了什么工作"
+    },
+    "t8": {
+      "platform": "Windows、Mac、iOS、Android、Chrome；订阅",
+      "similar": "在所有设备上同时运行的预约式<strong>重复专注时段</strong>。",
+      "differences": "只是屏蔽工具，没有时间记录或按任务的汇总；需要账号和订阅"
+    },
+    "t9": {
+      "platform": "网页（视频通话）；每周 3 次免费 + 付费",
+      "similar": "<strong>陪伴式专注</strong>：与伙伴预约 25、50 或 75 分钟的视频时段，并说出你要做的事；时段数量体现你的专注习惯。",
+      "differences": "需要摄像头、伙伴和账号；记录的是时段，而不是你的一天去了哪里"
+    }
+  },
+  "sources": "调研于 2026 年 12 月。描述来自各应用的商店页面或官网，以及第三方评测；未安装或测试任何应用。价格和功能会变化，请以各应用自己的页面为准。"
+}

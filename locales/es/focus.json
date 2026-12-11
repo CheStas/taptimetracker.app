@@ -1,0 +1,81 @@
+{
+  "title": "9 apps de concentración comparadas — Tap Time Tracker",
+  "description": "Track Focus, Session, Rize, RescueTime, Forest, Opal, Freedom, Focusmate y temporizadores de trabajo profundo, según cuánto se parecen a Tap Time Tracker.",
+  "heading": "Apps de concentración comparadas",
+  "intro": "Las apps de concentración te ayudan a empezar el trabajo profundo, mantener lejos las distracciones y ver cuántas horas de concentración lograste. Tap Time Tracker aborda la misma pregunta desde el otro lado: registra <strong>el día entero</strong>, una actividad a la vez, y una categoría como trabajo profundo o superficial muestra cuánto fue concentración. Estas apps están ordenadas <strong>de más a menos parecida</strong> en lo que registran.",
+  "best": {
+    "q": "¿Qué app de concentración se parece más a Tap Time Tracker?",
+    "a": "Track Focus, en iPhone y iPad: sesiones por categoría, un objetivo diario de concentración profunda, sesiones olvidadas que se añaden después y datos guardados en el dispositivo. Session (Apple) y los temporizadores de trabajo profundo también se acercan. Todas registran solo sesiones de concentración, no el resto del día, y ninguna funciona en el navegador."
+  },
+  "different": {
+    "q": "¿Qué hace Tap Time Tracker que ellas no?"
+  },
+  "takeaway": {
+    "lead": "<strong>En resumen:</strong> ninguna combina todo lo siguiente:",
+    "day": "el día entero en un solo reloj: concentración, reuniones, correo y descansos, no solo los bloques de concentración",
+    "switch": "un toque para cambiar, sin sesión que iniciar, nombrar o terminar",
+    "backdate": "un «activa desde…» retroactivo que quita ese tiempo a lo que estaba en marcha",
+    "web": "una página web gratuita que funciona sin conexión, sin cuenta y sin subir nada"
+  },
+  "theirs": {
+    "q": "¿Qué hacen las apps de concentración que Tap Time Tracker no?",
+    "a": "Tap Time Tracker no <strong>bloquea</strong> apps ni webs, cuenta hacia arriba en vez de hacia abajo y no envía recordatorios ni avisos al final de una sesión. Si necesitas un bloqueo firme en el móvil, combínalo con un bloqueador como Opal o Freedom; si quieres ver adónde fue tu concentración, el resumen de Tap Time Tracker agrupa el día por tus propias categorías."
+  },
+  "compare": {
+    "q": "¿Cómo se comparan las 9 apps?",
+    "a": "Cada fila muestra dónde funciona la app, qué comparte con Tap Time Tracker y en qué se diferencia."
+  },
+  "rank": "#",
+  "app": "App",
+  "platform": "Plataforma",
+  "similar": "En qué se parece",
+  "differences": "Principales diferencias",
+  "tools": {
+    "t1": {
+      "platform": "iPhone, iPad; gratis + suscripción",
+      "similar": "Inicia y detén sesiones de concentración, cada una con una <strong>categoría</strong> y una breve intención; un <strong>objetivo diario de concentración profunda</strong>; una sesión que olvidaste iniciar se puede <strong>añadir después</strong>. Estadísticas por día, semana, mes y año con las categorías principales. Copias locales, sin recopilar datos.",
+      "differences": "Solo registra sesiones de concentración; no se cambia entre actividades; solo Apple"
+    },
+    "t2": {
+      "platform": "Mac, iPhone, iPad; gratis + suscripción",
+      "similar": "Cada sesión empieza con una <strong>intención</strong> y una <strong>categoría</strong>; las estadísticas muestran adónde fue el tiempo de concentración; temporizador en la barra de menús del Mac.",
+      "differences": "Sesiones con cuenta atrás; bloquea webs y apps en el Mac; suscripción para todas las funciones"
+    },
+    "t3": {
+      "platform": "iPhone, Mac; gratis + suscripción",
+      "similar": "<a href=\"https://apps.apple.com/app/id6758516296\">Deep Work: Focus &amp; Flow</a> divide el tiempo en <strong>trabajo profundo y superficial</strong> y muestra las horas profundas de la semana; <a href=\"https://apps.apple.com/app/id6759097605\">Deep Focus</a> fija un <strong>objetivo diario</strong> y muestra un mapa de calor. La misma idea que etiquetar aquí las actividades como profundas o superficiales.",
+      "differences": "Bloques de concentración predefinidos; el resto del día no se registra; solo Apple"
+    },
+    "t4": {
+      "platform": "Mac, Windows; suscripción",
+      "similar": "Registra <strong>toda la jornada</strong> y la reparte en categorías y proyectos, con una puntuación de concentración y un temporizador de sesiones (<a href=\"https://thebusinessdive.com/rize-review\">reseña</a>).",
+      "differences": "Automático: observa qué apps y webs usas; solo tiempo de ordenador; cuenta y suscripción"
+    },
+    "t5": {
+      "platform": "Windows, Mac, móviles; gratis + premium",
+      "similar": "Reparte el tiempo del día en <strong>categorías</strong> con objetivos diarios; Focus Sessions en premium (<a href=\"https://help.rescuetime.com/article/387-rescuetime-plans\">planes</a>).",
+      "differences": "Registro automático de apps y webs; cuenta en la nube; reuniones o trabajo lejos de la pantalla necesitan entradas manuales"
+    },
+    "t6": {
+      "platform": "iPhone (de pago), Android (gratis + compras en la app), extensión de navegador",
+      "similar": "<strong>Etiquetas</strong> por sesión con un campo de notas, tiempo por etiqueta por día y semana, una línea de tiempo de sesiones pasadas.",
+      "differences": "Un árbol con cuenta atrás del que no debes salir; busca alejarte del móvil"
+    },
+    "t7": {
+      "platform": "iPhone, Android; suscripción",
+      "similar": "Sesiones de concentración con una <strong>Focus Score</strong> de tiempo concentrado frente a distraído y un informe semanal.",
+      "differences": "Un bloqueador de tiempo de pantalla: mide el uso del móvil, no en qué trabajaste"
+    },
+    "t8": {
+      "platform": "Windows, Mac, iOS, Android, Chrome; suscripción",
+      "similar": "<strong>Sesiones de concentración recurrentes</strong> y programadas en todos los dispositivos a la vez.",
+      "differences": "Un bloqueador sin registro de tiempo ni totales por tarea; cuenta y suscripción"
+    },
+    "t9": {
+      "platform": "Web (videollamadas); 3 sesiones gratis por semana + de pago",
+      "similar": "<strong>Body doubling</strong>: reserva una videosesión de 25, 50 o 75 minutos con un compañero y di en qué vas a trabajar; el número de sesiones muestra tu hábito de concentración.",
+      "differences": "Necesita cámara, compañero y cuenta; registra sesiones, no adónde fue tu día"
+    }
+  },
+  "sources": "Investigado en diciembre de 2026. Las descripciones vienen de la ficha de cada app en su tienda o de su web, además de reseñas de terceros; no se instaló ni probó nada. Los precios y funciones cambian, así que consulta la página de cada app."
+}

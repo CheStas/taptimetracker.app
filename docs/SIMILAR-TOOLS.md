@@ -60,6 +60,31 @@ descriptions come from store listings, vendor pages and third-party reviews; not
 | P9 | [Pomatez](https://itsfoss.com/pomatez/) | Desktop (Linux .deb/.rpm/AppImage/Snap, Windows, Mac); open source (MIT) | Runs on **Linux desktops** like this app; built-in task list, full-screen breaks, special breaks at fixed times (e.g. lunch), always-on-top ([source](https://github.com/zidoro/pomatez)). | No per-task time totals; countdown only |
 | P10 | [Solanum](https://apps.gnome.org/Solanum/), [GNOME Pomodoro](https://gnomepomodoro.org/) | GNOME desktop (Linux); open source (GPL-3.0) | Native Linux timers, offline, no account ([Solanum review](https://ostechnix.com/solanum-a-pomodoro-timer-for-gnome-desktops/)). | Timer only: no tasks, tags or per-activity totals |
 
+## Focus apps
+Web research from 2026-12-11, published as `/focus-apps/`. Focus apps help start deep work, keep distractions away
+(often by blocking apps and sites) and report focused hours. Ordered **from most to least similar** in what they record;
+descriptions come from store listings, vendor pages and third-party reviews; nothing was installed or tested.
+
+**How they differ from this project in general:** they record focus **sessions** (or, Rize/RescueTime, computer use
+detected automatically), not the whole day as one active activity; most block distractions, which this project does
+not do; most need an account or subscription. Deep vs. shallow work here is a category on activities.
+
+| # | Tool | Platform / model | Why it is similar | Main differences |
+|---|---|---|---|---|
+| F1 | [Track Focus](https://apps.apple.com/app/id6762659256) | iPhone, iPad; free + subscription | Sessions with a category and intention; daily deep-focus target; forgotten sessions added afterwards; stats per day…year; local backups, no data collected | Focus sessions only; no switching; Apple only |
+| F2 | [Session](https://apps.apple.com/app/id1521432881) | Mac, iPhone, iPad; free + subscription | Intention + category per session; stats; Mac menu bar | Countdown; blocks on Mac; subscription |
+| F3 | [Deep Work: Focus & Flow](https://apps.apple.com/app/id6758516296), [Deep Focus](https://apps.apple.com/app/id6759097605) | iPhone, Mac | Deep vs. shallow work, weekly deep hours; daily goal + heatmap | Preset blocks; rest of the day not recorded |
+| F4 | [Rize](https://rize.io/) | Mac, Windows; subscription | Whole workday sorted into categories/projects; focus score; session timer | Automatic (watches apps); computer time only; account |
+| F5 | [RescueTime](https://www.rescuetime.com/) | Windows, Mac, phones; free + premium ($7/mo Focus) | Categories with daily goals; Focus Sessions ([plans](https://help.rescuetime.com/article/387-rescuetime-plans)) | Automatic app/site tracking; cloud |
+| F6 | [Forest](https://www.forestapp.cc/) | iPhone, Android, extension | Tags + notes per session; time per tag | Gamified countdown; anti-phone |
+| F7 | [Opal](https://www.opal.so/) | iPhone; subscription | Focus Score (focused vs. distracted), weekly report | Screen-time blocker |
+| F8 | [Freedom](https://freedom.to/) | All desktops/phones; subscription | Recurring focus sessions across devices | Blocker only; no time log |
+| F9 | [Focusmate](https://www.focusmate.com/) | Web video; 3 free sessions/week, ~$8/mo | Body doubling: 25/50/75-min sessions with a stated task | Needs partner, camera, account |
+
+Pomodoro apps are published as `/pomodoro-apps/`: the list above (P1–P10, except Flow and focus-tracker, left out, and Forest,
+moved to the focus page) plus Pomodor (PWA, labels, offline, optional sync; [source](https://github.com/yangkennyk/pomodor)),
+Be Focused (Apple; tags, CSV in Pro), Focus Keeper (Apple) and Marinara Timer (web + Chrome extension), researched 2026-12-11.
+
 ## Ideas worth borrowing
 - **TickTappy:** "pin" a timer so it keeps running alongside the active one; a quick-adjust prompt right after a switch;
   a "jump back 5 min" shortcut.
@@ -70,4 +95,6 @@ descriptions come from store listings, vendor pages and third-party reviews; not
   (Toggl Pomodoro mode); a suggested break length earned from the last stretch of work (Flowtime, work ÷ 5).
 - **TickTick:** a "forgot to stop" prompt that offers to cut a long-running activity back to a chosen end time.
 - **Flow / Forest:** per-tag (here: per-category) colored bars in the statistics; CSV export with the tags.
+- **Track Focus / Session:** an optional one-line intention or end-of-stretch rating ("deep / okay / distracted").
+- **Deep-work timers:** a deep-hours heatmap per week (here: a category's share over a range).
 - **Pomofocus:** an estimate per activity for today ("3 × 25 min") shown next to the actual time.

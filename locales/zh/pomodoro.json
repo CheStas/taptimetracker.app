@@ -1,0 +1,91 @@
+{
+  "title": "11 款番茄钟应用对比 — Tap Time Tracker",
+  "description": "TickTick、Pomodor、Flowtime 计时器、Toggl Track、Be Focused、Focus To-Do、Pomofocus 等番茄钟应用，按与 Tap Time Tracker 的相似程度排序。",
+  "heading": "番茄钟应用对比",
+  "intro": "番茄钟应用运行一个计时器，通常是 25 分钟工作再加一次休息，并按任务或标签累计时间。Tap Time Tracker 没有倒计时：点一下某项活动，它的时钟就正向计时，直到你点下另一项，因此它记录<strong>一整天</strong>，包括休息。以下应用按记录内容<strong>从最相似到最不相似</strong>排列。",
+  "best": {
+    "q": "哪款番茄钟应用最像 Tap Time Tracker？",
+    "a": "TickTick 的专注计时器最接近：时段与任务关联，秒表模式正向计时，忘了停的计时器可以截短，汇总可按日、周、月查看。最接近的网页应用是 Pomodor：一个可安装、带标签和图表、可离线使用的网页。Flowtime 计时器同样采用正向计时的时钟。"
+  },
+  "different": {
+    "q": "Tap Time Tracker 能做而它们做不到的是什么？"
+  },
+  "takeaway": {
+    "lead": "<strong>简而言之：</strong>没有一款同时具备以下全部：",
+    "day": "整天都在一个正向计时的时钟上，休息也只是另一项活动",
+    "switch": "每项活动一个大按钮：点一下就停止当前活动并开始下一项",
+    "backdate": "“从……开始”的补记功能，会从正在进行的活动中扣除这段时间",
+    "web": "免费网页，可离线使用，无需账号，不上传任何内容"
+  },
+  "theirs": {
+    "q": "番茄钟应用能做而 Tap Time Tracker 做不到的是什么？",
+    "a": "Tap Time Tracker 没有<strong>倒计时</strong>、没有休息计时器，也没有闹铃：没有什么会提醒你停下来。如果 25/5 的节奏能让你保持状态，就用番茄钟来把握节奏，再在 Tap Time Tracker 中点选活动来记录一天；给“休息”活动设一个每日目标，就能看出休息是否足够。"
+  },
+  "compare": {
+    "q": "这 11 款应用对比如何？",
+    "a": "每一行显示应用运行的平台、与 Tap Time Tracker 的共同点以及不同之处。"
+  },
+  "rank": "#",
+  "app": "应用",
+  "platform": "平台",
+  "similar": "相似之处",
+  "differences": "主要区别",
+  "tools": {
+    "t1": {
+      "platform": "TickTick 待办应用的一部分（网页、手机、桌面）；免费 + 高级版",
+      "similar": "专注时段<strong>与任务关联</strong>；除番茄倒计时外还有<strong>秒表（正向计时）模式</strong>；如果忘了停止计时器，可以<strong>编辑时长</strong>。按日、周、月汇总。",
+      "differences": "首先是待办应用；云端账号；一次一个时段，没有全天时间轴"
+    },
+    "t2": {
+      "platform": "网页应用（PWA），开源；免费",
+      "similar": "一个<strong>可离线使用</strong>的<strong>可安装网页</strong>：每个时段都有<strong>标签</strong>，图表显示每个标签的时长和效率最高的日子（<a href=\"https://github.com/yangkennyk/pomodor\">源码</a>）。",
+      "differences": "倒计时时段；登录后历史记录才会同步"
+    },
+    "t3": {
+      "platform": "Chrome 扩展、网页、iPhone",
+      "similar": "最接近 Tap Time Tracker 时钟的番茄钟变体：工作<strong>正向计时</strong>直到你停下，休息时间由此得出（通常是工作 ÷ 5）。<a href=\"https://chromewebstore.google.com/detail/jnbjellpampgpcliefjjaffaafcfmnoh\">Flowtime Timer</a> 还会记录<strong>每个任务的时长</strong>。",
+      "differences": "围绕休息设计；一次一个任务，历史和编辑功能很少"
+    },
+    "t4": {
+      "platform": "Toggl Track 桌面应用（Windows、macOS）；免费 + 付费",
+      "similar": "一款完整的计时工具，可<strong>切换计时器</strong>并编辑记录，番茄钟只是叠加在运行中计时器上的<strong>休息提醒</strong>（<a href=\"https://support.toggl.com/how-to-enable-the-pomodoro-timer\">帮助</a>）。",
+      "differences": "云端账号；面向项目和计费；没有大按钮面板"
+    },
+    "t5": {
+      "platform": "Mac、iPhone、iPad；免费 + 一次性购买 Pro",
+      "similar": "可查看一天、一周或任意时段进度的<strong>任务</strong>；Pro 增加<strong>标签</strong>、筛选和 <strong>CSV 导出</strong>。",
+      "differences": "倒计时间隔；仅限 Apple；屏蔽和导出需要 Pro"
+    },
+    "t6": {
+      "platform": "iPhone、Android、Windows、Mac、Chrome；免费 + 高级版",
+      "similar": "计时器加任务清单，提供<strong>按项目统计的时长</strong>和专注时间趋势。",
+      "differences": "以任务为中心；倒计时时段；同步需要高级版"
+    },
+    "t7": {
+      "platform": "网页、桌面应用；免费 + 高级版",
+      "similar": "无需注册即可开始的<strong>网页</strong>计时器：带预估番茄数的任务和一键模板；高级版增加<strong>按项目统计的时长</strong>和 CSV 导出。",
+      "differences": "报告需要账号（云端）；倒计时时段"
+    },
+    "t8": {
+      "platform": "iPhone、iPad、Mac；免费 + 订阅",
+      "similar": "每个任务有自己的计时设置，可在选定日期提醒专注，并统计已完成的时段。",
+      "differences": "经典的 25/5 倒计时；仅限 Apple"
+    },
+    "t9": {
+      "platform": "网页 + Chrome 扩展；免费",
+      "similar": "有三种模式的<strong>网页</strong>计时器（番茄钟、自定义 Marinara 间隔、厨房计时器）；扩展会保存历史和统计。",
+      "differences": "首先是计时器：网页上没有任务、标签或按活动的汇总"
+    },
+    "t10": {
+      "platform": "Linux、Windows、Mac；开源（MIT）",
+      "similar": "带任务清单、始终置顶模式和全屏休息的桌面应用，类似这里的迷你窗口（<a href=\"https://github.com/zidoro/pomatez\">源码</a>）。",
+      "differences": "没有按任务的时长汇总；只有倒计时"
+    },
+    "t11": {
+      "platform": "GNOME 桌面（Linux）；开源（GPL-3.0）",
+      "similar": "原生 Linux 计时器，可离线使用，无需账号。",
+      "differences": "只是计时器：没有任务、标签或按活动的汇总"
+    }
+  },
+  "sources": "调研于 2026 年 11 月和 12 月。描述来自各应用的商店页面、官网或源码，以及第三方评测；未安装或测试任何应用。价格和功能会变化，请以各应用自己的页面为准。"
+}

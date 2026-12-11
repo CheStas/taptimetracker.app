@@ -12,7 +12,7 @@
   },
   "hero": {
     "title": "Gününüzün gerçekte nereye gittiğini bilin",
-    "lead": "Tap Time Tracker, ücretsiz ve tek dokunuşluk bir zaman takibi aracıdır: yaptığınız her iş için büyük bir düğme. Geçiş yaptığınızda dokunun. Akşam olduğunda toplantıları, incelemeleri ve “kısa soruları” saat saat dizilmiş görürsünüz; tek bir puantaj doldurmadan. Üstelik her şey sizde kalır: hesap yok ve kaydettiğiniz hiçbir şey cihazınızdan çıkmaz.",
+    "lead": "Tap Time Tracker, odaklanmana yardım eden ücretsiz, tek dokunuşlu bir zaman takip uygulamasıdır: yaptığın her şey için büyük bir düğme. Geçiş yaptığında dokun, saat dikkatini takip etsin. Akşam olduğunda odak saatlerini ve derin çalışmanı toplantıların, incelemelerin ve “kısa soruların” yanında, saat saat görürsün; tek bir zaman çizelgesi doldurmadan. Ve her şey sende kalır: hesap yok, takip ettiğin hiçbir şey cihazından çıkmaz.",
     "demo": "Canlı demoyu deneyin",
     "fine": "Demo, kendi korumalı alanında üç haftalık örnek veriyle çalışır. Orada yaptığınız hiçbir şey gerçek kayıtlarınıza dokunmaz. Ücretsiz.",
     "imageAlt": "Etkinlikler arasında geçiş: çalışan kutucuk yanar ve alttaki bugünün zaman çizelgesi uzar"
@@ -22,6 +22,31 @@
     "p1": "Bir satranç saati gibi çalışır. Toplantı’ya dokunun, saat Toplantı’ya geçer; Görev’e dokunun, devam eder. Aynı anda yalnızca bir şey çalışır; böylece hiçbir şey iki kez sayılmaz, hiçbir şey gözden kaçmaz.",
     "p2": "Düğmeler bakmadan basılabilecek kadar büyüktür; dizüstü bilgisayarda, masanın yanındaki tablette ya da duvardaki dokunmatik ekranda.",
     "imageAlt": "Koyu Graphite temasında ana ekran: her etkinlik için bugünkü süresiyle bir kutucuk, çalışan vurgulu"
+  },
+  "focus": {
+    "title": "Odaklanmama nasıl yardım eder?",
+    "p1": "Zamanın sahip olduğun en değerli şeydir. Her dokunuş küçük bir karardır: zamanımı şimdi buna veriyorum. Bildirime değil, gelen kutusuna değil, en yüksek sesle isteyene değil, senin seçtiğin şeye.",
+    "p2": "Aynı anda tek bir şey çalıştığında onda kalır, o anda olursun. Bir şey seni çektiğinde geçiş bir dokunuşa mal olur; böylece sürüklenmek yerine geçişi fark edersin. Akşam özet, odak saatlerini ve günün ne kadarının derin çalışma olduğunu gösterir.",
+    "label": "Takip etmek odaklanmaya nasıl yardım eder",
+    "choice": { "title": "Senin kararın", "text": "Bir etkinliği başlatmak senin seçimindir, bir uygulamanın senin yerine tahmin ettiği bir şey değil." },
+    "one": { "title": "Bir seferde tek şey", "text": "Yalnızca bir saat çalışır; üç işin yarısında değil, tek bir işin içindesin." },
+    "deep": { "title": "Derin çalışma saatleri", "text": "Etkinlikleri derin ya da yüzeysel çalışma olarak etiketle, odak saatlerini gün, hafta veya ay bazında gör." },
+    "switches": { "title": "Her geçiş görünür", "text": "Dağınık bir sabah, zaman çizelgesinde kısa blokların sıralandığı bir satır olarak görünür." }
+  },
+  "manual": {
+    "title": "Otomatik bir zaman takip uygulaması mı?",
+    "p1": "Hayır, bu bilinçli bir tercih. Otomatik takip uygulamaları uygulamalarını ve web sitelerini izler, ne yaptığını tahmin eder. Burada etkinliği <strong>sen</strong> seçersin: senin <strong>odağın</strong>, onun üzerinde çalışma kararın. Önemli olan tam da o seçme anıdır.",
+    "p2": "Her geçiş senden geldiği için zaman çizelgesi, işler arasında gerçekte nasıl dolaştığını gösterir: ne sıklıkla bağlam değiştirdiğini, bir şey araya girmeden önce ne kadar <strong>odakta</strong> kaldığını ve hangi saatlerin sakin geçtiğini.",
+    "label": "Neden elle takip",
+    "choose": { "title": "Sen seçersin", "text": "Ekranını izleyen bir uygulama yok, sonradan düzeltilecek tahminler de yok." },
+    "away": { "title": "Ekran dışında da", "text": "Toplantılar, aramalar, beyaz tahta başında bir çalışma ya da bir kitap, diğer her şey gibi sayılır." },
+    "context": { "title": "Nasıl geçiş yaptığını gör", "text": "Kısa bloklar ve sık geçişler, bağlam değiştirmenin günü nerede yediğini gösterir." },
+    "nothing": { "title": "Hiçbir şey toplanmaz", "text": "Ekran kaydı yok, pencere başlıkları yok: yalnızca yaptığın dokunuşlar, cihazında saklanır." }
+  },
+  "everyday": {
+    "title": "Her gün takip etmeli miyim?",
+    "p1": "Edebilirsin ama zorunda değilsin. Bir gün ya da bir hafta takip et, sonuca bak ve nasıl hissettiğini fark et. Öğrendiklerini al, çalışma biçimini değiştir ve bırak.",
+    "p2": "İhtiyaç duyduğunda geri gel: günler dağınık geldiğinde, yeni bir düzen deneyip farkı görmek istediğinde ya da sadece bir göz atmak için. Geçmişin bir sonraki sefer için cihazında bekler."
   },
   "backdate": {
     "title": "Geçmeyi mi unuttunuz? Nasıl düzeltilir?",
@@ -116,6 +141,8 @@
     "title": "Ona bir gün verin.",
     "lead": "Yarın ilk kahveden son mesaja kadar kaydedin ve akşam zaman çizelgesine bakın. Çoğu kişi şaşırır.",
     "demo": "Önce demoyu deneyin",
-    "compare": "13 benzer zaman takip uygulamasıyla karşılaştırma"
+    "compare": "13 benzer zaman takip uygulamasıyla karşılaştırma",
+    "focus": "9 odak uygulamasıyla karşılaştırma",
+    "pomodoro": "11 Pomodoro uygulamasıyla karşılaştırma"
   }
 }

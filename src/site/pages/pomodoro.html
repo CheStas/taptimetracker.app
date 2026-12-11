@@ -1,0 +1,209 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description|attr}}">
+  {{@seo}}
+  {{@ld}}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Pomodoro apps compared with Tap Time Tracker, most similar first",
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "numberOfItems": 11,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "TickTick Focus",
+          "url": "https://ticktick.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pomodor",
+          "url": "https://pomodor.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Flowtime timers",
+          "url": "https://chromewebstore.google.com/detail/jnbjellpampgpcliefjjaffaafcfmnoh"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Toggl Track Pomodoro",
+          "url": "https://toggl.com/features/pomodoro-timer"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Be Focused",
+          "url": "https://apps.apple.com/app/id973130201"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Focus To-Do",
+          "url": "https://www.focustodo.cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Pomofocus",
+          "url": "https://pomofocus.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Focus Keeper",
+          "url": "https://apps.apple.com/app/id867374917"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Marinara Timer",
+          "url": "https://www.marinaratimer.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Pomatez",
+          "url": "https://zidoro.github.io/pomatez/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "Solanum, GNOME Pomodoro",
+          "url": "https://apps.gnome.org/Solanum/"
+        }
+      ]
+    }
+  </script>
+  <link rel="icon" href="{{@root}}favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/src/site/site.css">
+  <script type="module" src="/src/site/site.ts"></script>
+</head>
+<body>
+  {{@banner}}
+  {{@header}}
+  <main>
+    <h1>{{heading}}</h1>
+    <p>{{intro}}</p>
+    <h2>{{best.q}}</h2>
+    <p>{{best.a}}</p>
+    <h2>{{different.q}}</h2>
+    <p>{{takeaway.lead}}</p>
+    <ul>
+      <li>{{takeaway.day}}</li>
+      <li>{{takeaway.switch}}</li>
+      <li>{{takeaway.backdate}}</li>
+      <li>{{takeaway.web}}</li>
+    </ul>
+    <h2>{{theirs.q}}</h2>
+    <p>{{theirs.a}}</p>
+    <h2>{{compare.q}}</h2>
+    <p>{{compare.a}}</p>
+    <div class="compare">
+      <table class="tools">
+        <thead>
+          <tr>
+            <th scope="col" class="rank">{{rank}}</th>
+            <th scope="col">{{app}}</th>
+            <th scope="col">{{platform}}</th>
+            <th scope="col">{{similar}}</th>
+            <th scope="col">{{differences}}</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td class="rank" data-label="{{rank|attr}}">1</td>
+          <th scope="row"><a href="https://ticktick.com/">TickTick Focus</a></th>
+          <td data-label="{{platform|attr}}">{{tools.t1.platform}}</td>
+          <td data-label="{{similar|attr}}">{{tools.t1.similar}}</td>
+          <td data-label="{{differences|attr}}">{{tools.t1.differences}}</td>
+        </tr>
+        <tr>
+          <td class="rank" data-label="{{rank|attr}}">2</td>
+          <th scope="row"><a href="https://pomodor.app/">Pomodor</a></th>
+          <td data-label="{{platform|attr}}">{{tools.t2.platform}}</td>
+          <td data-label="{{similar|attr}}">{{tools.t2.similar}}</td>
+          <td data-label="{{differences|attr}}">{{tools.t2.differences}}</td>
+        </tr>
+        <tr>
+          <td class="rank" data-label="{{rank|attr}}">3</td>
+          <th scope="row"><a href="https://chromewebstore.google.com/detail/jnbjellpampgpcliefjjaffaafcfmnoh">Flowtime timers</a></th>
+          <td data-label="{{platform|attr}}">{{tools.t3.platform}}</td>
+          <td data-label="{{similar|attr}}">{{tools.t3.similar}}</td>
+          <td data-label="{{differences|attr}}">{{tools.t3.differences}}</td>
+        </tr>
+        <tr>
+          <td class="rank" data-label="{{rank|attr}}">4</td>
+          <th scope="row"><a href="https://toggl.com/features/pomodoro-timer">Toggl Track Pomodoro</a></th>
+          <td data-label="{{platform|attr}}">{{tools.t4.platform}}</td>
+          <td data-label="{{similar|attr}}">{{tools.t4.similar}}</td>
+          <td data-label="{{differences|attr}}">{{tools.t4.differences}}</td>
+        </tr>
+        <tr>
+          <td class="rank" data-label="{{rank|attr}}">5</td>
+          <th scope="row"><a href="https://apps.apple.com/app/id973130201">Be Focused</a></th>
+          <td data-label="{{platform|attr}}">{{tools.t5.platform}}</td>
+          <td data-label="{{similar|attr}}">{{tools.t5.similar}}</td>
+          <td data-label="{{differences|attr}}">{{tools.t5.differences}}</td>
+        </tr>
+        <tr>
+          <td class="rank" data-label="{{rank|attr}}">6</td>
+          <th scope="row"><a href="https://www.focustodo.cn/">Focus To-Do</a></th>
+          <td data-label="{{platform|attr}}">{{tools.t6.platform}}</td>
+          <td data-label="{{similar|attr}}">{{tools.t6.similar}}</td>
+          <td data-label="{{differences|attr}}">{{tools.t6.differences}}</td>
+        </tr>
+        <tr>
+          <td class="rank" data-label="{{rank|attr}}">7</td>
+          <th scope="row"><a href="https://pomofocus.io/">Pomofocus</a></th>
+          <td data-label="{{platform|attr}}">{{tools.t7.platform}}</td>
+          <td data-label="{{similar|attr}}">{{tools.t7.similar}}</td>
+          <td data-label="{{differences|attr}}">{{tools.t7.differences}}</td>
+        </tr>
+        <tr>
+          <td class="rank" data-label="{{rank|attr}}">8</td>
+          <th scope="row"><a href="https://apps.apple.com/app/id867374917">Focus Keeper</a></th>
+          <td data-label="{{platform|attr}}">{{tools.t8.platform}}</td>
+          <td data-label="{{similar|attr}}">{{tools.t8.similar}}</td>
+          <td data-label="{{differences|attr}}">{{tools.t8.differences}}</td>
+        </tr>
+        <tr>
+          <td class="rank" data-label="{{rank|attr}}">9</td>
+          <th scope="row"><a href="https://www.marinaratimer.com/">Marinara Timer</a></th>
+          <td data-label="{{platform|attr}}">{{tools.t9.platform}}</td>
+          <td data-label="{{similar|attr}}">{{tools.t9.similar}}</td>
+          <td data-label="{{differences|attr}}">{{tools.t9.differences}}</td>
+        </tr>
+        <tr>
+          <td class="rank" data-label="{{rank|attr}}">10</td>
+          <th scope="row"><a href="https://zidoro.github.io/pomatez/">Pomatez</a></th>
+          <td data-label="{{platform|attr}}">{{tools.t10.platform}}</td>
+          <td data-label="{{similar|attr}}">{{tools.t10.similar}}</td>
+          <td data-label="{{differences|attr}}">{{tools.t10.differences}}</td>
+        </tr>
+        <tr>
+          <td class="rank" data-label="{{rank|attr}}">11</td>
+          <th scope="row"><a href="https://apps.gnome.org/Solanum/">Solanum, GNOME Pomodoro</a></th>
+          <td data-label="{{platform|attr}}">{{tools.t11.platform}}</td>
+          <td data-label="{{similar|attr}}">{{tools.t11.similar}}</td>
+          <td data-label="{{differences|attr}}">{{tools.t11.differences}}</td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="fine">{{sources}}</p>
+    {{@updated}}
+  </main>
+  {{@footer}}
+</body>
+</html>

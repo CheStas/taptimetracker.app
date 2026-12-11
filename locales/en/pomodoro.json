@@ -1,0 +1,80 @@
+{
+  "title": "11 Pomodoro apps compared — Tap Time Tracker",
+  "description": "TickTick, Pomodor, Flowtime timers, Toggl Track, Be Focused, Focus To-Do, Pomofocus and more Pomodoro apps, ranked by how close they come to Tap Time Tracker.",
+  "heading": "Pomodoro apps compared",
+  "intro": "A Pomodoro app runs a timer, usually 25 minutes of work and then a break, and counts the time per task or tag. Tap Time Tracker has no countdown: tap an activity and its clock counts up until you tap another, so it logs the <strong>whole day</strong>, breaks included. These apps are ordered <strong>from most to least similar</strong> in what they record.",
+  "best": { "q": "Which Pomodoro app is most like Tap Time Tracker?", "a": "TickTick’s Focus timer comes closest: sessions are attached to a task, a stopwatch mode counts up, a forgotten timer can be cut back, and totals show by day, week and month. Pomodor is the closest web app: an installable page with labels and charts that works offline. Flowtime timers share the count-up clock." },
+  "different": { "q": "What does Tap Time Tracker do that they don’t?" },
+  "takeaway": {
+    "lead": "<strong>In short:</strong> none of them combines all of the following:",
+    "day": "the whole day on one count-up clock, where a break is just another activity",
+    "switch": "one big button per activity: one tap stops the running one and starts the next",
+    "backdate": "“active since…” backdating that takes the time away from whatever was running",
+    "web": "a free web page that works offline, with no account and nothing uploaded"
+  },
+  "theirs": { "q": "What do Pomodoro apps do that Tap Time Tracker doesn’t?", "a": "Tap Time Tracker has no <strong>countdown</strong>, no break timer and no alarm: nothing tells you to stop. If the 25/5 rhythm is what keeps you going, run a Pomodoro timer for the rhythm and tap your activities in Tap Time Tracker for the record of the day; a break activity with a daily target shows whether you took enough of them." },
+  "compare": { "q": "How do the 11 apps compare?", "a": "Each row shows where the app runs, what it shares with Tap Time Tracker and how it differs." },
+  "rank": "#",
+  "app": "App",
+  "platform": "Platform",
+  "similar": "Why it is similar",
+  "differences": "Main differences",
+  "tools": {
+    "t1": {
+      "platform": "Part of the TickTick task app (web, phone, desktop); free + premium",
+      "similar": "Focus sessions are <strong>attached to a task</strong>; besides the Pomo countdown there is a <strong>stopwatch (count-up) mode</strong>; the <strong>duration can be edited</strong> if you forgot to stop the timer. Totals by day, week and month.",
+      "differences": "A to-do app first; cloud account; one session at a time, not a day timeline"
+    },
+    "t2": {
+      "platform": "Web app (PWA), open source; free",
+      "similar": "An <strong>installable web page</strong> that <strong>works offline</strong>: each session gets a <strong>label</strong>, and charts show time per label and the most productive days (<a href=\"https://github.com/yangkennyk/pomodor\">source</a>).",
+      "differences": "Countdown sessions; history syncs only after sign-in"
+    },
+    "t3": {
+      "platform": "Chrome extension, web, iPhone",
+      "similar": "The Pomodoro variant closest to Tap Time Tracker’s clock: work <strong>counts up</strong> until you stop, and the break is earned from it (often work ÷ 5). <a href=\"https://chromewebstore.google.com/detail/jnbjellpampgpcliefjjaffaafcfmnoh\">Flowtime Timer</a> also keeps <strong>time per task</strong>.",
+      "differences": "Built around breaks; one task at a time with little history or editing"
+    },
+    "t4": {
+      "platform": "Toggl Track desktop app (Windows, macOS); free + paid",
+      "similar": "A full time tracker with <strong>switchable timers</strong> and editable entries, where Pomodoro is a <strong>break reminder</strong> on top of the running timer (<a href=\"https://support.toggl.com/how-to-enable-the-pomodoro-timer\">help</a>).",
+      "differences": "Cloud account; project and billing oriented; no big-button board"
+    },
+    "t5": {
+      "platform": "Mac, iPhone, iPad; free + one-time Pro",
+      "similar": "<strong>Tasks</strong> with progress for a day, a week or any period; Pro adds <strong>tags</strong>, filters and <strong>CSV export</strong>.",
+      "differences": "Countdown intervals; Apple only; blocking and export need Pro"
+    },
+    "t6": {
+      "platform": "iPhone, Android, Windows, Mac, Chrome; free + premium",
+      "similar": "Timer plus task list, with <strong>time per project</strong> and a trend of focus time.",
+      "differences": "Task oriented; countdown sessions; sync needs premium"
+    },
+    "t7": {
+      "platform": "Web page, desktop apps; free + premium",
+      "similar": "A <strong>web</strong> timer with no sign-up needed to start: tasks with estimated pomodoros and one-click templates; premium adds <strong>time per project</strong> and CSV export.",
+      "differences": "Reports need an account (cloud); countdown sessions"
+    },
+    "t8": {
+      "platform": "iPhone, iPad, Mac; free + subscription",
+      "similar": "Tasks with their own timer settings, focus reminders on chosen days, and stats of finished sessions.",
+      "differences": "Classic 25/5 countdowns; Apple only"
+    },
+    "t9": {
+      "platform": "Web page + Chrome extension; free",
+      "similar": "A <strong>web</strong> timer with three modes (Pomodoro, custom Marinara intervals, kitchen timer); the extension keeps a history and stats.",
+      "differences": "Timer first: no tasks, tags or per-activity totals on the web page"
+    },
+    "t10": {
+      "platform": "Linux, Windows, Mac; open source (MIT)",
+      "similar": "A desktop app with a task list, always-on-top mode and full-screen breaks, like the mini window here (<a href=\"https://github.com/zidoro/pomatez\">source</a>).",
+      "differences": "No per-task time totals; countdown only"
+    },
+    "t11": {
+      "platform": "GNOME desktop (Linux); open source (GPL-3.0)",
+      "similar": "Native Linux timers that work offline with no account.",
+      "differences": "Timer only: no tasks, tags or per-activity totals"
+    }
+  },
+  "sources": "Researched in November and December 2026. Descriptions come from each app’s store listing, website or source code, plus third-party reviews; nothing was installed or tested. Prices and features change, so check the app’s own page."
+}

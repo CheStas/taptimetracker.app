@@ -1,0 +1,81 @@
+{
+  "title": "9 focus apps compared — Tap Time Tracker",
+  "description": "Track Focus, Session, Rize, RescueTime, Forest, Opal, Freedom, Focusmate and deep-work timers, ranked by how close they are to Tap Time Tracker.",
+  "heading": "Focus apps compared",
+  "intro": "Focus apps help you start deep work, keep distractions away and see how many focused hours you got. Tap Time Tracker comes at the same question from the other side: it logs the <strong>whole day</strong>, one activity at a time, and a category such as deep vs. shallow work shows how much of it was focus. These apps are ordered <strong>from most to least similar</strong> in what they record.",
+  "best": {
+    "q": "Which focus app is most like Tap Time Tracker?",
+    "a": "Track Focus, on iPhone and iPad: sessions sorted by category, a daily deep-focus target, sessions you forgot to start added afterwards, and data kept on the device. Session (Apple) and the deep-work timers are close too. They all record focus sessions only, not the rest of the day, and none runs in a browser."
+  },
+  "different": {
+    "q": "What does Tap Time Tracker do that they don’t?"
+  },
+  "takeaway": {
+    "lead": "<strong>In short:</strong> none of them combines all of the following:",
+    "day": "the whole day on one clock: focus, meetings, email and breaks, not only the focus blocks",
+    "switch": "one tap to switch, with no session to start, name or end",
+    "backdate": "“active since…” backdating that takes the time away from whatever was running",
+    "web": "a free web page that works offline, with no account and nothing uploaded"
+  },
+  "theirs": {
+    "q": "What do focus apps do that Tap Time Tracker doesn’t?",
+    "a": "Tap Time Tracker does not <strong>block</strong> apps or websites, counts up instead of down, and sends no reminders or end-of-session prompts. If you need a hard lock on your phone, pair it with a blocker such as Opal or Freedom; if you need to see where the focus went, Tap Time Tracker’s Summary groups the day by your own categories."
+  },
+  "compare": {
+    "q": "How do the 9 apps compare?",
+    "a": "Each row shows where the app runs, what it shares with Tap Time Tracker and how it differs."
+  },
+  "rank": "#",
+  "app": "App",
+  "platform": "Platform",
+  "similar": "Why it is similar",
+  "differences": "Main differences",
+  "tools": {
+    "t1": {
+      "platform": "iPhone, iPad; free + subscription",
+      "similar": "Start and stop focus sessions, each with a <strong>category</strong> and a short intention; a <strong>daily deep-focus target</strong>; a session you forgot to start can be <strong>added afterwards</strong>. Stats per day, week, month and year show the top categories. Local backups, no data collected.",
+      "differences": "Only focus sessions are logged; no switching between activities; Apple only"
+    },
+    "t2": {
+      "platform": "Mac, iPhone, iPad; free + subscription",
+      "similar": "Each session starts with an <strong>intention</strong> and a <strong>category</strong>; stats show where the focus time went; a Mac menu bar timer.",
+      "differences": "Countdown sessions; blocks websites and apps on the Mac; a subscription for the full feature set"
+    },
+    "t3": {
+      "platform": "iPhone, Mac; free + subscription",
+      "similar": "<a href=\"https://apps.apple.com/app/id6758516296\">Deep Work: Focus &amp; Flow</a> splits time into <strong>deep and shallow work</strong> and shows weekly deep hours; <a href=\"https://apps.apple.com/app/id6759097605\">Deep Focus</a> sets a <strong>daily goal</strong> and shows a heatmap. The same idea as tagging activities deep vs. shallow here.",
+      "differences": "Preset focus blocks; the day outside them is not recorded; Apple only"
+    },
+    "t4": {
+      "platform": "Mac, Windows; subscription",
+      "similar": "Tracks the <strong>whole workday</strong> and sorts it into categories and projects, with a focus score and a session timer (<a href=\"https://thebusinessdive.com/rize-review\">review</a>).",
+      "differences": "Automatic: it watches which apps and sites you use; computer time only; account and subscription"
+    },
+    "t5": {
+      "platform": "Windows, Mac, phones; free + premium",
+      "similar": "Puts the day’s time into <strong>categories</strong> with daily goals; premium Focus Sessions (<a href=\"https://help.rescuetime.com/article/387-rescuetime-plans\">plans</a>).",
+      "differences": "Automatic tracking of apps and websites; cloud account; meetings or work away from the screen need manual entries"
+    },
+    "t6": {
+      "platform": "iPhone (paid), Android (free + in-app purchases), browser extension",
+      "similar": "<strong>Tags</strong> per session with a notes field, time per tag by day and week, a timeline of past sessions.",
+      "differences": "A countdown tree you must not leave; aims at keeping you off the phone"
+    },
+    "t7": {
+      "platform": "iPhone, Android; subscription",
+      "similar": "Focus sessions with a <strong>Focus Score</strong> of focused vs. distracted time and a weekly report.",
+      "differences": "A screen-time blocker: it measures phone use, not what you worked on"
+    },
+    "t8": {
+      "platform": "Windows, Mac, iOS, Android, Chrome; subscription",
+      "similar": "Scheduled, <strong>recurring focus sessions</strong> on every device at once.",
+      "differences": "A blocker with no time log or per-task totals; account and subscription"
+    },
+    "t9": {
+      "platform": "Web (video calls); free 3 sessions a week + paid",
+      "similar": "<strong>Body doubling</strong>: book a 25, 50 or 75-minute video session with a partner and say what you will work on; the count of sessions shows your focus habit.",
+      "differences": "Needs a camera, a partner and an account; logs sessions, not where your day went"
+    }
+  },
+  "sources": "Researched in December 2026. Descriptions come from each app’s store listing or website, plus third-party reviews; nothing was installed or tested. Prices and features change, so check the app’s own page."
+}

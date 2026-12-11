@@ -35,8 +35,10 @@ export interface Page {
 
 /** Footer order. A new page is a template, an entry here and its locale files. */
 export const PAGES: Page[] = [
-  { id: 'home', path: '', body: 'landing', updated: '2026-11-10' },
+  { id: 'home', path: '', body: 'landing', updated: '2026-12-11' },
   { id: 'similar', path: 'similar/', body: 'similar', updated: '2026-11-10' },
+  { id: 'focus', path: 'focus-apps/', body: 'similar', updated: '2026-12-11' },
+  { id: 'pomodoro', path: 'pomodoro-apps/', body: 'similar', updated: '2026-12-11' },
   { id: 'privacy', path: 'privacy/', body: 'legal', englishOnly: true, updated: '2026-11-04' },
   { id: 'terms', path: 'terms/', body: 'legal', englishOnly: true, updated: '2026-11-04' },
   { id: '404', path: '404.html', body: 'not-found', notFound: true },

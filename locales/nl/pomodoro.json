@@ -1,0 +1,91 @@
+{
+  "title": "11 Pomodoro-apps vergeleken — Tap Time Tracker",
+  "description": "TickTick, Pomodor, Flowtime-timers, Toggl Track, Be Focused, Focus To-Do, Pomofocus en meer Pomodoro-apps, gerangschikt op gelijkenis met Tap Time Tracker.",
+  "heading": "Pomodoro-apps vergeleken",
+  "intro": "Een Pomodoro-app laat een timer lopen, meestal 25 minuten werk en dan een pauze, en telt de tijd per taak of label. Tap Time Tracker heeft geen aftelling: tik een activiteit aan en haar klok telt op tot je een andere aantikt, dus het registreert <strong>de hele dag</strong>, pauzes inbegrepen. Deze apps staan <strong>van meest naar minst vergelijkbaar</strong> in wat ze registreren.",
+  "best": {
+    "q": "Welke Pomodoro-app lijkt het meest op Tap Time Tracker?",
+    "a": "De Focus-timer van TickTick komt het dichtst in de buurt: sessies horen bij een taak, een stopwatchmodus telt op, een vergeten timer kun je inkorten en totalen zie je per dag, week en maand. Pomodor is de meest vergelijkbare webapp: een installeerbare pagina met labels en grafieken die offline werkt. Flowtime-timers delen de optellende klok."
+  },
+  "different": {
+    "q": "Wat doet Tap Time Tracker dat zij niet doen?"
+  },
+  "takeaway": {
+    "lead": "<strong>Kortom:</strong> geen enkele combineert al het volgende:",
+    "day": "de hele dag op één optellende klok, waarop een pauze gewoon een activiteit is",
+    "switch": "één grote knop per activiteit: één tik stopt de lopende en start de volgende",
+    "backdate": "‘actief sinds…’ achteraf, dat de tijd afhaalt van wat er liep",
+    "web": "een gratis webpagina die offline werkt, zonder account en zonder iets te uploaden"
+  },
+  "theirs": {
+    "q": "Wat doen Pomodoro-apps dat Tap Time Tracker niet doet?",
+    "a": "Tap Time Tracker heeft geen <strong>aftelling</strong>, geen pauzetimer en geen alarm: niets zegt je dat je moet stoppen. Houdt het 25/5-ritme je op gang, gebruik dan een Pomodoro-timer voor het ritme en tik je activiteiten aan in Tap Time Tracker voor het verslag van de dag; een pauze-activiteit met een dagdoel laat zien of je genoeg pauzes nam."
+  },
+  "compare": {
+    "q": "Hoe verhouden de 11 apps zich?",
+    "a": "Elke rij laat zien waar de app draait, wat hij met Tap Time Tracker gemeen heeft en waarin hij verschilt."
+  },
+  "rank": "#",
+  "app": "App",
+  "platform": "Platform",
+  "similar": "Waarom vergelijkbaar",
+  "differences": "Belangrijkste verschillen",
+  "tools": {
+    "t1": {
+      "platform": "Onderdeel van de taken-app TickTick (web, telefoon, desktop); gratis + premium",
+      "similar": "Focussessies horen <strong>bij een taak</strong>; naast de Pomo-aftelling is er een <strong>stopwatchmodus (optellend)</strong>; de <strong>duur is te bewerken</strong> als je vergat de timer te stoppen. Totalen per dag, week en maand.",
+      "differences": "Eerst een taken-app; cloudaccount; één sessie tegelijk, geen tijdlijn van de dag"
+    },
+    "t2": {
+      "platform": "Webapp (PWA), open source; gratis",
+      "similar": "Een <strong>installeerbare webpagina</strong> die <strong>offline werkt</strong>: elke sessie krijgt een <strong>label</strong>, en grafieken tonen de tijd per label en de productiefste dagen (<a href=\"https://github.com/yangkennyk/pomodor\">broncode</a>).",
+      "differences": "Sessies die aftellen; geschiedenis synchroniseert pas na inloggen"
+    },
+    "t3": {
+      "platform": "Chrome-extensie, web, iPhone",
+      "similar": "De Pomodoro-variant die het dichtst bij de klok van Tap Time Tracker komt: werk <strong>telt op</strong> tot je stopt, en de pauze verdien je daarmee (vaak werk ÷ 5). <a href=\"https://chromewebstore.google.com/detail/jnbjellpampgpcliefjjaffaafcfmnoh\">Flowtime Timer</a> houdt ook de <strong>tijd per taak</strong> bij.",
+      "differences": "Gebouwd rond pauzes; één taak tegelijk met weinig geschiedenis of bewerken"
+    },
+    "t4": {
+      "platform": "Desktop-app van Toggl Track (Windows, macOS); gratis + betaald",
+      "similar": "Een volledige tijdregistratie met <strong>wisselbare timers</strong> en bewerkbare invoer, waarin Pomodoro een <strong>pauzeherinnering</strong> is bovenop de lopende timer (<a href=\"https://support.toggl.com/how-to-enable-the-pomodoro-timer\">hulp</a>).",
+      "differences": "Cloudaccount; gericht op projecten en facturen; geen bord met grote knoppen"
+    },
+    "t5": {
+      "platform": "Mac, iPhone, iPad; gratis + eenmalige Pro",
+      "similar": "<strong>Taken</strong> met voortgang over een dag, een week of elke periode; Pro voegt <strong>labels</strong>, filters en <strong>CSV-export</strong> toe.",
+      "differences": "Aftellende intervallen; alleen Apple; blokkeren en exporteren vragen Pro"
+    },
+    "t6": {
+      "platform": "iPhone, Android, Windows, Mac, Chrome; gratis + premium",
+      "similar": "Timer plus takenlijst, met <strong>tijd per project</strong> en een trend van de focustijd.",
+      "differences": "Taakgericht; sessies die aftellen; synchroniseren vraagt premium"
+    },
+    "t7": {
+      "platform": "Webpagina, desktop-apps; gratis + premium",
+      "similar": "Een <strong>web</strong>timer zonder aanmelding om te beginnen: taken met geschatte pomodoro’s en sjablonen met één klik; premium voegt <strong>tijd per project</strong> en CSV-export toe.",
+      "differences": "Rapporten vragen een account (cloud); sessies die aftellen"
+    },
+    "t8": {
+      "platform": "iPhone, iPad, Mac; gratis + abonnement",
+      "similar": "Taken met eigen timerinstellingen, focusherinneringen op gekozen dagen en statistieken van afgeronde sessies.",
+      "differences": "Klassieke 25/5-aftellingen; alleen Apple"
+    },
+    "t9": {
+      "platform": "Webpagina + Chrome-extensie; gratis",
+      "similar": "Een <strong>web</strong>timer met drie modi (Pomodoro, eigen Marinara-intervallen, kookwekker); de extensie houdt geschiedenis en statistieken bij.",
+      "differences": "Vooral een timer: geen taken, labels of totalen per activiteit op de webpagina"
+    },
+    "t10": {
+      "platform": "Linux, Windows, Mac; open source (MIT)",
+      "similar": "Een desktop-app met takenlijst, altijd-bovenop-modus en schermvullende pauzes, zoals hier het minivenster (<a href=\"https://github.com/zidoro/pomatez\">broncode</a>).",
+      "differences": "Geen tijdtotalen per taak; alleen aftellen"
+    },
+    "t11": {
+      "platform": "GNOME-desktop (Linux); open source (GPL-3.0)",
+      "similar": "Native Linux-timers die offline en zonder account werken.",
+      "differences": "Alleen een timer: geen taken, labels of totalen per activiteit"
+    }
+  },
+  "sources": "Onderzocht in november en december 2026. De beschrijvingen komen uit de storevermelding, website of broncode van elke app, plus reviews van derden; er is niets geïnstalleerd of getest. Prijzen en functies veranderen, dus kijk op de pagina van de app zelf."
+}

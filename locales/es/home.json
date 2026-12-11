@@ -12,7 +12,7 @@
   },
   "hero": {
     "title": "Descubre a dónde se fue realmente tu día",
-    "lead": "Tap Time Tracker es un registro de tiempo gratuito de un toque: un botón grande para cada cosa que haces. Tócalo cuando cambies. Por la tarde ves las reuniones, las revisiones y las «preguntas rápidas» hora a hora, sin rellenar ni una sola hoja de horas. Y es solo tuyo: sin cuenta, y nada de lo que registras sale nunca de tu dispositivo.",
+    "lead": "Tap Time Tracker es un registro de tiempo gratuito de un toque que te ayuda a concentrarte: un botón grande para cada cosa que haces. Tócalo cuando cambies y el reloj sigue a tu atención. Por la noche ves tus horas de concentración y de trabajo profundo junto a las reuniones, las revisiones y las «preguntas rápidas», hora a hora, sin rellenar ni una hoja de horas. Y sigue siendo tuyo: sin cuenta, y nada de lo que registras sale de tu dispositivo.",
     "demo": "Prueba la demo",
     "fine": "La demo funciona con tres semanas de datos de ejemplo en su propio espacio aislado. Nada de lo que hagas ahí toca tu registro real. Gratis.",
     "imageAlt": "Tocando entre actividades: el mosaico activo se ilumina y la línea de tiempo de hoy crece en la parte inferior"
@@ -22,6 +22,31 @@
     "p1": "Funciona como un reloj de ajedrez. Toca Reunión y el reloj pasa a Reunión; toca Tarea y sigue adelante. Solo corre una cosa a la vez, así que nada se cuenta dos veces y nada se escapa.",
     "p2": "Los botones son lo bastante grandes como para acertar sin mirar, en un portátil, una tableta junto al escritorio o una pantalla táctil en la pared.",
     "imageAlt": "La pantalla principal con el tema oscuro Graphite: un mosaico por actividad con el tiempo de hoy, el activo resaltado"
+  },
+  "focus": {
+    "title": "¿Cómo me ayuda a concentrarme?",
+    "p1": "Tu tiempo es lo más caro que tienes. Cada toque es una pequeña decisión: a esto le doy mi tiempo ahora. No a la notificación, ni a la bandeja de entrada, ni a quien pide más alto, sino a lo que tú elegiste.",
+    "p2": "Con una sola cosa en marcha te quedas en ella y estás presente. Cuando algo te arrastra, cambiar cuesta un toque, así que notas el cambio en vez de dejarte llevar. Por la noche el resumen muestra tus horas de concentración y cuánto del día fue trabajo profundo.",
+    "label": "Cómo te ayuda a concentrarte",
+    "choice": { "title": "Tu decisión", "text": "Empezar una actividad es una elección tuya, no algo que una app adivina por ti." },
+    "one": { "title": "Una cosa a la vez", "text": "Solo corre un reloj, así que estás en una tarea, no a medias en tres." },
+    "deep": { "title": "Horas de trabajo profundo", "text": "Etiqueta las actividades como trabajo profundo o superficial y ve tus horas de concentración por día, semana o mes." },
+    "switches": { "title": "Cada cambio se ve", "text": "Una mañana dispersa aparece en la línea de tiempo como una fila de bloques cortos." }
+  },
+  "manual": {
+    "title": "¿Es un registro de tiempo automático?",
+    "p1": "No, y es a propósito. Los registros automáticos vigilan tus apps y webs y adivinan qué hacías. Aquí <strong>tú</strong> eliges la actividad: tu <strong>concentración</strong>, tu decisión de trabajar en ella. Ese momento de elegir es lo importante.",
+    "p2": "Como cada cambio es tuyo, la línea de tiempo muestra cómo pasas de verdad de una tarea a otra: cada cuánto cambias de contexto, cuánto aguantas <strong>concentrado</strong> antes de que algo interrumpa y qué horas quedan tranquilas.",
+    "label": "Por qué registrar a mano",
+    "choose": { "title": "Eliges tú", "text": "Ninguna app mirando tu pantalla, ni conjeturas que corregir después." },
+    "away": { "title": "También lejos de la pantalla", "text": "Reuniones, llamadas, una sesión en la pizarra o un libro cuentan como todo lo demás." },
+    "context": { "title": "Ve cómo cambias", "text": "Los bloques cortos y los cambios frecuentes muestran dónde el cambio de contexto se come el día." },
+    "nothing": { "title": "Nada recopilado", "text": "Sin grabar la pantalla ni títulos de ventanas: solo los toques que haces, guardados en tu dispositivo." }
+  },
+  "everyday": {
+    "title": "¿Debo registrar todos los días?",
+    "p1": "Puedes, pero no hace falta. Registra un día o una semana, mira el resultado y fíjate en cómo te sentiste. Quédate con lo aprendido, cambia tu forma de trabajar y para.",
+    "p2": "Vuelve cuando lo necesites: cuando los días se sientan dispersos, cuando pruebes una rutina nueva y quieras ver la diferencia, o simplemente para echar un vistazo. Tu historial te espera en el dispositivo."
   },
   "backdate": {
     "title": "¿Olvidaste cambiar? ¿Cómo se arregla?",
@@ -116,6 +141,8 @@
     "title": "Dale un día.",
     "lead": "Registra mañana desde el primer café hasta el último mensaje y mira la línea de tiempo por la tarde. La mayoría se sorprende.",
     "demo": "Prueba antes la demo",
-    "compare": "Cómo se compara con 13 registros de tiempo parecidos"
+    "compare": "Cómo se compara con 13 registros de tiempo parecidos",
+    "focus": "Cómo se compara con 9 apps de concentración",
+    "pomodoro": "Cómo se compara con 11 apps Pomodoro"
   }
 }

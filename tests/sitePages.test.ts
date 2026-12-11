@@ -88,7 +88,7 @@ describe('site pages', () => {
 
   it('show when a page last changed, in its language', () => {
     expect(renderPage(page('privacy'), 'en', locales)).toContain('<p class="updated">Last updated 4 November 2026</p>');
-    expect(renderPage(page('home'), 'de', locales)).toContain('<p class="updated">Zuletzt aktualisiert am 10. November 2026</p>');
+    expect(renderPage(page('home'), 'de', locales)).toContain('<p class="updated">Zuletzt aktualisiert am 11. Dezember 2026</p>');
   });
 
   it('keep the titles and descriptions short enough to show in full in search results', () => {
@@ -164,6 +164,19 @@ describe('structured data and answers', () => {
     expect(html.match(/<h2>[^<]*\?<\/h2>/g)?.length).toBe(3);
     expect(html).toContain('<table class="tools">');
     expect(html.match(/<th scope="row">/g)?.length).toBe(13);
+  });
+
+  it('compare focus and Pomodoro apps the same way, in every language, linked from every footer and the home page', () => {
+    for (const [id, rows] of [['focus', 9], ['pomodoro', 11]] as const) {
+      expect(pageLocales(page(id), locales).length).toBe(locales.length);
+      const html = renderPage(page(id), 'en', locales);
+      expect(html.match(/<h2>[^<]*\?<\/h2>/g)?.length).toBe(4);
+      expect(html.match(/<th scope="row">/g)?.length).toBe(rows);
+      const list = JSON.parse([...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)][1][1]);
+      expect(list.numberOfItems).toBe(rows);
+    }
+    expect(renderPage(page('similar'), 'de', locales)).toContain('<a href="../../de/pomodoro-apps/">Pomodoro-Apps</a>');
+    expect(renderPage(page('home'), 'de', locales)).toContain('<a href="../de/focus-apps/">Im Vergleich: 9 Fokus-Apps</a>');
   });
 
   it('link the FAQ and the contact address from every footer', () => {
