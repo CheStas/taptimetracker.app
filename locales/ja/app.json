@@ -475,7 +475,23 @@
     "charts": {
       "donut": "ドーナツ",
       "bars": "棒"
-    }
+    },
+    "trend": "推移",
+    "trendModes": {
+      "daily": "日ごと",
+      "cumulative": "累計"
+    },
+    "trendDay": "その日の経過に沿った累計時間",
+    "trendHint": "グラフを指すとその日の数値を表示",
+    "allOf": "{name}：すべて",
+    "heatmap": "ヒートマップ",
+    "heatHint": "曜日ごとの1時間あたりの平均時間",
+    "heatLast4": "過去4週間",
+    "heatAll": "すべて",
+    "heatCell": "{day} {from}–{to} · 平均 {avg} · 合計 {total}",
+    "heatPeak": "最も多い：{day} {time}",
+    "less": "少",
+    "more": "多"
   },
   "dialogs": {
     "theActivity": "活動",

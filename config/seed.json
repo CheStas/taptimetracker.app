@@ -20,7 +20,8 @@
     "summaryGroupBy": "activity",
     "summaryGroupLog": true,
     "summaryPeriod": "day",
-    "summaryShareChart": "donut"
+    "summaryShareChart": "donut",
+    "summaryTrend": "daily"
   },
   "profiles": [
     {

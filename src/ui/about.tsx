@@ -15,7 +15,7 @@ export const VERSION = `v${__APP_VERSION__}`;
 
 // The site pages sit next to the app (app/ → ../), English at the root and other languages under their code; the
 // app links to its own language's page where there is one.
-const sitePage = (path: string) => `../${locale() !== 'en' && __SITE_PAGES__[path]?.includes(locale()) ? `${locale()}/` : ''}${path}`;
+export const sitePage = (path: string) => `../${locale() !== 'en' && __SITE_PAGES__[path]?.includes(locale()) ? `${locale()}/` : ''}${path}`;
 
 const LINKS: { id: string; label: Key; path?: string }[] = [
   { id: 'what', label: 'about.what', path: '' },

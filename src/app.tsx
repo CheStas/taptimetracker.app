@@ -14,7 +14,7 @@ import { DayEditor } from './ui/dayEditor.tsx';
 import { ModalHost, closeTopModal, confirmDialog } from './ui/hooks.tsx';
 import { HoverTip, ScrollTop, type Nav } from './ui/header.tsx';
 import { openProfilePicker } from './ui/profiles.tsx';
-import { download, fmtDayShort, fmtHours, isoDay, slug } from './ui/util.ts';
+import { download, fmtDayShort, fmtDur, fmtHours, isoDay, slug } from './ui/util.ts';
 import { initLocale, onLocaleChange, t } from './i18n.ts';
 import './fonts.css';
 import './styles.css';
@@ -72,10 +72,18 @@ function App() {
     return () => document.removeEventListener('keydown', onKey);
   }, [view]);
 
+  /** The logo: Main from any page. Like `up`, a browser back when this entry was opened from Main. */
+  const home = () => {
+    if (view === 'main') return;
+    if (entry()?.from === 'main') return history.back();
+    history.replaceState(null, '', routeHash({ view: 'main' }));
+    setRoute({ view: 'main' });
+  };
   const toSettings = (section?: string) => go({ view: 'settings', section });
   const toEditor = () => go({ view: 'day-editor' });
   // The header is the same on every page, so are its buttons.
   const nav: Nav = {
+    onMain: home,
     onProfiles: () => openProfilePicker(toSettings),
     onSettings: toSettings,
     onSummary: () => go({ view: 'summary' }),
@@ -85,7 +93,7 @@ function App() {
   return (
     <>
       {view === 'main' && <Main nav={nav} onDayEditor={toEditor} />}
-      {view === 'settings' && <Settings nav={nav} section={route.section} onBack={up} onDayEditor={toEditor} />}
+      {view === 'settings' && <Settings nav={nav} section={route.section} onDayEditor={toEditor} />}
       {view === 'summary' && <Summary nav={nav} onBack={up} onDayEditor={toEditor} />}
       {view === 'day-editor' && <DayEditor nav={nav} onBack={up} />}
       <ScrollTop />
@@ -162,6 +170,7 @@ async function start() {
     if (ev === 'change') {
       applyTheme();
       syncWakeLock();
+      syncTitle();
       dailyUsage();
     }
     if (ev === 'dayClosed' && payload && state.profile.settings.autoExport) {
@@ -175,7 +184,10 @@ async function start() {
     document.addEventListener('pointerdown', () => !document.fullscreenElement && toggleFullscreen(), { once: true });
   }
 
-  setInterval(() => checkRollover(), 1000);
+  setInterval(() => {
+    checkRollover();
+    syncTitle();
+  }, 1000);
 
   render(<Root />, document.getElementById('app')!);
   document.addEventListener('visibilitychange', syncWakeLock);
@@ -194,6 +206,17 @@ async function toggleFullscreen() {
   } catch (e) {
     console.warn('Full screen unavailable:', (e as Error).message);
   }
+}
+
+/**
+ * The tab's title: the running session's time and activity ("12:05 · Writing"), so it reads from the tab strip;
+ * the app's name while idle.
+ */
+const APP_TITLE = document.title;
+function syncTitle() {
+  const open = activeSegment();
+  const title = open ? `${fmtDur(Date.now() - open.start)} · ${runningName()}` : APP_TITLE;
+  if (document.title !== title) document.title = title;
 }
 
 /** The running activity's name, or null while idle. */

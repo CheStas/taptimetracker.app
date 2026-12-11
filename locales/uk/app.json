@@ -502,7 +502,23 @@
     "charts": {
       "donut": "Кільце",
       "bars": "Смуги"
-    }
+    },
+    "trend": "Динаміка",
+    "trendModes": {
+      "daily": "За день",
+      "cumulative": "Наростаючий підсумок"
+    },
+    "trendDay": "накопичений час протягом дня",
+    "trendHint": "наведіть на графік, щоб побачити дані дня",
+    "allOf": "Усе: {name}",
+    "heatmap": "Теплова карта",
+    "heatHint": "середній час за годину в кожен день тижня",
+    "heatLast4": "останні 4 тижні",
+    "heatAll": "Усе",
+    "heatCell": "{day} {from}–{to} · сер. {avg} · разом {total}",
+    "heatPeak": "найбільше: {day} {time}",
+    "less": "Менше",
+    "more": "Більше"
   },
   "dialogs": {
     "theActivity": "Справа",

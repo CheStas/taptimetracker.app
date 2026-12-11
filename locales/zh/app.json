@@ -475,7 +475,23 @@
     "charts": {
       "donut": "环形",
       "bars": "条形"
-    }
+    },
+    "trend": "趋势",
+    "trendModes": {
+      "daily": "按天",
+      "cumulative": "累计"
+    },
+    "trendDay": "当天随时间累计的时长",
+    "trendHint": "指向图表查看某天的数值",
+    "allOf": "全部：{name}",
+    "heatmap": "热力图",
+    "heatHint": "每个星期几每小时的平均时长",
+    "heatLast4": "最近 4 周",
+    "heatAll": "全部",
+    "heatCell": "{day} {from}–{to} · 平均 {avg} · 合计 {total}",
+    "heatPeak": "最忙：{day} {time}",
+    "less": "少",
+    "more": "多"
   },
   "dialogs": {
     "theActivity": "该活动",

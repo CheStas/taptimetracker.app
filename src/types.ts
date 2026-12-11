@@ -112,4 +112,6 @@ export interface Settings {
   summaryPeriod: PeriodKind;
   /** Summary share chart: a donut or horizontal bars. */
   summaryShareChart: 'donut' | 'bars';
+  /** Summary trend: tracked time per day, or the running total over the period. */
+  summaryTrend: 'daily' | 'cumulative';
 }

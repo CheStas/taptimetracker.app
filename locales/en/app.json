@@ -484,7 +484,23 @@
     "charts": {
       "donut": "Donut",
       "bars": "Bars"
-    }
+    },
+    "trend": "Trend",
+    "trendModes": {
+      "daily": "Per day",
+      "cumulative": "Running total"
+    },
+    "trendDay": "time so far through the day",
+    "trendHint": "point at the chart for a day’s figures",
+    "allOf": "All of {name}",
+    "heatmap": "Heat map",
+    "heatHint": "average time per hour on each weekday",
+    "heatLast4": "last 4 weeks",
+    "heatAll": "All",
+    "heatCell": "{day} {from}–{to} · avg {avg} · total {total}",
+    "heatPeak": "busiest: {day} {time}",
+    "less": "Less",
+    "more": "More"
   },
   "dialogs": {
     "theActivity": "The activity",

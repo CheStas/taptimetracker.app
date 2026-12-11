@@ -40,7 +40,7 @@ const confirmDanger = (title: string, body: string, ok = t('common.delete')) => 
 const sectionId = (id: string) => id;
 const scrollTo = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
 
-export function Settings({ nav, onBack, onDayEditor, section }: { nav: Nav; onBack: () => void; onDayEditor: () => void; section?: string }) {
+export function Settings({ nav, onDayEditor, section }: { nav: Nav; onDayEditor: () => void; section?: string }) {
   const state = useAppState();
   const s = state.profile.settings;
   const live = state.activities.filter((a) => !a.archived);
@@ -71,7 +71,7 @@ export function Settings({ nav, onBack, onDayEditor, section }: { nav: Nav; onBa
 
   return (
     <div class="settings-page">
-      <AppHeader nav={nav} page="settings" title={t('settings.title')} onBack={onBack} />
+      <AppHeader nav={nav} page="settings" title={t('settings.title')} />
       <div class="settings-layout">
         <nav class="section-nav" aria-label={t('settings.sectionsLabel')}>
           {SECTIONS.map((n) => (

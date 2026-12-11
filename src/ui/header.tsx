@@ -5,7 +5,7 @@ import { activeSegment, activityById, firstStart, setSetting, state as appState,
 import { DEMO } from '../db.ts';
 import { slotColor } from '../theme.ts';
 import { fmtDur, fmtHMS, fmtClock, fmtDayShort } from './util.ts';
-import { Icon, type IconName } from './icons.tsx';
+import { Icon, Logo, type IconName } from './icons.tsx';
 import { openModal, useAppState, useNow } from './hooks.tsx';
 import { t } from '../i18n.ts';
 import { wakeLockAvailable } from './about.tsx';
@@ -13,6 +13,8 @@ import { miniWindowAvailable, toggleMiniWindow, useMiniWindowOpen } from './mini
 
 /** What the header buttons do; App passes the same object to every page. */
 export interface Nav {
+  /** The logo: Main, from every page. */
+  onMain: () => void;
   onProfiles: () => void;
   onSettings: (section?: string) => void;
   onSummary: () => void;
@@ -25,8 +27,9 @@ export type Page = 'main' | 'summary' | 'settings' | 'day-editor';
 interface Props {
   nav: Nav;
   page: Page;
-  /** Every page but Main: the page name next to the back button. */
+  /** Every page but Main: the page name next to the logo. */
   title?: string;
+  /** Only the day editor, a page inside Summary or Settings: back to where it was opened from. */
   onBack?: () => void;
 }
 
@@ -55,18 +58,22 @@ export function AppHeader({ nav, page, title, onBack }: Props) {
         </section>
       )}
       <header class="app-header">
-        {onBack ? (
-          <span class="page-title">
-            <button class="icon round" aria-label={t('common.back')} title={t('common.back')} onClick={onBack}><Icon name="back" /></button>
-            <h1>{title}<span class="muted hide-sm"> · {state.profile.name}</span></h1>
-          </span>
-        ) : state.profiles.length > 1 && (
-          <button class="prof" aria-label={t('header.switchProfile', { name: state.profile.name })} onClick={nav.onProfiles}>
-            <span class="initial">{state.profile.name.trim().charAt(0).toUpperCase()}</span>
-            <span class="name hide-sm">{state.profile.name}</span>
-            <Icon name="chevronDown" />
-          </button>
-        )}
+        {/* The logo always goes to Main; Summary and Settings are the buttons on the right, so the pages are flat. */}
+        <span class="page-title">
+          <button
+            class="home" aria-label={t('footer.mainScreen')} title={t('footer.mainScreen')} aria-current={page === 'main' ? 'page' : undefined}
+            onClick={() => (page === 'main' ? window.scrollTo({ top: 0 }) : nav.onMain())}
+          ><Logo /></button>
+          {onBack && <button class="icon round" aria-label={t('common.back')} title={t('common.back')} onClick={onBack}><Icon name="back" /></button>}
+          {title && <h1>{title}<span class="muted hide-sm"> · {state.profile.name}</span></h1>}
+          {!title && state.profiles.length > 1 && (
+            <button class="prof" aria-label={t('header.switchProfile', { name: state.profile.name })} onClick={nav.onProfiles}>
+              <span class="initial">{state.profile.name.trim().charAt(0).toUpperCase()}</span>
+              <span class="name hide-sm">{state.profile.name}</span>
+              <Icon name="chevronDown" />
+            </button>
+          )}
+        </span>
         <div class="stat">
           <span class="k">{t('header.today', { date: fmtDayShort(now) })}</span>
           <span class="v"><span class="num big">{fmtHMS(todayTotal(now))}</span>{first !== null && <span class="muted since">{t('header.since', { time: fmtClock(first) })}</span>}</span>

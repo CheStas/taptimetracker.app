@@ -32,3 +32,13 @@ export const Icon = ({ name }: { name: IconName }) => (
     aria-hidden="true" dangerouslySetInnerHTML={{ __html: PATHS[name] }}
   />
 );
+
+/** The app's logo (the same mark as the site's header and the favicon), in its own colors. */
+export const Logo = () => (
+  <svg class="logo" viewBox="0 0 512 512" aria-hidden="true">
+    <rect width="512" height="512" rx="112" fill="#2F5FCC" />
+    <rect x="96" y="136" width="148" height="240" rx="36" fill="#FFFFFF" />
+    <rect x="268" y="136" width="148" height="240" rx="36" fill="#FFFFFF" fill-opacity="0.35" />
+    <rect x="150" y="196" width="40" height="88" rx="20" fill="#2F5FCC" />
+  </svg>
+);

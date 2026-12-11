@@ -17,6 +17,7 @@ import { fmtClock, fmtHM, fmtHours, fmtHoursShort, fmtRange, fmtDayShort, target
 import { Icon } from './icons.tsx';
 import { AppHeader, type Nav } from './header.tsx';
 import { Footer } from './footer.tsx';
+import { Trend, HeatMap } from './charts.tsx';
 import { useAppState, useNow } from './hooks.tsx';
 import { intlLocale, t, tn, type Key } from '../i18n.ts';
 
@@ -132,7 +133,7 @@ function versus(p: Period) {
 // ---------- grouping ----------
 
 /** How blocks, rows and the share are colored and named: by activity, or by the options of one dimension. */
-interface Grouping {
+export interface Grouping {
   dim: Dimension | null;
   keyOf: (activityId: string) => string;
   name: (key: string) => string;
@@ -194,7 +195,7 @@ export function Summary({ nav, onBack, onDayEditor }: { nav: Nav; onBack: () => 
 
   return (
     <div class="summary-page">
-      <AppHeader nav={nav} page="summary" title={t('summary.title')} onBack={onBack} />
+      <AppHeader nav={nav} page="summary" title={t('summary.title')} />
       <div class="summary">
         {past === null ? <p class="muted">{t('summary.loading')}</p> : <>
           <PeriodCard
@@ -219,7 +220,13 @@ export function Summary({ nav, onBack, onDayEditor }: { nav: Nav; onBack: () => 
                 onOpenDay={(n) => setPeriod(periodOf('day', n, weekStart))}
               />
             )}
+            <Trend period={period} stats={stats} g={g} nameOf={nameIn(dayRecords)} weekStart={weekStart} today={today} />
             <Share period={period} stats={stats} g={g} nameOf={nameIn(dayRecords)} />
+            {/* A single day has no weekday pattern: on Day the heat map covers the 4 weeks up to it. */}
+            <HeatMap
+              days={isDay ? periodStats({ kind: 'custom', from: period.from - 27, to: period.from }, byDay, s.resetHour).days : stats.days}
+              g={g} nameOf={nameIn(dayRecords)} weekStart={weekStart} resetHour={s.resetHour} sub={isDay ? t('summary.heatLast4') : undefined}
+            />
             {isDay && (
               <Sessions
                 day={stats.days[0]} stats={stats} g={g} nameOf={nameIn(dayRecords)}
@@ -241,7 +248,7 @@ export function Summary({ nav, onBack, onDayEditor }: { nav: Nav; onBack: () => 
 /** An activity's name on a stored day: its snapshot name for a closed day, else its current name. */
 const nameIn = (records: Map<string, Day>) => (activityId: string, dayId: string | null) =>
   (dayId ? records.get(dayId)?.snapshot?.activities?.[activityId]?.name : undefined) ?? activityById(activityId)?.name ?? '?';
-type NameOf = ReturnType<typeof nameIn>;
+export type NameOf = ReturnType<typeof nameIn>;
 
 const Card = ({ label, title, hint, extra, children, class: cls = '' }: { label: string; title: ComponentChildren; hint?: ComponentChildren; extra?: ComponentChildren; children: ComponentChildren; class?: string }) => (
   <section class={`card ${cls}`} aria-label={label}>
