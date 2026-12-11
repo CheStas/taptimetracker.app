@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.14.0](https://github.com/CheStas/taptimetracker.app/compare/v0.13.0...v0.14.0) (2026-12-11)
+
+
+### Features
+
+* **app:** trend chart and heat map in Summary, live tab title, logo goes to Main, footer brand ([e2ce60e](https://github.com/CheStas/taptimetracker.app/commit/e2ce60ea41b48756916e1cf690f3e7986a24491d))
+* **site:** focus and Pomodoro app comparisons, focus story on the home page ([0674f3c](https://github.com/CheStas/taptimetracker.app/commit/0674f3c5a822dd6d09e97b5c737843bf8043810e))
+* **site:** one page per search, alternatives to aTimeLogger, Toggl and Clockify, a fixed footer ([43e86af](https://github.com/CheStas/taptimetracker.app/commit/43e86af6ff716482cabc56ab58e4cb102b3dd8d2))
+
 ## [0.13.0](https://github.com/CheStas/taptimetracker.app/compare/v0.12.0...v0.13.0) (2026-11-27)
 
 
