@@ -1,0 +1,91 @@
+{
+  "title": "11 Pomodoro uygulaması karşılaştırması — Tap Time Tracker",
+  "description": "TickTick, Pomodor, Flowtime zamanlayıcıları, Toggl Track, Be Focused, Focus To-Do, Pomofocus ve diğerleri, Tap Time Tracker’a ne kadar yakın olduklarına göre.",
+  "heading": "Pomodoro uygulamaları karşılaştırması",
+  "intro": "Bir Pomodoro uygulaması zamanlayıcı çalıştırır, genellikle 25 dakika çalışma ve ardından bir mola, ve süreyi iş ya da etiket başına sayar. Tap Time Tracker’da geri sayım yoktur: bir etkinliğe dokun, saati sen başka birine dokunana kadar ileri sayar; böylece molalar dahil <strong>bütün günü</strong> kaydeder. Bu uygulamalar, kaydettikleri şey açısından <strong>en benzerden en az benzere</strong> sıralanmıştır.",
+  "best": {
+    "q": "Tap Time Tracker’a en çok benzeyen Pomodoro uygulaması hangisi?",
+    "a": "En yakını TickTick’in Focus zamanlayıcısı: oturumlar bir işe bağlıdır, kronometre modu ileri sayar, unutulan bir zamanlayıcı kısaltılabilir ve toplamlar gün, hafta ve ay bazında görünür. En yakın web uygulaması Pomodor: etiketleri ve grafikleri olan, çevrimdışı çalışan, kurulabilir bir sayfa. Flowtime zamanlayıcıları ileri sayan saati paylaşır."
+  },
+  "different": {
+    "q": "Tap Time Tracker onların yapmadığı neyi yapar?"
+  },
+  "takeaway": {
+    "lead": "<strong>Kısacası:</strong> hiçbiri şunların hepsini bir arada sunmaz:",
+    "day": "molanın da sadece bir etkinlik olduğu, ileri sayan tek bir saatte bütün gün",
+    "switch": "etkinlik başına büyük bir düğme: tek dokunuş çalışanı durdurur ve sonrakini başlatır",
+    "backdate": "süreyi o sırada çalışan etkinlikten alan “şu saatten beri etkin…” geriye dönük kayıt",
+    "web": "çevrimdışı çalışan, hesap gerektirmeyen ve hiçbir şey yüklemeyen ücretsiz bir web sayfası"
+  },
+  "theirs": {
+    "q": "Pomodoro uygulamaları Tap Time Tracker’ın yapmadığı neyi yapar?",
+    "a": "Tap Time Tracker’da <strong>geri sayım</strong>, mola zamanlayıcısı ya da alarm yoktur: hiçbir şey sana durmanı söylemez. Seni çalıştıran 25/5 ritmiyse, ritim için bir Pomodoro zamanlayıcısı kullan, günün kaydı için de etkinliklerine Tap Time Tracker’da dokun; günlük hedefi olan bir mola etkinliği yeterince mola verip vermediğini gösterir."
+  },
+  "compare": {
+    "q": "11 uygulama nasıl karşılaştırılıyor?",
+    "a": "Her satır, uygulamanın nerede çalıştığını, Tap Time Tracker ile ortak yanını ve nasıl ayrıldığını gösterir."
+  },
+  "rank": "#",
+  "app": "Uygulama",
+  "platform": "Platform",
+  "similar": "Neden benzer",
+  "differences": "Başlıca farklar",
+  "tools": {
+    "t1": {
+      "platform": "TickTick görev uygulamasının parçası (web, telefon, masaüstü); ücretsiz + premium",
+      "similar": "Odak oturumları <strong>bir işe bağlıdır</strong>; Pomo geri sayımının yanında <strong>kronometre (ileri sayım) modu</strong> vardır; zamanlayıcıyı durdurmayı unuttuysan <strong>süre düzenlenebilir</strong>. Gün, hafta ve ay toplamları.",
+      "differences": "Önce bir görev uygulaması; bulut hesabı; bir seferde tek oturum, günlük zaman çizelgesi değil"
+    },
+    "t2": {
+      "platform": "Web uygulaması (PWA), açık kaynak; ücretsiz",
+      "similar": "<strong>Çevrimdışı çalışan</strong>, <strong>kurulabilir bir web sayfası</strong>: her oturum bir <strong>etiket</strong> alır, grafikler etiket başına süreyi ve en verimli günleri gösterir (<a href=\"https://github.com/yangkennyk/pomodor\">kaynak</a>).",
+      "differences": "Geri sayımlı oturumlar; geçmiş yalnızca oturum açınca eşitlenir"
+    },
+    "t3": {
+      "platform": "Chrome uzantısı, web, iPhone",
+      "similar": "Tap Time Tracker’ın saatine en yakın Pomodoro çeşidi: çalışma sen durdurana kadar <strong>ileri sayar</strong>, mola da ondan kazanılır (çoğu zaman çalışma ÷ 5). <a href=\"https://chromewebstore.google.com/detail/jnbjellpampgpcliefjjaffaafcfmnoh\">Flowtime Timer</a> ayrıca <strong>iş başına süreyi</strong> tutar.",
+      "differences": "Molalar etrafında kurulu; bir seferde tek iş, az geçmiş ya da düzenleme"
+    },
+    "t4": {
+      "platform": "Toggl Track masaüstü uygulaması (Windows, macOS); ücretsiz + ücretli",
+      "similar": "<strong>Değiştirilebilen zamanlayıcıları</strong> ve düzenlenebilir kayıtları olan tam bir zaman takip aracı; Pomodoro burada çalışan zamanlayıcının üstünde bir <strong>mola hatırlatıcısıdır</strong> (<a href=\"https://support.toggl.com/how-to-enable-the-pomodoro-timer\">yardım</a>).",
+      "differences": "Bulut hesabı; proje ve faturalama odaklı; büyük düğmeli pano yok"
+    },
+    "t5": {
+      "platform": "Mac, iPhone, iPad; ücretsiz + tek seferlik Pro",
+      "similar": "Gün, hafta ya da herhangi bir dönem için ilerlemesi görünen <strong>görevler</strong>; Pro <strong>etiketler</strong>, filtreler ve <strong>CSV dışa aktarma</strong> ekler.",
+      "differences": "Geri sayımlı aralıklar; yalnızca Apple; engelleme ve dışa aktarma Pro gerektirir"
+    },
+    "t6": {
+      "platform": "iPhone, Android, Windows, Mac, Chrome; ücretsiz + premium",
+      "similar": "Zamanlayıcı ve görev listesi, <strong>proje başına süre</strong> ve odak süresi eğilimi.",
+      "differences": "Görev odaklı; geri sayımlı oturumlar; eşitleme premium gerektirir"
+    },
+    "t7": {
+      "platform": "Web sayfası, masaüstü uygulamaları; ücretsiz + premium",
+      "similar": "Başlamak için kayıt gerektirmeyen bir <strong>web</strong> zamanlayıcısı: tahmini pomodorolu görevler ve tek tıklık şablonlar; premium <strong>proje başına süre</strong> ve CSV dışa aktarma ekler.",
+      "differences": "Raporlar hesap (bulut) gerektirir; geri sayımlı oturumlar"
+    },
+    "t8": {
+      "platform": "iPhone, iPad, Mac; ücretsiz + abonelik",
+      "similar": "Kendi zamanlayıcı ayarları olan görevler, seçilen günlerde odak hatırlatıcıları ve tamamlanan oturumların istatistikleri.",
+      "differences": "Klasik 25/5 geri sayımları; yalnızca Apple"
+    },
+    "t9": {
+      "platform": "Web sayfası + Chrome uzantısı; ücretsiz",
+      "similar": "Üç modlu bir <strong>web</strong> zamanlayıcısı (Pomodoro, özel Marinara aralıkları, mutfak zamanlayıcısı); uzantı geçmiş ve istatistik tutar.",
+      "differences": "Önce bir zamanlayıcı: web sayfasında görev, etiket ya da etkinlik başına toplam yok"
+    },
+    "t10": {
+      "platform": "Linux, Windows, Mac; açık kaynak (MIT)",
+      "similar": "Görev listesi, her zaman üstte modu ve tam ekran molaları olan bir masaüstü uygulaması; buradaki mini pencere gibi (<a href=\"https://github.com/zidoro/pomatez\">kaynak</a>).",
+      "differences": "Görev başına süre toplamı yok; yalnızca geri sayım"
+    },
+    "t11": {
+      "platform": "GNOME masaüstü (Linux); açık kaynak (GPL-3.0)",
+      "similar": "Çevrimdışı ve hesapsız çalışan yerel Linux zamanlayıcıları.",
+      "differences": "Yalnızca zamanlayıcı: görev, etiket ya da etkinlik başına toplam yok"
+    }
+  },
+  "sources": "Kasım ve Aralık 2026’da araştırıldı. Açıklamalar her uygulamanın mağaza sayfasından, web sitesinden veya kaynak kodundan ve üçüncü taraf incelemelerinden alındı; hiçbir şey yüklenmedi ya da denenmedi. Fiyatlar ve özellikler değişir; uygulamanın kendi sayfasını kontrol et."
+}

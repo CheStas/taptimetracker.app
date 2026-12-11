@@ -42,6 +42,40 @@
 
     <section class="feature flip">
       <div class="copy">
+        <h2>{{focus.title}}</h2>
+        <p>{{focus.p1}}</p>
+        <p>{{focus.p2}}</p>
+      </div>
+      <ul class="vault kinds" aria-label="{{focus.label|attr}}">
+        <li><strong>{{focus.choice.title}}</strong> {{focus.choice.text}}</li>
+        <li><strong>{{focus.one.title}}</strong> {{focus.one.text}}</li>
+        <li><strong>{{focus.deep.title}}</strong> {{focus.deep.text}}</li>
+        <li><strong>{{focus.switches.title}}</strong> {{focus.switches.text}}</li>
+      </ul>
+    </section>
+
+    <section class="feature">
+      <div class="copy">
+        <h2>{{manual.title}}</h2>
+        <p>{{manual.p1}}</p>
+        <p>{{manual.p2}}</p>
+      </div>
+      <ul class="vault kinds" aria-label="{{manual.label|attr}}">
+        <li><strong>{{manual.choose.title}}</strong> {{manual.choose.text}}</li>
+        <li><strong>{{manual.away.title}}</strong> {{manual.away.text}}</li>
+        <li><strong>{{manual.context.title}}</strong> {{manual.context.text}}</li>
+        <li><strong>{{manual.nothing.title}}</strong> {{manual.nothing.text}}</li>
+      </ul>
+    </section>
+
+    <section class="private everyday">
+      <h2>{{everyday.title}}</h2>
+      <p>{{everyday.p1}}</p>
+      <p>{{everyday.p2}}</p>
+    </section>
+
+    <section class="feature flip">
+      <div class="copy">
         <h2>{{backdate.title}}</h2>
         <p>{{backdate.p1}}</p>
         {{@steps:backdate}}
@@ -149,6 +183,7 @@
         <a class="button" href="{{@app}}?demo">{{closing.demo}}</a>
       </div>
       <p class="fine"><a href="{{@href:similar}}">{{closing.compare}}</a></p>
+      <p class="fine more"><a href="{{@href:focus}}">{{closing.focus}}</a> · <a href="{{@href:pomodoro}}">{{closing.pomodoro}}</a></p>
     </section>
   </main>
   {{@footer}}

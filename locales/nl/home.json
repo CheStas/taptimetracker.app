@@ -12,7 +12,7 @@
   },
   "hero": {
     "title": "Weet waar je dag echt gebleven is",
-    "lead": "Tap Time Tracker is gratis tijdregistratie met één tik: één grote knop voor alles wat je doet. Tik als je wisselt. ’s Avonds zie je de meetings, de reviews en de ‘snelle vraagjes’ uur voor uur op een rij, zonder ook maar één urenstaat in te vullen. En het blijft van jou: geen account, en niets wat je bijhoudt verlaat ooit je apparaat.",
+    "lead": "Tap Time Tracker is een gratis tijdregistratie met één tik die je helpt te focussen: één grote knop voor alles wat je doet. Tik als je wisselt, en de klok volgt je aandacht. ’s Avonds zie je je focusuren en diep werk naast de vergaderingen, de reviews en de ‘snelle vragen’, uur voor uur, zonder één urenstaat in te vullen. En het blijft van jou: geen account, en niets wat je bijhoudt verlaat je apparaat.",
     "demo": "Probeer de live demo",
     "fine": "De demo draait op drie weken voorbeelddata in een eigen zandbak. Niets wat je daar doet raakt je echte registratie. Gratis.",
     "imageAlt": "Tikken tussen activiteiten: de lopende tegel licht op en de tijdlijn van vandaag groeit onderaan mee"
@@ -22,6 +22,31 @@
     "p1": "Het werkt als een schaakklok. Tik op Meeting en de klok loopt voor Meeting; tik op Taak en hij gaat verder. Er loopt maar één ding tegelijk, dus niets wordt dubbel geteld en niets glipt erdoorheen.",
     "p2": "De knoppen zijn groot genoeg om zonder te kijken te raken, op een laptop, een tablet naast je bureau of een touchscreen aan de muur.",
     "imageAlt": "Het hoofdscherm in het donkere thema Graphite: één tegel per activiteit met de tijd van vandaag, de lopende gemarkeerd"
+  },
+  "focus": {
+    "title": "Hoe helpt het me focussen?",
+    "p1": "Je tijd is het kostbaarste wat je hebt. Elke tik is een kleine beslissing: hier geef ik nu mijn tijd aan. Niet aan de melding, niet aan de inbox, niet aan wie het hardst vraagt, maar aan wat jij hebt gekozen.",
+    "p2": "Met één ding tegelijk blijf je erbij en ben je er helemaal. Trekt iets je weg, dan kost wisselen een tik, dus je merkt de wissel op in plaats van af te dwalen. ’s Avonds laat het overzicht je focusuren zien en hoeveel van de dag diep werk was.",
+    "label": "Hoe bijhouden helpt bij focus",
+    "choice": { "title": "Jouw beslissing", "text": "Een activiteit starten is jouw keuze, niet iets wat een app voor je raadt." },
+    "one": { "title": "Eén ding tegelijk", "text": "Er loopt maar één klok, dus je zit in één taak, niet half in drie." },
+    "deep": { "title": "Uren diep werk", "text": "Label activiteiten als diep of oppervlakkig werk en zie je focusuren per dag, week of maand." },
+    "switches": { "title": "Elke wissel is zichtbaar", "text": "Een versnipperde ochtend verschijnt op de tijdlijn als een rij korte blokken." }
+  },
+  "manual": {
+    "title": "Is het een automatische tijdregistratie?",
+    "p1": "Nee, en dat is bewust zo. Automatische trackers kijken mee met je apps en websites en raden wat je deed. Hier kies <strong>jij</strong> de activiteit: jouw <strong>focus</strong>, jouw besluit om eraan te werken. Dat moment van kiezen is waar het om draait.",
+    "p2": "Omdat elke wissel van jou komt, laat de tijdlijn zien hoe je echt tussen taken beweegt: hoe vaak je van context wisselt, hoe lang je in <strong>focus</strong> blijft voordat er iets tussenkomt, en welke uren rustig blijven.",
+    "label": "Waarom met de hand bijhouden",
+    "choose": { "title": "Jij kiest", "text": "Geen app die je scherm in de gaten houdt, en geen gokwerk om later te corrigeren." },
+    "away": { "title": "Ook weg van het scherm", "text": "Vergaderingen, telefoontjes, een sessie aan het whiteboard of een boek tellen net zo mee." },
+    "context": { "title": "Zie hoe je wisselt", "text": "Korte blokken en vaak wisselen laten zien waar contextwisselingen de dag opeten." },
+    "nothing": { "title": "Niets verzameld", "text": "Geen schermopnames en geen venstertitels: alleen de tikken die je zelf doet, bewaard op je apparaat." }
+  },
+  "everyday": {
+    "title": "Moet ik elke dag bijhouden?",
+    "p1": "Dat kan, maar het hoeft niet. Houd één dag of één week bij, bekijk het resultaat en let op hoe je je voelde. Neem mee wat je geleerd hebt, verander hoe je werkt, en stop.",
+    "p2": "Kom terug als je het nodig hebt: als de dagen versnipperd voelen, als je een nieuwe routine probeert en het verschil wilt zien, of gewoon om even te kijken. Je geschiedenis wacht op je apparaat tot de volgende keer."
   },
   "backdate": {
     "title": "Vergeten te wisselen? Hoe herstel ik dat?",
@@ -116,6 +141,8 @@
     "title": "Geef het één dag.",
     "lead": "Houd morgen alles bij van de eerste koffie tot het laatste bericht en bekijk ’s avonds de tijdlijn. De meeste mensen zijn verrast.",
     "demo": "Probeer eerst de demo",
-    "compare": "Zo verhoudt het zich tot 13 vergelijkbare tijdregistratie-apps"
+    "compare": "Zo verhoudt het zich tot 13 vergelijkbare tijdregistratie-apps",
+    "focus": "Zo verhoudt het zich tot 9 focus-apps",
+    "pomodoro": "Zo verhoudt het zich tot 11 Pomodoro-apps"
   }
 }

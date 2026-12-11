@@ -1,0 +1,81 @@
+{
+  "title": "集中アプリ 9 本を比較 — Tap Time Tracker",
+  "description": "Track Focus、Session、Rize、RescueTime、Forest、Opal、Freedom、Focusmate、ディープワーク用タイマーを、Tap Time Tracker に近い順に比較。",
+  "heading": "集中アプリの比較",
+  "intro": "集中アプリは、ディープワークを始め、気が散るものを遠ざけ、集中できた時間を確かめるのを助けてくれます。Tap Time Tracker は同じ問いに反対側から取り組みます。<strong>一日全体</strong>を一度にひとつの活動として記録し、ディープワーク／シャローワークのようなカテゴリーで、そのうちどれだけが集中だったかを示します。以下のアプリは、記録する内容が<strong>似ている順</strong>に並んでいます。",
+  "best": {
+    "q": "Tap Time Tracker にいちばん近い集中アプリはどれですか？",
+    "a": "iPhone と iPad の Track Focus です。カテゴリー別のセッション、ディープフォーカスの 1 日の目標、始め忘れたセッションのあとからの追加、端末内に保存されるデータ。Session（Apple）やディープワーク用タイマーも近いです。ただし、どれも記録するのは集中セッションだけで一日の残りは含まれず、ブラウザで動くものはありません。"
+  },
+  "different": {
+    "q": "Tap Time Tracker にあって、ほかのアプリにないものは？"
+  },
+  "takeaway": {
+    "lead": "<strong>まとめると：</strong>次のすべてを兼ね備えたアプリはありません。",
+    "day": "集中の時間だけでなく、会議、メール、休憩も含めた一日全体をひとつの時計で",
+    "switch": "セッションを開始したり名前を付けたり終了したりせず、ワンタップで切り替え",
+    "backdate": "動いていた活動から時間を差し引く「〜から開始」のさかのぼり記録",
+    "web": "オフラインで動き、アカウント不要で何もアップロードしない無料のウェブページ"
+  },
+  "theirs": {
+    "q": "集中アプリにあって、Tap Time Tracker にないものは？",
+    "a": "Tap Time Tracker はアプリやウェブサイトを<strong>ブロック</strong>せず、カウントダウンではなくカウントアップで、リマインダーやセッション終了の通知も送りません。スマートフォンをしっかりロックしたいなら Opal や Freedom のようなブロッカーと組み合わせてください。集中がどこへ行ったかを知りたいなら、Tap Time Tracker のサマリーが自分で決めたカテゴリーで一日をまとめてくれます。"
+  },
+  "compare": {
+    "q": "9 本のアプリはどう違いますか？",
+    "a": "各行に、アプリが動く場所、Tap Time Tracker との共通点、違いを示しています。"
+  },
+  "rank": "#",
+  "app": "アプリ",
+  "platform": "プラットフォーム",
+  "similar": "似ている点",
+  "differences": "主な違い",
+  "tools": {
+    "t1": {
+      "platform": "iPhone、iPad。無料＋サブスクリプション",
+      "similar": "集中セッションを開始・停止し、それぞれに<strong>カテゴリー</strong>と短い目的を付けます。<strong>ディープフォーカスの 1 日の目標</strong>があり、始め忘れたセッションは<strong>あとから追加</strong>できます。日・週・月・年の統計で上位のカテゴリーがわかります。ローカルバックアップ、データ収集なし。",
+      "differences": "記録するのは集中セッションだけ。活動間の切り替えはなし。Apple のみ"
+    },
+    "t2": {
+      "platform": "Mac、iPhone、iPad。無料＋サブスクリプション",
+      "similar": "各セッションは<strong>目的</strong>と<strong>カテゴリー</strong>から始まり、統計で集中時間の行き先がわかります。Mac のメニューバーにタイマー。",
+      "differences": "カウントダウン方式。Mac でウェブサイトやアプリをブロック。全機能にはサブスクリプション"
+    },
+    "t3": {
+      "platform": "iPhone、Mac。無料＋サブスクリプション",
+      "similar": "<a href=\"https://apps.apple.com/app/id6758516296\">Deep Work: Focus &amp; Flow</a> は時間を<strong>ディープワークとシャローワーク</strong>に分けて週のディープな時間を示し、<a href=\"https://apps.apple.com/app/id6759097605\">Deep Focus</a> は<strong>1 日の目標</strong>とヒートマップを表示します。ここで活動にディープ／シャローのタグを付けるのと同じ考え方です。",
+      "differences": "決められた集中ブロック。それ以外の時間は記録されない。Apple のみ"
+    },
+    "t4": {
+      "platform": "Mac、Windows。サブスクリプション",
+      "similar": "<strong>勤務日全体</strong>を記録してカテゴリーやプロジェクトに分類し、集中スコアとセッションタイマーを備えます（<a href=\"https://thebusinessdive.com/rize-review\">レビュー</a>）。",
+      "differences": "自動：使っているアプリやサイトを監視。パソコンの時間のみ。アカウントとサブスクリプション"
+    },
+    "t5": {
+      "platform": "Windows、Mac、スマートフォン。無料＋プレミアム",
+      "similar": "一日の時間を<strong>カテゴリー</strong>に分け、1 日の目標を設定。プレミアムで Focus Sessions（<a href=\"https://help.rescuetime.com/article/387-rescuetime-plans\">プラン</a>）。",
+      "differences": "アプリやサイトを自動で記録。クラウドのアカウント。会議や画面の外の作業は手入力が必要"
+    },
+    "t6": {
+      "platform": "iPhone（有料）、Android（無料＋アプリ内課金）、ブラウザ拡張",
+      "similar": "セッションごとに<strong>タグ</strong>とメモ、タグ別の時間を日・週ごとに表示、過去のセッションのタイムライン。",
+      "differences": "離れてはいけないカウントダウンの木。スマートフォンから離れることが目的"
+    },
+    "t7": {
+      "platform": "iPhone、Android。サブスクリプション",
+      "similar": "集中セッションと、集中した時間と気が散った時間を示す <strong>Focus Score</strong>、週間レポート。",
+      "differences": "スクリーンタイムのブロッカー。測るのはスマートフォンの使用で、何に取り組んだかではない"
+    },
+    "t8": {
+      "platform": "Windows、Mac、iOS、Android、Chrome。サブスクリプション",
+      "similar": "すべての端末で同時に動く、予約した<strong>繰り返しの集中セッション</strong>。",
+      "differences": "時間の記録や作業ごとの合計がないブロッカー。アカウントとサブスクリプション"
+    },
+    "t9": {
+      "platform": "ウェブ（ビデオ通話）。週 3 セッション無料＋有料",
+      "similar": "<strong>ボディダブリング</strong>：25・50・75 分のビデオセッションを相手と予約し、何に取り組むかを伝えます。セッション数が集中の習慣を示します。",
+      "differences": "カメラ、相手、アカウントが必要。記録するのはセッションで、一日の行き先ではない"
+    }
+  },
+  "sources": "2026 年 12 月に調査。各アプリのストア掲載情報やウェブサイト、第三者のレビューをもとに記述しており、インストールや試用はしていません。価格や機能は変わるため、各アプリのページを確認してください。"
+}

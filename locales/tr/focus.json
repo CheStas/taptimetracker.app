@@ -1,0 +1,81 @@
+{
+  "title": "9 odak uygulaması karşılaştırması — Tap Time Tracker",
+  "description": "Track Focus, Session, Rize, RescueTime, Forest, Opal, Freedom, Focusmate ve derin çalışma zamanlayıcıları, Tap Time Tracker’a ne kadar yakın olduklarına göre.",
+  "heading": "Odak uygulamaları karşılaştırması",
+  "intro": "Odak uygulamaları derin çalışmaya başlamana, dikkat dağıtıcıları uzak tutmana ve kaç odak saati topladığını görmene yardım eder. Tap Time Tracker aynı soruya öbür taraftan yaklaşır: <strong>bütün günü</strong>, bir seferde tek etkinlik olarak kaydeder; derin ya da yüzeysel çalışma gibi bir kategori de bunun ne kadarının odak olduğunu gösterir. Bu uygulamalar, kaydettikleri şey açısından <strong>en benzerden en az benzere</strong> sıralanmıştır.",
+  "best": {
+    "q": "Tap Time Tracker’a en çok benzeyen odak uygulaması hangisi?",
+    "a": "iPhone ve iPad’de Track Focus: kategoriye göre oturumlar, günlük derin odak hedefi, başlatmayı unuttuğun oturumları sonradan ekleme ve cihazda kalan veriler. Session (Apple) ve derin çalışma zamanlayıcıları da yakındır. Hepsi yalnızca odak oturumlarını kaydeder, günün geri kalanını değil, ve hiçbiri tarayıcıda çalışmaz."
+  },
+  "different": {
+    "q": "Tap Time Tracker onların yapmadığı neyi yapar?"
+  },
+  "takeaway": {
+    "lead": "<strong>Kısacası:</strong> hiçbiri şunların hepsini bir arada sunmaz:",
+    "day": "bütün gün tek bir saatte: yalnızca odak blokları değil, odak, toplantılar, e-posta ve molalar",
+    "switch": "başlatılacak, adlandırılacak ya da bitirilecek bir oturum olmadan tek dokunuşla geçiş",
+    "backdate": "süreyi o sırada çalışan etkinlikten alan “şu saatten beri etkin…” geriye dönük kayıt",
+    "web": "çevrimdışı çalışan, hesap gerektirmeyen ve hiçbir şey yüklemeyen ücretsiz bir web sayfası"
+  },
+  "theirs": {
+    "q": "Odak uygulamaları Tap Time Tracker’ın yapmadığı neyi yapar?",
+    "a": "Tap Time Tracker uygulamaları ya da web sitelerini <strong>engellemez</strong>, geri değil ileri sayar ve hatırlatıcı ya da oturum sonu bildirimi göndermez. Telefonunda sıkı bir kilit gerekiyorsa Opal veya Freedom gibi bir engelleyiciyle birlikte kullan; odağının nereye gittiğini görmek istiyorsan Tap Time Tracker’ın özeti günü kendi kategorilerine göre gruplar."
+  },
+  "compare": {
+    "q": "9 uygulama nasıl karşılaştırılıyor?",
+    "a": "Her satır, uygulamanın nerede çalıştığını, Tap Time Tracker ile ortak yanını ve nasıl ayrıldığını gösterir."
+  },
+  "rank": "#",
+  "app": "Uygulama",
+  "platform": "Platform",
+  "similar": "Neden benzer",
+  "differences": "Başlıca farklar",
+  "tools": {
+    "t1": {
+      "platform": "iPhone, iPad; ücretsiz + abonelik",
+      "similar": "Her biri bir <strong>kategori</strong> ve kısa bir niyet taşıyan odak oturumları başlat ve durdur; <strong>günlük derin odak hedefi</strong>; başlatmayı unuttuğun bir oturum <strong>sonradan eklenebilir</strong>. Gün, hafta, ay ve yıl istatistikleri öne çıkan kategorileri gösterir. Yerel yedekler, veri toplanmaz.",
+      "differences": "Yalnızca odak oturumlarını kaydeder; etkinlikler arasında geçiş yok; yalnızca Apple"
+    },
+    "t2": {
+      "platform": "Mac, iPhone, iPad; ücretsiz + abonelik",
+      "similar": "Her oturum bir <strong>niyet</strong> ve bir <strong>kategoriyle</strong> başlar; istatistikler odak süresinin nereye gittiğini gösterir; Mac menü çubuğunda zamanlayıcı.",
+      "differences": "Geri sayımlı oturumlar; Mac’te web sitelerini ve uygulamaları engeller; tüm özellikler için abonelik"
+    },
+    "t3": {
+      "platform": "iPhone, Mac; ücretsiz + abonelik",
+      "similar": "<a href=\"https://apps.apple.com/app/id6758516296\">Deep Work: Focus &amp; Flow</a> zamanı <strong>derin ve yüzeysel çalışma</strong> olarak ayırır ve haftalık derin saatleri gösterir; <a href=\"https://apps.apple.com/app/id6759097605\">Deep Focus</a> <strong>günlük hedef</strong> koyar ve ısı haritası gösterir. Burada etkinlikleri derin ya da yüzeysel diye etiketlemekle aynı fikir.",
+      "differences": "Önceden ayarlı odak blokları; bunların dışındaki gün kaydedilmez; yalnızca Apple"
+    },
+    "t4": {
+      "platform": "Mac, Windows; abonelik",
+      "similar": "<strong>Bütün iş gününü</strong> takip eder ve kategorilere, projelere ayırır; odak puanı ve oturum zamanlayıcısı vardır (<a href=\"https://thebusinessdive.com/rize-review\">inceleme</a>).",
+      "differences": "Otomatik: hangi uygulama ve siteleri kullandığını izler; yalnızca bilgisayar süresi; hesap ve abonelik"
+    },
+    "t5": {
+      "platform": "Windows, Mac, telefonlar; ücretsiz + premium",
+      "similar": "Günün süresini günlük hedeflerle <strong>kategorilere</strong> ayırır; premium’da Focus Sessions (<a href=\"https://help.rescuetime.com/article/387-rescuetime-plans\">planlar</a>).",
+      "differences": "Uygulama ve web sitelerinin otomatik takibi; bulut hesabı; toplantılar ya da ekran dışı işler elle girilmeli"
+    },
+    "t6": {
+      "platform": "iPhone (ücretli), Android (ücretsiz + uygulama içi satın alma), tarayıcı uzantısı",
+      "similar": "Not alanıyla oturum başına <strong>etiketler</strong>, gün ve hafta bazında etiket başına süre, geçmiş oturumların zaman çizelgesi.",
+      "differences": "Terk etmemen gereken geri sayımlı bir ağaç; seni telefondan uzak tutmayı amaçlar"
+    },
+    "t7": {
+      "platform": "iPhone, Android; abonelik",
+      "similar": "Odaklı ve dağınık süreyi gösteren bir <strong>Focus Score</strong> ile odak oturumları ve haftalık rapor.",
+      "differences": "Bir ekran süresi engelleyicisi: neyle çalıştığını değil, telefon kullanımını ölçer"
+    },
+    "t8": {
+      "platform": "Windows, Mac, iOS, Android, Chrome; abonelik",
+      "similar": "Tüm cihazlarda aynı anda planlı, <strong>tekrarlanan odak oturumları</strong>.",
+      "differences": "Zaman kaydı ya da iş başına toplamı olmayan bir engelleyici; hesap ve abonelik"
+    },
+    "t9": {
+      "platform": "Web (görüntülü görüşme); haftada 3 ücretsiz oturum + ücretli",
+      "similar": "<strong>Body doubling</strong>: bir partnerle 25, 50 ya da 75 dakikalık görüntülü bir oturum ayırt ve ne üzerinde çalışacağını söyle; oturum sayısı odak alışkanlığını gösterir.",
+      "differences": "Kamera, partner ve hesap gerekir; gününün nereye gittiğini değil, oturumları kaydeder"
+    }
+  },
+  "sources": "Aralık 2026’da araştırıldı. Açıklamalar her uygulamanın mağaza sayfasından veya web sitesinden ve üçüncü taraf incelemelerinden alındı; hiçbir şey yüklenmedi ya da denenmedi. Fiyatlar ve özellikler değişir; uygulamanın kendi sayfasını kontrol et."
+}

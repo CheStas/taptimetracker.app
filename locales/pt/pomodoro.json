@@ -1,0 +1,91 @@
+{
+  "title": "11 apps Pomodoro comparados — Tap Time Tracker",
+  "description": "TickTick, Pomodor, timers Flowtime, Toggl Track, Be Focused, Focus To-Do, Pomofocus e mais apps Pomodoro, ordenados pela semelhança com o Tap Time Tracker.",
+  "heading": "Apps Pomodoro comparados",
+  "intro": "Um app Pomodoro roda um timer, geralmente 25 minutos de trabalho e depois uma pausa, e soma o tempo por tarefa ou etiqueta. O Tap Time Tracker não tem contagem regressiva: toque em uma atividade e o relógio dela conta para cima até você tocar em outra, então ele registra <strong>o dia inteiro</strong>, pausas incluídas. Estes apps estão ordenados <strong>do mais para o menos parecido</strong> no que registram.",
+  "best": {
+    "q": "Qual app Pomodoro é mais parecido com o Tap Time Tracker?",
+    "a": "O timer Focus do TickTick é o mais próximo: as sessões ficam ligadas a uma tarefa, um modo cronômetro conta para cima, um timer esquecido pode ser encurtado e os totais aparecem por dia, semana e mês. O Pomodor é o app web mais próximo: uma página instalável com etiquetas e gráficos que funciona offline. Os timers Flowtime compartilham o relógio que conta para cima."
+  },
+  "different": {
+    "q": "O que o Tap Time Tracker faz que eles não fazem?"
+  },
+  "takeaway": {
+    "lead": "<strong>Em resumo:</strong> nenhum combina tudo isto:",
+    "day": "o dia inteiro em um só relógio que conta para cima, onde uma pausa é só mais uma atividade",
+    "switch": "um botão grande por atividade: um toque para a que está rodando e inicia a próxima",
+    "backdate": "o “ativa desde…” retroativo que tira o tempo do que estava rodando",
+    "web": "uma página web gratuita que funciona offline, sem conta e sem enviar nada"
+  },
+  "theirs": {
+    "q": "O que os apps Pomodoro fazem que o Tap Time Tracker não faz?",
+    "a": "O Tap Time Tracker não tem <strong>contagem regressiva</strong>, nem timer de pausa, nem alarme: nada avisa você para parar. Se é o ritmo 25/5 que mantém você em movimento, use um timer Pomodoro para o ritmo e toque nas suas atividades no Tap Time Tracker para o registro do dia; uma atividade de pausa com meta diária mostra se você descansou o suficiente."
+  },
+  "compare": {
+    "q": "Como os 11 apps se comparam?",
+    "a": "Cada linha mostra onde o app roda, o que ele tem em comum com o Tap Time Tracker e no que é diferente."
+  },
+  "rank": "#",
+  "app": "App",
+  "platform": "Plataforma",
+  "similar": "No que é parecido",
+  "differences": "Principais diferenças",
+  "tools": {
+    "t1": {
+      "platform": "Parte do app de tarefas TickTick (web, celular, desktop); grátis + premium",
+      "similar": "As sessões de foco ficam <strong>ligadas a uma tarefa</strong>; além da contagem regressiva Pomo há um <strong>modo cronômetro (para cima)</strong>; a <strong>duração pode ser editada</strong> se você esqueceu de parar o timer. Totais por dia, semana e mês.",
+      "differences": "Antes de tudo um app de tarefas; conta na nuvem; uma sessão de cada vez, não uma linha do tempo do dia"
+    },
+    "t2": {
+      "platform": "App web (PWA), código aberto; grátis",
+      "similar": "Uma <strong>página web instalável</strong> que <strong>funciona offline</strong>: cada sessão recebe uma <strong>etiqueta</strong>, e os gráficos mostram o tempo por etiqueta e os dias mais produtivos (<a href=\"https://github.com/yangkennyk/pomodor\">código</a>).",
+      "differences": "Sessões em contagem regressiva; o histórico só sincroniza depois de entrar na conta"
+    },
+    "t3": {
+      "platform": "Extensão do Chrome, web, iPhone",
+      "similar": "A variante do Pomodoro mais próxima do relógio do Tap Time Tracker: o trabalho <strong>conta para cima</strong> até você parar, e a pausa é ganha a partir dele (muitas vezes trabalho ÷ 5). O <a href=\"https://chromewebstore.google.com/detail/jnbjellpampgpcliefjjaffaafcfmnoh\">Flowtime Timer</a> também guarda o <strong>tempo por tarefa</strong>.",
+      "differences": "Feito em torno das pausas; uma tarefa de cada vez, com pouco histórico ou edição"
+    },
+    "t4": {
+      "platform": "App de desktop do Toggl Track (Windows, macOS); grátis + pago",
+      "similar": "Um registro de tempo completo com <strong>timers alternáveis</strong> e lançamentos editáveis, onde o Pomodoro é um <strong>lembrete de pausa</strong> sobre o timer em andamento (<a href=\"https://support.toggl.com/how-to-enable-the-pomodoro-timer\">ajuda</a>).",
+      "differences": "Conta na nuvem; voltado a projetos e faturamento; sem painel de botões grandes"
+    },
+    "t5": {
+      "platform": "Mac, iPhone, iPad; grátis + Pro em compra única",
+      "similar": "<strong>Tarefas</strong> com progresso por dia, semana ou qualquer período; o Pro adiciona <strong>etiquetas</strong>, filtros e <strong>exportação CSV</strong>.",
+      "differences": "Intervalos em contagem regressiva; só Apple; bloqueio e exportação exigem o Pro"
+    },
+    "t6": {
+      "platform": "iPhone, Android, Windows, Mac, Chrome; grátis + premium",
+      "similar": "Timer mais lista de tarefas, com <strong>tempo por projeto</strong> e uma tendência do tempo de foco.",
+      "differences": "Voltado a tarefas; sessões em contagem regressiva; a sincronização exige premium"
+    },
+    "t7": {
+      "platform": "Página web, apps de desktop; grátis + premium",
+      "similar": "Um timer <strong>web</strong> que não pede cadastro para começar: tarefas com pomodoros estimados e modelos de um clique; o premium adiciona <strong>tempo por projeto</strong> e exportação CSV.",
+      "differences": "Relatórios exigem conta (nuvem); sessões em contagem regressiva"
+    },
+    "t8": {
+      "platform": "iPhone, iPad, Mac; grátis + assinatura",
+      "similar": "Tarefas com configurações próprias de timer, lembretes de foco nos dias escolhidos e estatísticas das sessões concluídas.",
+      "differences": "Contagens regressivas clássicas de 25/5; só Apple"
+    },
+    "t9": {
+      "platform": "Página web + extensão do Chrome; grátis",
+      "similar": "Um timer <strong>web</strong> com três modos (Pomodoro, intervalos Marinara personalizados, timer de cozinha); a extensão guarda histórico e estatísticas.",
+      "differences": "Antes de tudo um timer: sem tarefas, etiquetas ou totais por atividade na página web"
+    },
+    "t10": {
+      "platform": "Linux, Windows, Mac; código aberto (MIT)",
+      "similar": "Um app de desktop com lista de tarefas, modo sempre visível e pausas em tela cheia, como a minijanela daqui (<a href=\"https://github.com/zidoro/pomatez\">código</a>).",
+      "differences": "Sem totais de tempo por tarefa; só contagem regressiva"
+    },
+    "t11": {
+      "platform": "Desktop GNOME (Linux); código aberto (GPL-3.0)",
+      "similar": "Timers nativos do Linux que funcionam offline e sem conta.",
+      "differences": "Só timer: sem tarefas, etiquetas ou totais por atividade"
+    }
+  },
+  "sources": "Pesquisado em novembro e dezembro de 2026. As descrições vêm da página de cada app na loja, do seu site ou do seu código, além de análises de terceiros; nada foi instalado nem testado. Preços e recursos mudam, então confira a página de cada app."
+}

@@ -1,0 +1,81 @@
+{
+  "title": "9 apps de foco comparados — Tap Time Tracker",
+  "description": "Track Focus, Session, Rize, RescueTime, Forest, Opal, Freedom, Focusmate e timers de trabalho profundo, ordenados pela semelhança com o Tap Time Tracker.",
+  "heading": "Apps de foco comparados",
+  "intro": "Apps de foco ajudam você a começar o trabalho profundo, manter as distrações longe e ver quantas horas de foco conseguiu. O Tap Time Tracker encara a mesma pergunta pelo outro lado: registra <strong>o dia inteiro</strong>, uma atividade de cada vez, e uma categoria como trabalho profundo ou superficial mostra quanto disso foi foco. Estes apps estão ordenados <strong>do mais para o menos parecido</strong> no que registram.",
+  "best": {
+    "q": "Qual app de foco é mais parecido com o Tap Time Tracker?",
+    "a": "Track Focus, no iPhone e no iPad: sessões por categoria, uma meta diária de foco profundo, sessões esquecidas adicionadas depois e dados guardados no aparelho. Session (Apple) e os timers de trabalho profundo também chegam perto. Todos registram só sessões de foco, não o resto do dia, e nenhum roda no navegador."
+  },
+  "different": {
+    "q": "O que o Tap Time Tracker faz que eles não fazem?"
+  },
+  "takeaway": {
+    "lead": "<strong>Em resumo:</strong> nenhum combina tudo isto:",
+    "day": "o dia inteiro em um só relógio: foco, reuniões, e-mail e pausas, não só os blocos de foco",
+    "switch": "um toque para trocar, sem sessão para iniciar, nomear ou encerrar",
+    "backdate": "o “ativa desde…” retroativo que tira o tempo do que estava rodando",
+    "web": "uma página web gratuita que funciona offline, sem conta e sem enviar nada"
+  },
+  "theirs": {
+    "q": "O que os apps de foco fazem que o Tap Time Tracker não faz?",
+    "a": "O Tap Time Tracker não <strong>bloqueia</strong> apps nem sites, conta para cima em vez de para baixo e não envia lembretes nem avisos de fim de sessão. Se você precisa de um bloqueio firme no celular, use junto com um bloqueador como Opal ou Freedom; se quer ver para onde foi o seu foco, o resumo do Tap Time Tracker agrupa o dia pelas suas próprias categorias."
+  },
+  "compare": {
+    "q": "Como os 9 apps se comparam?",
+    "a": "Cada linha mostra onde o app roda, o que ele tem em comum com o Tap Time Tracker e no que é diferente."
+  },
+  "rank": "#",
+  "app": "App",
+  "platform": "Plataforma",
+  "similar": "No que é parecido",
+  "differences": "Principais diferenças",
+  "tools": {
+    "t1": {
+      "platform": "iPhone, iPad; grátis + assinatura",
+      "similar": "Inicie e pare sessões de foco, cada uma com uma <strong>categoria</strong> e uma breve intenção; uma <strong>meta diária de foco profundo</strong>; uma sessão que você esqueceu de iniciar pode ser <strong>adicionada depois</strong>. Estatísticas por dia, semana, mês e ano com as principais categorias. Backups locais, nenhum dado coletado.",
+      "differences": "Registra só sessões de foco; não troca entre atividades; só Apple"
+    },
+    "t2": {
+      "platform": "Mac, iPhone, iPad; grátis + assinatura",
+      "similar": "Cada sessão começa com uma <strong>intenção</strong> e uma <strong>categoria</strong>; as estatísticas mostram para onde foi o tempo de foco; timer na barra de menus do Mac.",
+      "differences": "Sessões em contagem regressiva; bloqueia sites e apps no Mac; assinatura para todos os recursos"
+    },
+    "t3": {
+      "platform": "iPhone, Mac; grátis + assinatura",
+      "similar": "<a href=\"https://apps.apple.com/app/id6758516296\">Deep Work: Focus &amp; Flow</a> divide o tempo em <strong>trabalho profundo e superficial</strong> e mostra as horas profundas da semana; <a href=\"https://apps.apple.com/app/id6759097605\">Deep Focus</a> define uma <strong>meta diária</strong> e mostra um mapa de calor. A mesma ideia de marcar aqui as atividades como profundas ou superficiais.",
+      "differences": "Blocos de foco predefinidos; o resto do dia não é registrado; só Apple"
+    },
+    "t4": {
+      "platform": "Mac, Windows; assinatura",
+      "similar": "Registra <strong>o dia de trabalho inteiro</strong> e o divide em categorias e projetos, com pontuação de foco e timer de sessão (<a href=\"https://thebusinessdive.com/rize-review\">análise</a>).",
+      "differences": "Automático: observa quais apps e sites você usa; só tempo de computador; conta e assinatura"
+    },
+    "t5": {
+      "platform": "Windows, Mac, celulares; grátis + premium",
+      "similar": "Distribui o tempo do dia em <strong>categorias</strong> com metas diárias; Focus Sessions no premium (<a href=\"https://help.rescuetime.com/article/387-rescuetime-plans\">planos</a>).",
+      "differences": "Registro automático de apps e sites; conta na nuvem; reuniões ou trabalho longe da tela exigem lançamentos manuais"
+    },
+    "t6": {
+      "platform": "iPhone (pago), Android (grátis + compras no app), extensão de navegador",
+      "similar": "<strong>Etiquetas</strong> por sessão com campo de notas, tempo por etiqueta por dia e semana, linha do tempo das sessões passadas.",
+      "differences": "Uma árvore em contagem regressiva da qual você não pode sair; quer manter você longe do celular"
+    },
+    "t7": {
+      "platform": "iPhone, Android; assinatura",
+      "similar": "Sessões de foco com um <strong>Focus Score</strong> de tempo focado versus distraído e um relatório semanal.",
+      "differences": "Um bloqueador de tempo de tela: mede o uso do celular, não no que você trabalhou"
+    },
+    "t8": {
+      "platform": "Windows, Mac, iOS, Android, Chrome; assinatura",
+      "similar": "<strong>Sessões de foco recorrentes</strong> e agendadas em todos os aparelhos ao mesmo tempo.",
+      "differences": "Um bloqueador sem registro de tempo nem totais por tarefa; conta e assinatura"
+    },
+    "t9": {
+      "platform": "Web (chamadas de vídeo); 3 sessões grátis por semana + pago",
+      "similar": "<strong>Body doubling</strong>: agende uma sessão de vídeo de 25, 50 ou 75 minutos com um parceiro e diga no que vai trabalhar; a contagem de sessões mostra seu hábito de foco.",
+      "differences": "Precisa de câmera, parceiro e conta; registra sessões, não para onde foi o seu dia"
+    }
+  },
+  "sources": "Pesquisado em dezembro de 2026. As descrições vêm da página de cada app na loja ou do seu site, além de análises de terceiros; nada foi instalado nem testado. Preços e recursos mudam, então confira a página de cada app."
+}

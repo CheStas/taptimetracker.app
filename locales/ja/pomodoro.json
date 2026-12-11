@@ -1,0 +1,91 @@
+{
+  "title": "ポモドーロアプリ 11 本を比較 — Tap Time Tracker",
+  "description": "TickTick、Pomodor、Flowtime タイマー、Toggl Track、Be Focused、Focus To-Do、Pomofocus などのポモドーロアプリを、Tap Time Tracker に近い順に比較。",
+  "heading": "ポモドーロアプリの比較",
+  "intro": "ポモドーロアプリはタイマーを動かし（ふつうは 25 分の作業のあとに休憩）、作業やタグごとの時間を数えます。Tap Time Tracker にはカウントダウンがありません。活動をタップするとその時計がカウントアップし、別の活動をタップするまで続くので、休憩も含めた<strong>一日全体</strong>を記録します。以下のアプリは、記録する内容が<strong>似ている順</strong>に並んでいます。",
+  "best": {
+    "q": "Tap Time Tracker にいちばん近いポモドーロアプリはどれですか？",
+    "a": "TickTick の Focus タイマーがいちばん近いです。セッションは作業に結びつき、ストップウォッチモードでカウントアップでき、止め忘れたタイマーは短くでき、合計は日・週・月で見られます。ウェブアプリで最も近いのは Pomodor で、ラベルとグラフを備え、オフラインで動くインストール可能なページです。Flowtime タイマーはカウントアップの時計が共通しています。"
+  },
+  "different": {
+    "q": "Tap Time Tracker にあって、ほかのアプリにないものは？"
+  },
+  "takeaway": {
+    "lead": "<strong>まとめると：</strong>次のすべてを兼ね備えたアプリはありません。",
+    "day": "休憩もただの活動のひとつとして、一日全体をひとつのカウントアップの時計で",
+    "switch": "活動ごとに大きなボタンがひとつ。ワンタップで動いている活動を止めて次を始める",
+    "backdate": "動いていた活動から時間を差し引く「〜から開始」のさかのぼり記録",
+    "web": "オフラインで動き、アカウント不要で何もアップロードしない無料のウェブページ"
+  },
+  "theirs": {
+    "q": "ポモドーロアプリにあって、Tap Time Tracker にないものは？",
+    "a": "Tap Time Tracker には<strong>カウントダウン</strong>も休憩タイマーもアラームもなく、やめる時間を知らせるものはありません。25/5 のリズムがやる気の支えなら、リズムにはポモドーロタイマーを使い、一日の記録には Tap Time Tracker で活動をタップしてください。1 日の目標を付けた休憩の活動で、十分に休めたかがわかります。"
+  },
+  "compare": {
+    "q": "11 本のアプリはどう違いますか？",
+    "a": "各行に、アプリが動く場所、Tap Time Tracker との共通点、違いを示しています。"
+  },
+  "rank": "#",
+  "app": "アプリ",
+  "platform": "プラットフォーム",
+  "similar": "似ている点",
+  "differences": "主な違い",
+  "tools": {
+    "t1": {
+      "platform": "タスク管理アプリ TickTick の一部（ウェブ、スマートフォン、デスクトップ）。無料＋プレミアム",
+      "similar": "集中セッションは<strong>タスクに結びつきます</strong>。ポモのカウントダウンのほかに<strong>ストップウォッチ（カウントアップ）モード</strong>があり、タイマーを止め忘れたら<strong>時間を編集</strong>できます。合計は日・週・月で表示。",
+      "differences": "まずはタスク管理アプリ。クラウドのアカウント。一度にひとつのセッションで、一日のタイムラインではない"
+    },
+    "t2": {
+      "platform": "ウェブアプリ（PWA）、オープンソース。無料",
+      "similar": "<strong>オフラインで動く</strong><strong>インストール可能なウェブページ</strong>。セッションごとに<strong>ラベル</strong>を付け、グラフでラベル別の時間と最も生産的な曜日を表示します（<a href=\"https://github.com/yangkennyk/pomodor\">ソース</a>）。",
+      "differences": "カウントダウン方式。履歴の同期にはサインインが必要"
+    },
+    "t3": {
+      "platform": "Chrome 拡張、ウェブ、iPhone",
+      "similar": "Tap Time Tracker の時計にいちばん近いポモドーロの変種です。止めるまで作業時間が<strong>カウントアップ</strong>し、そこから休憩時間が決まります（多くは作業 ÷ 5）。<a href=\"https://chromewebstore.google.com/detail/jnbjellpampgpcliefjjaffaafcfmnoh\">Flowtime Timer</a> は<strong>タスクごとの時間</strong>も記録します。",
+      "differences": "休憩を中心に設計。一度にひとつのタスクで、履歴や編集はわずか"
+    },
+    "t4": {
+      "platform": "Toggl Track のデスクトップアプリ（Windows、macOS）。無料＋有料",
+      "similar": "<strong>切り替え可能なタイマー</strong>と編集できる記録を備えた本格的な時間記録ツールで、ポモドーロは動いているタイマーに重ねる<strong>休憩リマインダー</strong>です（<a href=\"https://support.toggl.com/how-to-enable-the-pomodoro-timer\">ヘルプ</a>）。",
+      "differences": "クラウドのアカウント。プロジェクトと請求が中心。大きなボタンの画面はない"
+    },
+    "t5": {
+      "platform": "Mac、iPhone、iPad。無料＋買い切りの Pro",
+      "similar": "日・週・任意の期間の進み具合がわかる<strong>タスク</strong>。Pro で<strong>タグ</strong>、フィルター、<strong>CSV 書き出し</strong>が加わります。",
+      "differences": "カウントダウン方式。Apple のみ。ブロックと書き出しには Pro が必要"
+    },
+    "t6": {
+      "platform": "iPhone、Android、Windows、Mac、Chrome。無料＋プレミアム",
+      "similar": "タイマーとタスクリスト、<strong>プロジェクト別の時間</strong>と集中時間の推移。",
+      "differences": "タスク中心。カウントダウン方式。同期にはプレミアムが必要"
+    },
+    "t7": {
+      "platform": "ウェブページ、デスクトップアプリ。無料＋プレミアム",
+      "similar": "登録なしで始められる<strong>ウェブ</strong>のタイマー。見積もりポモドーロ付きのタスクとワンクリックのテンプレート。プレミアムで<strong>プロジェクト別の時間</strong>と CSV 書き出し。",
+      "differences": "レポートにはアカウント（クラウド）が必要。カウントダウン方式"
+    },
+    "t8": {
+      "platform": "iPhone、iPad、Mac。無料＋サブスクリプション",
+      "similar": "タスクごとのタイマー設定、選んだ曜日の集中リマインダー、完了したセッションの統計。",
+      "differences": "昔ながらの 25/5 のカウントダウン。Apple のみ"
+    },
+    "t9": {
+      "platform": "ウェブページ＋Chrome 拡張。無料",
+      "similar": "3 つのモード（ポモドーロ、自由に組めるマリナーラ間隔、キッチンタイマー）を持つ<strong>ウェブ</strong>のタイマー。拡張機能は履歴と統計を保存します。",
+      "differences": "あくまでタイマー。ウェブページにはタスク、タグ、活動ごとの合計がない"
+    },
+    "t10": {
+      "platform": "Linux、Windows、Mac。オープンソース（MIT）",
+      "similar": "タスクリスト、常に手前に表示するモード、全画面の休憩を備えたデスクトップアプリ。ここでのミニウィンドウに近いものです（<a href=\"https://github.com/zidoro/pomatez\">ソース</a>）。",
+      "differences": "タスクごとの合計時間はなし。カウントダウンのみ"
+    },
+    "t11": {
+      "platform": "GNOME デスクトップ（Linux）。オープンソース（GPL-3.0）",
+      "similar": "オフラインでアカウントなしに動く Linux ネイティブのタイマー。",
+      "differences": "タイマーのみ。タスク、タグ、活動ごとの合計はなし"
+    }
+  },
+  "sources": "2026 年 11 月と 12 月に調査。各アプリのストア掲載情報、ウェブサイト、ソースコード、第三者のレビューをもとに記述しており、インストールや試用はしていません。価格や機能は変わるため、各アプリのページを確認してください。"
+}

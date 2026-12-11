@@ -1,0 +1,81 @@
+{
+  "title": "9 focus-apps vergeleken — Tap Time Tracker",
+  "description": "Track Focus, Session, Rize, RescueTime, Forest, Opal, Freedom, Focusmate en timers voor diep werk, gerangschikt naar hoe dicht ze bij Tap Time Tracker komen.",
+  "heading": "Focus-apps vergeleken",
+  "intro": "Focus-apps helpen je aan diep werk te beginnen, afleiding op afstand te houden en te zien hoeveel focusuren je haalde. Tap Time Tracker benadert dezelfde vraag van de andere kant: het registreert <strong>de hele dag</strong>, één activiteit tegelijk, en een categorie zoals diep of oppervlakkig werk laat zien hoeveel daarvan focus was. Deze apps staan <strong>van meest naar minst vergelijkbaar</strong> in wat ze registreren.",
+  "best": {
+    "q": "Welke focus-app lijkt het meest op Tap Time Tracker?",
+    "a": "Track Focus, op iPhone en iPad: sessies per categorie, een dagelijks doel voor diepe focus, vergeten sessies achteraf toevoegen en gegevens die op het apparaat blijven. Session (Apple) en de timers voor diep werk komen ook dichtbij. Ze registreren allemaal alleen focussessies, niet de rest van de dag, en geen enkele draait in de browser."
+  },
+  "different": {
+    "q": "Wat doet Tap Time Tracker dat zij niet doen?"
+  },
+  "takeaway": {
+    "lead": "<strong>Kortom:</strong> geen enkele combineert al het volgende:",
+    "day": "de hele dag op één klok: focus, vergaderingen, e-mail en pauzes, niet alleen de focusblokken",
+    "switch": "één tik om te wisselen, zonder sessie om te starten, te benoemen of te beëindigen",
+    "backdate": "‘actief sinds…’ achteraf, dat de tijd afhaalt van wat er liep",
+    "web": "een gratis webpagina die offline werkt, zonder account en zonder iets te uploaden"
+  },
+  "theirs": {
+    "q": "Wat doen focus-apps dat Tap Time Tracker niet doet?",
+    "a": "Tap Time Tracker <strong>blokkeert</strong> geen apps of websites, telt op in plaats van af en stuurt geen herinneringen of meldingen aan het eind van een sessie. Heb je een harde blokkade op je telefoon nodig, combineer het dan met een blocker zoals Opal of Freedom; wil je zien waar je focus naartoe ging, dan groepeert het overzicht van Tap Time Tracker de dag op je eigen categorieën."
+  },
+  "compare": {
+    "q": "Hoe verhouden de 9 apps zich?",
+    "a": "Elke rij laat zien waar de app draait, wat hij met Tap Time Tracker gemeen heeft en waarin hij verschilt."
+  },
+  "rank": "#",
+  "app": "App",
+  "platform": "Platform",
+  "similar": "Waarom vergelijkbaar",
+  "differences": "Belangrijkste verschillen",
+  "tools": {
+    "t1": {
+      "platform": "iPhone, iPad; gratis + abonnement",
+      "similar": "Start en stop focussessies, elk met een <strong>categorie</strong> en een korte intentie; een <strong>dagelijks doel voor diepe focus</strong>; een sessie die je vergat te starten kun je <strong>achteraf toevoegen</strong>. Statistieken per dag, week, maand en jaar met de belangrijkste categorieën. Lokale back-ups, geen gegevens verzameld.",
+      "differences": "Registreert alleen focussessies; geen wisselen tussen activiteiten; alleen Apple"
+    },
+    "t2": {
+      "platform": "Mac, iPhone, iPad; gratis + abonnement",
+      "similar": "Elke sessie begint met een <strong>intentie</strong> en een <strong>categorie</strong>; statistieken laten zien waar de focustijd heen ging; een timer in de menubalk van de Mac.",
+      "differences": "Sessies die aftellen; blokkeert websites en apps op de Mac; abonnement voor alle functies"
+    },
+    "t3": {
+      "platform": "iPhone, Mac; gratis + abonnement",
+      "similar": "<a href=\"https://apps.apple.com/app/id6758516296\">Deep Work: Focus &amp; Flow</a> splitst tijd in <strong>diep en oppervlakkig werk</strong> en toont de diepe uren van de week; <a href=\"https://apps.apple.com/app/id6759097605\">Deep Focus</a> stelt een <strong>dagdoel</strong> in en toont een heatmap. Hetzelfde idee als hier activiteiten labelen als diep of oppervlakkig.",
+      "differences": "Vooraf ingestelde focusblokken; de rest van de dag wordt niet geregistreerd; alleen Apple"
+    },
+    "t4": {
+      "platform": "Mac, Windows; abonnement",
+      "similar": "Registreert <strong>de hele werkdag</strong> en verdeelt die over categorieën en projecten, met een focusscore en een sessietimer (<a href=\"https://thebusinessdive.com/rize-review\">review</a>).",
+      "differences": "Automatisch: kijkt welke apps en sites je gebruikt; alleen computertijd; account en abonnement"
+    },
+    "t5": {
+      "platform": "Windows, Mac, telefoons; gratis + premium",
+      "similar": "Verdeelt de tijd van de dag over <strong>categorieën</strong> met dagdoelen; Focus Sessions in premium (<a href=\"https://help.rescuetime.com/article/387-rescuetime-plans\">abonnementen</a>).",
+      "differences": "Automatische registratie van apps en websites; cloudaccount; vergaderingen of werk weg van het scherm vragen handmatige invoer"
+    },
+    "t6": {
+      "platform": "iPhone (betaald), Android (gratis + in-app-aankopen), browserextensie",
+      "similar": "<strong>Labels</strong> per sessie met een notitieveld, tijd per label per dag en week, een tijdlijn van eerdere sessies.",
+      "differences": "Een aftellende boom die je niet mag verlaten; bedoeld om je van je telefoon af te houden"
+    },
+    "t7": {
+      "platform": "iPhone, Android; abonnement",
+      "similar": "Focussessies met een <strong>Focus Score</strong> van gefocuste tegenover afgeleide tijd en een weekrapport.",
+      "differences": "Een schermtijdblocker: meet telefoongebruik, niet waar je aan werkte"
+    },
+    "t8": {
+      "platform": "Windows, Mac, iOS, Android, Chrome; abonnement",
+      "similar": "Geplande, <strong>terugkerende focussessies</strong> op alle apparaten tegelijk.",
+      "differences": "Een blocker zonder tijdlog of totalen per taak; account en abonnement"
+    },
+    "t9": {
+      "platform": "Web (videogesprekken); 3 gratis sessies per week + betaald",
+      "similar": "<strong>Body doubling</strong>: boek een videosessie van 25, 50 of 75 minuten met een partner en zeg waaraan je gaat werken; het aantal sessies laat je focusgewoonte zien.",
+      "differences": "Vraagt een camera, een partner en een account; registreert sessies, niet waar je dag heen ging"
+    }
+  },
+  "sources": "Onderzocht in december 2026. De beschrijvingen komen uit de storevermelding of website van elke app, plus reviews van derden; er is niets geïnstalleerd of getest. Prijzen en functies veranderen, dus kijk op de pagina van de app zelf."
+}

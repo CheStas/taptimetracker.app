@@ -12,7 +12,7 @@
   },
   "hero": {
     "title": "Sachez où est vraiment passée votre journée",
-    "lead": "Tap Time Tracker est un suivi du temps gratuit en un geste : un grand bouton pour chaque chose que vous faites. Touchez-le quand vous changez. Le soir, vous voyez les réunions, les relectures et les « petites questions » heure par heure, sans remplir une seule feuille de temps. Et tout reste à vous : pas de compte, et rien de ce que vous suivez ne quitte jamais votre appareil.",
+    "lead": "Tap Time Tracker est un outil gratuit de suivi du temps en un geste qui vous aide à rester concentré : un grand bouton pour chaque chose que vous faites. Touchez-le quand vous changez, et l’horloge suit votre attention. Le soir, vous voyez vos heures de concentration et de travail profond à côté des réunions, des relectures et des « petites questions », heure par heure, sans remplir une seule feuille de temps. Et tout reste à vous : pas de compte, et rien de ce que vous suivez ne quitte votre appareil.",
     "demo": "Essayer la démo",
     "fine": "La démo tourne sur trois semaines de données d’exemple dans son propre bac à sable. Rien de ce que vous y faites ne touche votre vrai suivi. Gratuit.",
     "imageAlt": "Passer d’une activité à l’autre : la tuile en cours s’allume et la frise du jour s’allonge en bas"
@@ -22,6 +22,31 @@
     "p1": "Ça fonctionne comme une pendule d’échecs. Touchez Réunion et la pendule passe à Réunion ; touchez Tâche et elle continue. Une seule chose tourne à la fois, donc rien n’est compté deux fois et rien ne passe entre les mailles.",
     "p2": "Les boutons sont assez grands pour être touchés sans regarder, sur un portable, une tablette près du bureau ou un écran tactile au mur.",
     "imageAlt": "L’écran principal avec le thème sombre Graphite : une tuile par activité avec le temps du jour, celle en cours mise en avant"
+  },
+  "focus": {
+    "title": "Comment m’aide-t-il à me concentrer ?",
+    "p1": "Votre temps est ce que vous avez de plus précieux. Chaque geste est une petite décision : c’est à ceci que je donne mon temps maintenant. Pas à la notification, pas à la boîte de réception, pas à celui qui demande le plus fort, mais à ce que vous avez choisi.",
+    "p2": "Avec une seule chose en cours, vous y restez et vous êtes pleinement présent. Quand quelque chose vous tire ailleurs, changer coûte un geste : vous remarquez le changement au lieu de dériver. Le soir, le résumé montre vos heures de concentration et la part de la journée passée en travail profond.",
+    "label": "Comment le suivi aide à se concentrer",
+    "choice": { "title": "Votre décision", "text": "Lancer une activité est un choix que vous faites, pas une chose qu’une appli devine pour vous." },
+    "one": { "title": "Une chose à la fois", "text": "Une seule horloge tourne : vous êtes dans une tâche, pas à moitié dans trois." },
+    "deep": { "title": "Heures de travail profond", "text": "Étiquetez les activités en travail profond ou superficiel et voyez vos heures de concentration par jour, semaine ou mois." },
+    "switches": { "title": "Chaque changement se voit", "text": "Une matinée dispersée apparaît sur la frise comme une rangée de blocs courts." }
+  },
+  "manual": {
+    "title": "Est-ce un suivi du temps automatique ?",
+    "p1": "Non, et c’est voulu. Les outils automatiques surveillent vos applis et vos sites et devinent ce que vous faisiez. Ici, c’est <strong>vous</strong> qui choisissez l’activité : votre <strong>concentration</strong>, votre décision d’y travailler. Ce moment du choix est tout l’intérêt.",
+    "p2": "Comme chaque changement vient de vous, la frise montre comment vous passez vraiment d’une tâche à l’autre : à quelle fréquence vous changez de contexte, combien de temps vous restez <strong>concentré</strong> avant qu’une interruption arrive, et quelles heures restent calmes.",
+    "label": "Pourquoi un suivi manuel",
+    "choose": { "title": "Vous choisissez", "text": "Aucune appli qui observe votre écran, et aucune supposition à corriger plus tard." },
+    "away": { "title": "Loin de l’écran aussi", "text": "Réunions, appels, une séance au tableau blanc ou un livre comptent comme le reste." },
+    "context": { "title": "Voyez comment vous changez", "text": "Les blocs courts et les changements fréquents montrent où le changement de contexte grignote la journée." },
+    "nothing": { "title": "Rien n’est collecté", "text": "Pas d’enregistrement d’écran ni de titres de fenêtres : seulement vos gestes, gardés sur votre appareil." }
+  },
+  "everyday": {
+    "title": "Dois-je suivre chaque jour ?",
+    "p1": "Vous pouvez, mais ce n’est pas nécessaire. Suivez une journée ou une semaine, regardez le résultat et notez ce que vous avez ressenti. Gardez ce que vous avez appris, changez votre façon de travailler, et arrêtez.",
+    "p2": "Revenez quand vous en avez besoin : quand les journées semblent éparpillées, quand vous essayez une nouvelle routine et voulez voir la différence, ou simplement pour faire le point. Votre historique vous attend sur l’appareil."
   },
   "backdate": {
     "title": "Oublié de changer ? Comment corriger ?",
@@ -116,6 +141,8 @@
     "title": "Donnez-lui une journée.",
     "lead": "Suivez demain du premier café au dernier message et regardez la frise le soir. La plupart des gens sont surpris.",
     "demo": "Essayer d’abord la démo",
-    "compare": "Comparaison avec 13 outils de suivi du temps similaires"
+    "compare": "Comparaison avec 13 outils de suivi du temps similaires",
+    "focus": "Comparaison avec 9 applis de concentration",
+    "pomodoro": "Comparaison avec 11 applis Pomodoro"
   }
 }
