@@ -1,0 +1,50 @@
+{
+  "title": "Zeiterfassung ohne Konto — Tap Time Tracker",
+  "description": "Kostenlose Zeiterfassung ohne Konto und ohne Anmeldung: keine E-Mail, kein Passwort. Im Browser öffnen und in Sekunden loslegen. Nichts wird hochgeladen.",
+  "heading": "Zeiterfassung ohne Konto",
+  "answer": "Ja, du kannst Zeit erfassen, ohne dich anzumelden. Tap Time Tracker hat gar kein Konto: keine E-Mail, kein Passwort, keine Testphase. Öffne <strong>taptimetracker.app/app/</strong>, lege ein paar Tätigkeiten an und tippe auf die, mit der du beginnst. Deine Daten werden im Browser auf deinem Gerät gespeichert, es gibt also nichts, wo du dich einloggen müsstest.",
+  "sections": {
+    "start": {
+      "q": "Wie fange ich ohne Anmeldung an?",
+      "howto": "So erfasst du Zeit ohne Konto",
+      "steps": {
+        "s1": "Öffne <strong>taptimetracker.app/app/</strong> in einem aktuellen Browser, auf Laptop, Tablet oder Handy.",
+        "s2": "Lege deine Tätigkeiten in den Einstellungen an, einzeln oder eine ganze Liste auf einmal.",
+        "s3": "Tippe auf eine Tätigkeit, um sie zu starten. Tippe auf eine andere, um zu wechseln, und auf die laufende, um zu stoppen."
+      },
+      "p1": "Erst mal schauen? Die <a href=\"{{@app}}?demo\">Live-Demo</a> öffnet sich mit drei Wochen Beispieldaten in einer eigenen Sandbox, ebenfalls ohne Anmeldung."
+    },
+    "why": {
+      "q": "Warum brauchen andere Zeiterfasser ein Konto?",
+      "p1": "Weil sie deine Zeit auf ihren Servern halten: Das Konto ist der Schlüssel dazu, und damit synchronisieren sie Geräte, teilen mit einem Team und berechnen ein Abo. Tap Time Tracker hält deine Zeit stattdessen in deinem Browser und braucht keinen Schlüssel. Der Preis: keine automatische Synchronisierung; eine Sicherungsdatei bringt deine Daten bei Bedarf woandershin."
+    },
+    "lost": {
+      "q": "Kann ich ohne Konto Daten verlieren?",
+      "p1": "Deine Daten bleiben, solange der Browser seine Websitedaten behält. Löschst du die Browserdaten der Website oder deinstallierst den Browser, sind sie weg. Exportiere ab und zu eine Sicherung (Einstellungen → Sicherung → JSON exportieren) und bewahre die Datei sicher auf; ein Import holt alles zurück, auf diesem oder einem anderen Gerät."
+    },
+    "free": {
+      "q": "Wo ist der Haken?",
+      "p1": "Keine Anmeldepflicht, keine ablaufende Testphase, keine Werbung. Es ist kostenlos, und alles, was es heute kann, bleibt kostenlos. Die Website zählt Besuche anonym, damit ich weiß, dass sich die Pflege lohnt, und du kannst das abschalten."
+    }
+  },
+  "faq": {
+    "items": {
+      "email": {
+        "q": "Muss ich eine E-Mail-Adresse angeben?",
+        "a": "Nein. Nichts fragt nach E-Mail, Name oder Passwort, nicht einmal für Feedback."
+      },
+      "devices": {
+        "q": "Kann ich es ohne Konto auf zwei Geräten nutzen?",
+        "a": "Ja, aber jeder Browser hat seinen eigenen Tracker. Exportiere auf dem einen eine Sicherung und importiere sie auf dem anderen."
+      },
+      "install": {
+        "q": "Muss ich etwas installieren?",
+        "a": "Nein. Es läuft im Browser. Du kannst es zum Home-Bildschirm oder Desktop hinzufügen und wie eine App öffnen, weiterhin ohne Konto."
+      },
+      "private": {
+        "q": "Ist es privat?",
+        "a": "Ja: Was du erfasst, wird nie hochgeladen. Siehe <a href=\"{{@href:private}}\">privater Zeiterfasser</a>, was wo gespeichert wird."
+      }
+    }
+  }
+}

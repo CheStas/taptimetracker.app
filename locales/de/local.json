@@ -1,0 +1,54 @@
+{
+  "title": "Lokale Zeiterfassung, Daten auf dem Gerät — Tap Time Tracker",
+  "description": "Eine Local-First-Zeiterfassung: Jede Sitzung liegt im Browser auf deinem Gerät, ohne Cloud-Kopie und ohne Server. Sicherung als Datei, die dir gehört.",
+  "heading": "Lokale Zeiterfassung: keine Cloud, deine Daten auf deinem Gerät",
+  "answer": "Tap Time Tracker ist Local-First: Die einzige Kopie deiner Daten liegt auf deinem Gerät, im IndexedDB-Speicher deines Browsers. Es gibt keine Cloud-Kopie und keinen Server, und mit oder ohne Verbindung funktioniert alles gleich. Auch die Sicherung gehört dir: eine einfache JSON-Datei, die du selbst exportierst und aufbewahrst.",
+  "sections": {
+    "means": {
+      "q": "Was heißt hier „lokal“?",
+      "points": {
+        "storage": "<strong>Lokal gespeichert:</strong> Tätigkeiten, Sitzungen, Kategorien und Einstellungen liegen im Browser auf diesem Gerät.",
+        "compute": "<strong>Lokal berechnet:</strong> Summen, Zeitleisten und die Übersicht entstehen auf deinem Gerät, nicht auf einem Server.",
+        "file": "<strong>Lokal gesichert:</strong> eine JSON-Datei, die du exportierst, aufbewahrst und importierst, wo du willst."
+      }
+    },
+    "why": {
+      "q": "Warum ein Zeitprotokoll lokal führen?",
+      "p1": "Die Zeitleiste eines Tages verrät viel über dich: wann du anfängst, wie lange die Mittagspause dauert, wann du zum Arzt gehst. Lokal gespeichert kann sie nicht bei einem fremden Datenleck auftauchen, von einem Admin gelesen werden oder verschwinden, wenn ein Dienst eingestellt wird. Es ist auch schnell: Jeder Tipp wird sofort auf dem Gerät gespeichert, ohne Umweg."
+    },
+    "backup": {
+      "q": "Wie sichere ich einen lokalen Tracker?",
+      "howto": "So sicherst und stellst du deinen lokalen Tracker wieder her",
+      "steps": {
+        "s1": "Öffne in der App Einstellungen → Sicherung und tippe auf <strong>JSON exportieren</strong>.",
+        "s2": "Bewahre die Datei dort auf, wo du andere wichtige Dateien aufbewahrst: auf einem USB-Stick, in deinem eigenen Cloud-Ordner, auf einem anderen Computer.",
+        "s3": "Zum Wiederherstellen oder Umziehen öffne dort die App und nutze <strong>JSON importieren</strong> an derselben Stelle."
+      },
+      "p1": "Der Import ersetzt die Daten des geöffneten Profils, also exportiere vorher aus diesem Profil, falls es schon Daten hat."
+    },
+    "limits": {
+      "q": "Wo sind die Grenzen?",
+      "p1": "Jeder Browser hat seinen eigenen Tracker, und es gibt keine automatische Synchronisierung zwischen Geräten. Löschst du die Websitedaten im Browser, ist der Tracker weg, halte also eine aktuelle Sicherung bereit. Einen CSV-Export gibt es noch nicht; er ist geplant."
+    }
+  },
+  "faq": {
+    "items": {
+      "selfhost": {
+        "q": "Muss ich einen Server betreiben?",
+        "a": "Nein. Die App ist eine statische Webseite; dein Browser macht die ganze Arbeit. Es gibt nichts zu hosten oder zu warten."
+      },
+      "browsers": {
+        "q": "Welche Browser behalten die Daten?",
+        "a": "Jeder aktuelle Browser: Chrome, Edge, Firefox und Safari, auf Desktop und Handy. Jeder hat seine eigene Kopie."
+      },
+      "offline": {
+        "q": "Funktioniert eine lokale Zeiterfassung offline?",
+        "a": "Ja. Siehe <a href=\"{{@href:offline}}\">Offline-Zeiterfassung</a>, wie du sie einrichtest."
+      },
+      "private": {
+        "q": "Ist lokal dasselbe wie privat?",
+        "a": "Hier ja: Nichts wird hochgeladen, also kann es niemand sonst lesen. Siehe <a href=\"{{@href:private}}\">privater Zeiterfasser</a>."
+      }
+    }
+  }
+}

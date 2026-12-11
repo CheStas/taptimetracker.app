@@ -1,0 +1,53 @@
+{
+  "title": "Controle de tempo offline, sem internet — Tap Time Tracker",
+  "description": "Um controle de tempo offline e grátis: depois de carregado, abre e registra sem conexão, no notebook, tablet ou celular. Sem conta; nada a sincronizar.",
+  "heading": "Um controle de tempo offline que nunca precisa de internet",
+  "answer": "O Tap Time Tracker funciona totalmente offline. Abra-o com internet e seu navegador guarda uma cópia; a partir daí ele inicia, registra, edita e mostra o resumo sem conexão. Registrar nunca usou a internet: o que você registra fica no seu dispositivo e não é enviado para lugar nenhum.",
+  "sections": {
+    "how": {
+      "q": "Como uso offline?",
+      "howto": "Como preparar o Tap Time Tracker para uso offline",
+      "steps": {
+        "s1": "Abra <strong>taptimetracker.app/app/</strong> enquanto estiver online e recarregue a página uma vez, para o navegador salvar uma cópia.",
+        "s2": "Opcional: adicione à tela de início ou à área de trabalho (Compartilhar → Adicionar à Tela de Início no iPhone, Instalar app no Chrome ou Edge).",
+        "s3": "Abra quando quiser pelo ícone ou pelo mesmo endereço. Ele inicia sem conexão."
+      }
+    },
+    "what": {
+      "q": "O que funciona sem conexão?",
+      "p1": "Tudo: tocar entre atividades, corrigir uma troca esquecida, editar dias passados, o resumo, as configurações, os temas e a exportação de backup. Nenhuma parte espera por um servidor, porque não existe servidor com seus dados."
+    },
+    "sync": {
+      "q": "Tem algo para sincronizar quando eu voltar a ficar online?",
+      "p1": "Não. Muitos controles de tempo têm um modo offline que guarda os registros numa fila e envia depois, o que pode falhar ou criar duplicatas. Aqui não há envio nenhum, então não há sincronização para esperar nem para dar errado. Para levar os dados a outro dispositivo, exporte um arquivo de backup e importe lá."
+    },
+    "where": {
+      "q": "Onde isso é útil?",
+      "points": {
+        "travel": "<strong>Em viagem:</strong> aviões, trens e lugares com sinal ruim.",
+        "wall": "<strong>Numa tela de parede ou tablet</strong> numa oficina, num estúdio ou num laboratório sem Wi-Fi.",
+        "focus": "<strong>Com a internet desligada de propósito</strong>, para uma manhã de <a href=\"{{@href:focus-tracker}}\">trabalho profundo</a>."
+      }
+    }
+  },
+  "faq": {
+    "items": {
+      "first": {
+        "q": "Preciso de internet na primeira vez?",
+        "a": "Sim, para carregar o app: abra e recarregue uma vez com internet. Depois disso o navegador tem uma cópia e ele abre offline."
+      },
+      "updates": {
+        "q": "Como ele se atualiza?",
+        "a": "Sempre que você o abre online, ele carrega a versão mais recente e guarda essa cópia para uso offline. Seus dados não são tocados."
+      },
+      "phone": {
+        "q": "Funciona offline no celular?",
+        "a": "Sim, no Safari do iPhone e iPad e no Chrome do Android, de preferência adicionado à tela de início."
+      },
+      "local": {
+        "q": "Onde ficam meus dados offline?",
+        "a": "No armazenamento do navegador no seu dispositivo, igual a quando está online. Veja <a href=\"{{@href:local}}\">o controle de tempo local</a>."
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Privé tijdregistratie, niets geüpload — Tap Time Tracker",
+  "description": "Een privé tijdregistratie: geen account, geen cloud, geen advertenties, geen cookies. Wat je bijhoudt blijft in je browser en wordt nooit geüpload. Gratis.",
+  "heading": "Een privé tijdregistratie: je dag blijft op je apparaat",
+  "answer": "Tap Time Tracker is privé omdat het nergens naartoe kan sturen. Er is geen account en geen server die opslaat wat je bijhoudt: elke activiteit en elke sessie staat in de opslag van je browser, op je apparaat, en dat is de enige kopie. Geen advertenties, geen cookies, gratis.",
+  "sections": {
+    "who": {
+      "q": "Wie kan zien wat ik bijhoud?",
+      "p1": "Alleen jij, op het apparaat waarop je bijhoudt. De meeste tijdregistraties zijn clouddiensten: je meldt je aan en elke invoer gaat naar hun servers, waar die bewaard, geback-upt en in een teamabonnement door een beheerder gezien wordt. Hier wordt niets geüpload, ook niet naar deze site.",
+      "p2": "Zo kun je ook de delen van de dag bijhouden die je nooit in een werktool zou zetten: de afspraak bij de dokter, het sollicitatiegesprek, de lange lunch of het uur op sociale media."
+    },
+    "stored": {
+      "q": "Wat wordt er precies opgeslagen, en waar?",
+      "points": {
+        "device": "<strong>Op je apparaat:</strong> je activiteiten, sessies, groepen, categorieën, profielen en instellingen, in de IndexedDB-opslag van de browser.",
+        "nowhere": "<strong>Nergens anders:</strong> er bestaat geen database van jou op welke server dan ook, dus niets wat kan uitlekken, verkocht of overgedragen worden.",
+        "stats": "<strong>Anonieme bezoekentellingen:</strong> de site telt paginaweergaven en functiegebruik zonder cookies, nooit wat je bijhoudt, en je kunt dat uitzetten. De <a href=\"{{@href:privacy}}\">privacypagina</a> noemt elk veld."
+      }
+    },
+    "account": {
+      "q": "Waarom is er geen account?",
+      "p1": "Een account bestaat om je gegevens op een server te bewaren. Zonder server is er niets om op in te loggen: geen e-mail, geen wachtwoord, geen resetlinks. Open de app en begin met tikken. Meer daarover: <a href=\"{{@href:no-account}}\">een tijdregistratie zonder account</a>."
+    },
+    "cost": {
+      "q": "Wat kost privacy me?",
+      "p1": "Eerlijk gezegd twee dingen. Er is geen synchronisatie, dus elke browser heeft zijn eigen registratie; je verhuist tussen apparaten met een back-upbestand dat je zelf exporteert. En als je de sitegegevens in de browser wist, gaat de registratie mee, dus exporteer af en toe een back-up. Beide komen voort uit dezelfde keuze: de enige kopie is van jou."
+    }
+  },
+  "faq": {
+    "items": {
+      "employer": {
+        "q": "Kan mijn werkgever mijn tijd zien?",
+        "a": "Nee. Er is geen team, beheerder of gedeelde werkruimte, en niets bereikt een server. Moet je uren doorgeven, lees dan de totalen af in het overzicht en geef alleen door wat je zelf kiest."
+      },
+      "ai": {
+        "q": "Worden mijn gegevens gebruikt voor AI-training of advertenties?",
+        "a": "Nee. Je gegevens verlaten je apparaat nooit, dus ze kunnen nergens voor gebruikt worden. De site toont geen advertenties."
+      },
+      "export": {
+        "q": "Kan ik mijn gegevens meenemen?",
+        "a": "Ja. Instellingen → Back-up → JSON exporteren slaat alles op in een bestand dat je zelf bewaart. Importeer het in de app op elk ander apparaat."
+      },
+      "open": {
+        "q": "Werkt het offline?",
+        "a": "Ja. Eenmaal geopend start de app zonder verbinding, want voor het bijhouden had ze die nooit nodig. Zie <a href=\"{{@href:offline}}\">de offline tijdregistratie</a>."
+      }
+    }
+  }
+}

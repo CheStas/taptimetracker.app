@@ -13,11 +13,33 @@
     "pomodoro": "برنامه‌های پومودورو",
     "privacy": "حریم خصوصی",
     "terms": "شرایط استفاده",
-    "english": "(به انگلیسی)"
+    "english": "(به انگلیسی)",
+    "demo": "دموی زنده",
+    "focus-tracker": "ثبت کار عمیق",
+    "private": "ثبت زمان خصوصی",
+    "no-account": "ثبت زمان بدون ثبت‌نام",
+    "offline": "ثبت زمان آفلاین",
+    "local": "ثبت زمان محلی",
+    "atimelogger": "جایگزین aTimeLogger",
+    "toggl": "جایگزین Toggl Track",
+    "clockify": "جایگزین Clockify",
+    "groups": {
+      "site": "Tap Time Tracker",
+      "uses": "زمانتان را ثبت کنید",
+      "compare": "مقایسه‌ها",
+      "about": "درباره"
+    }
   },
   "banner": {
     "text": "این صفحه به فارسی هم در دسترس است.",
     "go": "خواندن به فارسی",
     "close": "بستن"
+  },
+  "topic": {
+    "demo": "دموی زنده را امتحان کنید",
+    "faq": "پرسش و پاسخ",
+    "related": "راه‌های دیگر استفاده",
+    "compare": "مقایسه‌های دیگر",
+    "alternatives": "از برنامهٔ خاصی می‌آیید؟"
   }
 }

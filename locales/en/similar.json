@@ -3,7 +3,7 @@
   "description": "TickTappy, aTimeLogger, Simple Time Tracker, Timeular and 9 more one-tap time trackers, ranked by how close they are to Tap Time Tracker.",
   "heading": "One-tap time tracker apps compared",
   "intro": "Tap Time Tracker works like a chess clock: tap an activity to start it, tap another to switch, only one runs at a time, and past times can be corrected. These apps work in the same or a similar way. They are ordered <strong>from most to least similar</strong>.",
-  "best": { "q": "Which app is most like Tap Time Tracker?", "a": "It depends on your device. On iPhone, iPad and Mac, TickTappy is the closest: tap-to-switch tags and timers started in the past. aTimeLogger is the long-standing one-tap logger for iOS, and Simple Time Tracker the open-source pick for Android. None of them runs in a browser." },
+  "best": { "q": "Which app is most like Tap Time Tracker?", "a": "It depends on your device. On iPhone, iPad and Mac, TickTappy is the closest: tap-to-switch tags and timers started in the past. <a href=\"{{@href:atimelogger}}\">aTimeLogger</a> is the long-standing one-tap logger for iOS, and Simple Time Tracker the open-source pick for Android. None of them runs in a browser." },
   "different": { "q": "What does Tap Time Tracker do that they don’t?" },
   "compare": { "q": "How do the 13 apps compare?", "a": "Each row shows where the app runs, what it shares with Tap Time Tracker and how it differs." },
   "takeaway": {

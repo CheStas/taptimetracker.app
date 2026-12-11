@@ -1,0 +1,53 @@
+{
+  "title": "Suivi du temps hors ligne, sans internet — Tap Time Tracker",
+  "description": "Un suivi du temps hors ligne gratuit : une fois chargé, il s’ouvre et suit sans connexion, sur ordinateur, tablette ou mobile. Rien à synchroniser.",
+  "heading": "Un suivi du temps hors ligne qui n’a jamais besoin d’internet",
+  "answer": "Tap Time Tracker fonctionne entièrement hors ligne. Ouvrez-le en ligne et votre navigateur en garde une copie ; ensuite il démarre, suit, modifie et affiche le résumé sans connexion. Le suivi n’a de toute façon jamais utilisé internet : ce que vous suivez est stocké sur votre appareil et n’est envoyé nulle part.",
+  "sections": {
+    "how": {
+      "q": "Comment l’utiliser hors ligne ?",
+      "howto": "Comment préparer Tap Time Tracker pour un usage hors ligne",
+      "steps": {
+        "s1": "Ouvrez <strong>taptimetracker.app/app/</strong> pendant que vous êtes en ligne, puis rechargez la page une fois pour que votre navigateur en garde une copie.",
+        "s2": "Facultatif : ajoutez-le à l’écran d’accueil ou au bureau (Partager → Sur l’écran d’accueil sur iPhone, Installer l’application dans Chrome ou Edge).",
+        "s3": "Ouvrez-le quand vous voulez depuis l’icône ou la même adresse. Il démarre sans connexion."
+      }
+    },
+    "what": {
+      "q": "Qu’est-ce qui fonctionne sans connexion ?",
+      "p1": "Tout : passer d’une activité à l’autre, corriger un changement oublié, modifier les jours passés, le résumé, les réglages, les thèmes et l’export de sauvegarde. Aucune partie n’attend un serveur, car aucun serveur ne détient vos données."
+    },
+    "sync": {
+      "q": "Y a-t-il quelque chose à synchroniser au retour en ligne ?",
+      "p1": "Non. Beaucoup d’outils ont un mode hors ligne qui met les entrées en file d’attente pour les envoyer plus tard, ce qui peut échouer ou créer des doublons. Ici il n’y a aucun envoi, donc aucune synchronisation à attendre ni qui puisse mal tourner. Pour passer à un autre appareil, exportez un fichier de sauvegarde et importez-le là-bas."
+    },
+    "where": {
+      "q": "Où est-ce utile ?",
+      "points": {
+        "travel": "<strong>En déplacement :</strong> avions, trains et endroits mal couverts.",
+        "wall": "<strong>Sur un écran mural ou une tablette</strong> dans un atelier, un studio ou un labo sans Wi-Fi.",
+        "focus": "<strong>Avec internet coupé exprès</strong>, pour une matinée de <a href=\"{{@href:focus-tracker}}\">travail profond</a>."
+      }
+    }
+  },
+  "faq": {
+    "items": {
+      "first": {
+        "q": "Faut-il internet la première fois ?",
+        "a": "Oui, pour charger l’app : ouvrez-la et rechargez-la une fois en ligne. Ensuite votre navigateur en a une copie et elle s’ouvre hors ligne."
+      },
+      "updates": {
+        "q": "Comment se met-elle à jour ?",
+        "a": "Chaque fois que vous l’ouvrez en ligne, elle charge la dernière version et garde cette copie pour le hors ligne. Vos données ne sont pas touchées."
+      },
+      "phone": {
+        "q": "Fonctionne-t-il hors ligne sur téléphone ?",
+        "a": "Oui, dans Safari sur iPhone et iPad et dans Chrome sur Android, idéalement ajouté à l’écran d’accueil."
+      },
+      "local": {
+        "q": "Où sont mes données hors ligne ?",
+        "a": "Dans le stockage du navigateur sur votre appareil, comme en ligne. Voir <a href=\"{{@href:local}}\">le suivi du temps local</a>."
+      }
+    }
+  }
+}

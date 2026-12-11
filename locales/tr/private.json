@@ -1,0 +1,49 @@
+{
+  "title": "Gizli zaman takibi, hiçbir şey yüklenmez — Tap Time Tracker",
+  "description": "Gizli bir zaman takip aracı: hesap yok, bulut yok, reklam yok, çerez yok. Takip ettikleriniz tarayıcınızda kalır ve asla yüklenmez. Ücretsiz.",
+  "heading": "Gizli bir zaman takip aracı: gününüz cihazınızda kalır",
+  "answer": "Tap Time Tracker gizlidir, çünkü verilerinizi gönderebileceği bir yer yoktur. Takip ettiklerinizi saklayan bir hesap ya da sunucu yoktur: her etkinlik ve her oturum cihazınızdaki tarayıcı depolamasında durur ve tek kopya odur. Reklam yok, çerez yok, ücretsiz.",
+  "sections": {
+    "who": {
+      "q": "Takip ettiklerimi kim görebilir?",
+      "p1": "Yalnızca siz, takip ettiğiniz cihazda. Çoğu zaman takip aracı bir bulut hizmetidir: kaydolursunuz ve her kayıt onların sunucularına yüklenir; orada saklanır, yedeklenir ve ekip planında bir yönetici tarafından görülür. Burada hiçbir şey yüklenmez, bu siteye bile.",
+      "p2": "Böylece bir iş aracına asla yazmayacağınız anları da takip edebilirsiniz: doktor randevusu, iş görüşmesi, uzun öğle arası ya da sosyal medyada geçen saat."
+    },
+    "stored": {
+      "q": "Tam olarak ne, nerede saklanıyor?",
+      "points": {
+        "device": "<strong>Cihazınızda:</strong> etkinlikleriniz, oturumlarınız, gruplarınız, kategorileriniz, profilleriniz ve ayarlarınız, tarayıcının IndexedDB depolamasında.",
+        "nowhere": "<strong>Başka hiçbir yerde:</strong> hiçbir sunucuda size ait bir veritabanı yok; yani sızacak, satılacak ya da teslim edilecek bir şey de yok.",
+        "stats": "<strong>Anonim ziyaret sayımı:</strong> site sayfa görüntülemelerini ve özellik kullanımını çerezsiz sayar, takip ettiklerinizi asla; bunu kapatabilirsiniz. <a href=\"{{@href:privacy}}\">Gizlilik sayfası</a> her alanı listeler."
+      }
+    },
+    "account": {
+      "q": "Neden hesap yok?",
+      "p1": "Hesap, verilerinizi bir sunucuda tutmak için vardır. Sunucu yoksa giriş yapılacak bir yer de yoktur: e-posta yok, şifre yok, sıfırlama bağlantısı yok. Uygulamayı açın ve dokunmaya başlayın. Daha fazlası: <a href=\"{{@href:no-account}}\">hesapsız zaman takibi</a>."
+    },
+    "cost": {
+      "q": "Gizlilik bana neye mal oluyor?",
+      "p1": "Açıkçası iki şeye. Senkronizasyon yoktur, her tarayıcının kendi takibi vardır; cihazlar arasında kendinizin dışa aktardığı bir yedek dosyasıyla geçersiniz. Tarayıcıda sitenin verilerini silerseniz takip de gider, bu yüzden arada bir yedek alın. İkisi de aynı tercihten gelir: tek kopya sizindir."
+    }
+  },
+  "faq": {
+    "items": {
+      "employer": {
+        "q": "İşverenim zamanımı görebilir mi?",
+        "a": "Hayır. Ekip, yönetici ya da ortak çalışma alanı yoktur ve hiçbir şey bir sunucuya ulaşmaz. Saat bildirmeniz gerekirse toplamları özetten okuyun ve yalnızca istediğinizi paylaşın."
+      },
+      "ai": {
+        "q": "Verilerim yapay zekâ eğitimi ya da reklam için kullanılıyor mu?",
+        "a": "Hayır. Verileriniz cihazınızdan hiç çıkmaz, dolayısıyla hiçbir şey için kullanılamaz. Sitede reklam yoktur."
+      },
+      "export": {
+        "q": "Verilerimi yanımda götürebilir miyim?",
+        "a": "Evet. Ayarlar → Yedek → JSON dışa aktar her şeyi sizde kalan bir dosyaya kaydeder. Bunu başka herhangi bir cihazda uygulamaya içe aktarın."
+      },
+      "open": {
+        "q": "Çevrimdışı çalışıyor mu?",
+        "a": "Evet. Bir kez açıldıktan sonra uygulama bağlantısız başlar, çünkü takip için hiç bağlantıya ihtiyaç duymadı. Bkz. <a href=\"{{@href:offline}}\">çevrimdışı zaman takibi</a>."
+      }
+    }
+  }
+}

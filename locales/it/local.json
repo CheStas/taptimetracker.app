@@ -1,0 +1,54 @@
+{
+  "title": "Time tracker locale, dati sul dispositivo — Tap Time Tracker",
+  "description": "Un time tracker local-first: ogni sessione è salvata nel browser del tuo dispositivo, senza copia nel cloud né server. Backup in un file che è tuo. Gratis.",
+  "heading": "Un time tracker locale: niente cloud, i tuoi dati sul tuo dispositivo",
+  "answer": "Tap Time Tracker è local-first: l’unica copia dei tuoi dati è sul tuo dispositivo, nella memoria IndexedDB del browser. Non c’è copia nel cloud né server, e funziona allo stesso modo con o senza connessione. Anche il backup è tuo: un semplice file JSON che esporti e conservi tu.",
+  "sections": {
+    "means": {
+      "q": "Che cosa significa qui “locale”?",
+      "points": {
+        "storage": "<strong>Salvato in locale:</strong> attività, sessioni, categorie e impostazioni vivono nel browser di questo dispositivo.",
+        "compute": "<strong>Calcolato in locale:</strong> totali, timeline e riepilogo sono calcolati sul tuo dispositivo, non su un server.",
+        "file": "<strong>Backup in locale:</strong> un file JSON che esporti, conservi e importi dove vuoi."
+      }
+    },
+    "why": {
+      "q": "Perché tenere un registro del tempo in locale?",
+      "p1": "La timeline di una giornata dice molto di te: quando inizi, quanto dura il pranzo, quando vai dal medico. Tenuta in locale, non può finire nella violazione di qualcun altro, essere letta da un amministratore o sparire quando un servizio chiude. Ed è veloce: ogni tocco viene salvato subito sul dispositivo, senza andata e ritorno."
+    },
+    "backup": {
+      "q": "Come faccio il backup di un tracker locale?",
+      "howto": "Come fare il backup del tuo tracker locale e ripristinarlo",
+      "steps": {
+        "s1": "Nell’app, apri Impostazioni → Backup e tocca <strong>Esporta JSON</strong>.",
+        "s2": "Tieni il file dove tieni gli altri file importanti: una chiavetta USB, la tua cartella nel cloud, un altro computer.",
+        "s3": "Per ripristinare, o passare a un altro dispositivo, apri lì l’app e usa <strong>Importa JSON</strong> nello stesso punto."
+      },
+      "p1": "L’importazione sostituisce i dati del profilo aperto, quindi esporta prima da quel profilo se contiene qualcosa."
+    },
+    "limits": {
+      "q": "Quali sono i limiti?",
+      "p1": "Ogni browser ha il suo tracker e non c’è sincronizzazione automatica tra dispositivi. Cancellare i dati del sito nel browser elimina il tracker, quindi tieni un backup recente. Non c’è ancora l’esportazione CSV; è prevista."
+    }
+  },
+  "faq": {
+    "items": {
+      "selfhost": {
+        "q": "Devo gestire un server?",
+        "a": "No. L’app è una pagina web statica; il browser fa tutto il lavoro. Non c’è niente da ospitare o mantenere."
+      },
+      "browsers": {
+        "q": "Quali browser conservano i dati?",
+        "a": "Qualsiasi browser moderno: Chrome, Edge, Firefox e Safari, su desktop e mobile. Ognuno conserva la propria copia."
+      },
+      "offline": {
+        "q": "Un time tracker locale funziona offline?",
+        "a": "Sì. Vedi <a href=\"{{@href:offline}}\">il time tracker offline</a> per prepararlo."
+      },
+      "private": {
+        "q": "Locale è lo stesso che privato?",
+        "a": "Qui sì: niente viene caricato, quindi nessun altro può leggerlo. Vedi <a href=\"{{@href:private}}\">il time tracker privato</a>."
+      }
+    }
+  }
+}

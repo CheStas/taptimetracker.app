@@ -1,0 +1,86 @@
+{
+  "title": "Hesapsız Toggl Track alternatifi — Tap Time Tracker",
+  "description": "Kendi zamanınız için ücretsiz bir Toggl Track alternatifi: etkinlik başına bir dokunuş, hesap yok, bulut yok, çevrimdışı çalışır. Verileriniz cihazınızda kalır.",
+  "heading": "Kendi zamanınız için gizli bir Toggl Track alternatifi",
+  "answer": "Toggl Track’i yalnızca kendi gününüzün nereye gittiğini görmek için kullanıyorsanız Tap Time Tracker daha basit ve gizli bir alternatiftir: zamanlayıcılar ve projeler yerine her etkinlik için büyük bir düğme, hesap yok ve hiçbir şey yüklenmez. Müşterilere fatura kesiyor, saatleri bir ekiple paylaşıyor ya da entegrasyonlara ihtiyaç duyuyorsanız Toggl Track’te kalın.",
+  "them": "Toggl Track",
+  "table": {
+    "q": "Tap Time Tracker, Toggl Track ile nasıl karşılaştırılır?",
+    "a": "Toggl Track serbest çalışanlar ve ekipler için bulut tabanlı bir zaman takibidir; Tap Time Tracker cihazınızda kalan kişisel bir takip aracıdır.",
+    "feature": "Özellik",
+    "rows": {
+      "built": {
+        "feature": "Kimin için",
+        "us": "Kendi gününüzün nereye gittiğini görmek",
+        "them": "Proje süresini takip eden serbest çalışanlar ve ekipler"
+      },
+      "account": {
+        "feature": "Hesap",
+        "us": "Yok",
+        "them": "Zorunlu; süreler Toggl’ın sunucularında saklanır"
+      },
+      "price": {
+        "feature": "Fiyat",
+        "us": "Ücretsiz, ücretli sürümü yok",
+        "them": "Sınırlı ücretsiz plan; kullanıcı başına aylık ücretli planlar"
+      },
+      "tracking": {
+        "feature": "Nasıl takip edilir",
+        "us": "Bir etkinliğe dokunun; sonraki dokunuş geçiş yapar",
+        "them": "Açıklama, proje ve etiketlerle zamanlayıcı başlatın ya da kayıtları elle ekleyin"
+      },
+      "day": {
+        "feature": "Tüm günün görünümü",
+        "us": "Her gün tek bir saatte, boşluklar dahil",
+        "them": "Kayıtların zaman çizelgesi ve takvim görünümleri"
+      },
+      "billing": {
+        "feature": "Müşteriler ve faturalama",
+        "us": "Müşteriler ya da faturalanabilir iş için kategoriler; yalnızca saat, ücret yok",
+        "them": "Müşteriler, projeler, faturalanabilir ücretler (ücretli planlar) ve müşteri raporları"
+      },
+      "team": {
+        "feature": "Ekip özellikleri",
+        "us": "Yok",
+        "them": "Çalışma alanları, paylaşılan raporlar, yönetici rolleri"
+      },
+      "offline": {
+        "feature": "Çevrimdışı",
+        "us": "Tamamen çevrimdışı; senkronize edilecek bir şey yok",
+        "them": "Masaüstü ve mobil uygulamalar bulutla senkronize olur"
+      }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "Kimler bunun yerine Tap Time Tracker kullanmalı?",
+      "points": {
+        "personal": "Bir zaman çizelgesi göndermek için değil, gününüzü anlamak için <strong>kendiniz</strong> için takip ediyorsunuz.",
+        "fast": "Açıklama ya da proje doldurmadan, geçişin <strong>tek dokunuş</strong> olmasını istiyorsunuz.",
+        "private": "<strong>Hesap</strong> ve gününüzün başkasının sunucusunda olmasını istemiyorsunuz.",
+        "focus": "Bütün gün boyunca <a href=\"{{@href:focus-tracker}}\">derin çalışmayı yüzeysel çalışmaya karşı</a> görmek istiyorsunuz."
+      }
+    },
+    "stay": {
+      "q": "Toggl Track ne zaman daha iyi seçim?",
+      "p1": "Saatlerin cihazınızdan çıkması gerektiğinde: müşterilere fatura kesmek, bir ekibe rapor vermek, bilgisayarlar arasında senkronize etmek ya da başka araçlara bağlamak. Tap Time Tracker bunların hiçbirini yapmaz, bilerek. Birçok kişi ikisini birlikte kullanır: faturalanabilir saatler için Toggl Track, tüm günün şekli için Tap Time Tracker."
+    }
+  },
+  "faq": {
+    "items": {
+      "free": {
+        "q": "Hesap gerektirmeyen ücretsiz bir Toggl alternatifi var mı?",
+        "a": "Evet. Tap Time Tracker ücretsizdir, hesabı ve ücretli sürümü yoktur ve her tarayıcıda çalışır."
+      },
+      "import": {
+        "q": "Toggl geçmişimi içe aktarabilir miyim?",
+        "a": "Henüz değil. Projelerinizi etkinlik olarak yeniden oluşturun (Ayarlar’a bir liste yapıştırın) ve bugünden başlayın."
+      },
+      "pomodoro": {
+        "q": "Toggl’ın masaüstü uygulaması gibi Pomodoro zamanlayıcısı var mı?",
+        "a": "Hayır; geri değil ileri sayar. <a href=\"{{@href:pomodoro}}\">11 Pomodoro uygulamasıyla karşılaştırmaya</a> bakın."
+      }
+    }
+  },
+  "sources": "Aralık 2026’da Toggl’ın web sitesinden ve bağımsız incelemelerden derlendi. Hiçbir şey yüklenmedi ya da test edilmedi; planlar ve fiyatlar değişir, Toggl’ın kendi fiyat sayfasını kontrol edin."
+}

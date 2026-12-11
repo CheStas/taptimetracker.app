@@ -1,0 +1,86 @@
+{
+  "title": "Alternatief voor Clockify zonder account — Tap Time Tracker",
+  "description": "Een gratis alternatief voor Clockify voor je eigen tijd: één tik per activiteit, geen account, geen cloud, werkt offline. Je gegevens blijven op je apparaat.",
+  "heading": "Een eenvoudig alternatief voor Clockify zonder account",
+  "answer": "Om je eigen dag bij te houden is Tap Time Tracker een lichter alternatief voor Clockify: één knop per activiteit in plaats van timers en urenstaten invullen, zonder account en zonder cloud. Voor teams, urenstaten en salarisadministratie blijft Clockify de betere keuze; Tap Time Tracker is voor één persoon die wil zien waar de tijd blijft.",
+  "them": "Clockify",
+  "table": {
+    "q": "Hoe verhoudt Tap Time Tracker zich tot Clockify?",
+    "a": "Clockify is een urenstaat in de cloud voor teams; Tap Time Tracker is een persoonlijke registratie die op je apparaat blijft.",
+    "feature": "Functie",
+    "rows": {
+      "built": {
+        "feature": "Gemaakt voor",
+        "us": "Eén persoon die wil zien waar de dag blijft",
+        "them": "Teams: urenstaten, projecten, aanwezigheid"
+      },
+      "account": {
+        "feature": "Account",
+        "us": "Geen",
+        "them": "Verplicht; de gegevens staan in de cloud van Clockify"
+      },
+      "price": {
+        "feature": "Prijs",
+        "us": "Gratis, zonder betaalde versie",
+        "them": "Gratis abonnement met beperkingen; betaalde abonnementen per gebruiker per maand"
+      },
+      "tracking": {
+        "feature": "Hoe je bijhoudt",
+        "us": "Tik op een activiteit; de volgende tik wisselt",
+        "them": "Timer met omschrijving en project, urenstaat of een gedeelde kiosk"
+      },
+      "shared": {
+        "feature": "Gedeeld scherm",
+        "us": "Schermvullende weergave voor een wandscherm of tablet, met de activiteiten van één persoon",
+        "them": "Kiosk voor meerdere mensen met inloggen via pincode (betaalde abonnementen)"
+      },
+      "billing": {
+        "feature": "Klanten en facturatie",
+        "us": "Categorieën voor klanten of factureerbaar werk; alleen uren",
+        "them": "Uurtarieven, onkosten en facturen in betaalde abonnementen"
+      },
+      "offline": {
+        "feature": "Offline",
+        "us": "Volledig offline; niets te synchroniseren",
+        "them": "Apps kunnen offline bijhouden en later synchroniseren"
+      },
+      "privacy": {
+        "feature": "Wie je tijd ziet",
+        "us": "Alleen jij, op je apparaat",
+        "them": "Jij en de beheerders van je werkruimte"
+      }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "Wie kan beter Tap Time Tracker gebruiken?",
+      "points": {
+        "personal": "Je houdt tijd bij <strong>voor jezelf</strong>, en urenstaten, goedkeuringen en beheerders zijn meer dan je nodig hebt.",
+        "fast": "Je wisselt vaak en wilt dat elke wissel <strong>één tik</strong> is.",
+        "private": "Je wilt geen <strong>account</strong> en je dag niet in de cloud van een bedrijf.",
+        "day": "Je wilt de <strong>hele dag</strong> op één klok, vergaderingen en pauzes inbegrepen."
+      }
+    },
+    "stay": {
+      "q": "Wanneer is Clockify de betere keuze?",
+      "p1": "Als een team uren moet doorgeven: urenstaten, goedkeuringen, salarisadministratie, facturen of een kiosk waar veel mensen in- en uitklokken. Tap Time Tracker heeft geen teamfuncties en stuurt je tijd nooit ergens naartoe."
+    }
+  },
+  "faq": {
+    "items": {
+      "free": {
+        "q": "Is er een gratis Clockify-alternatief zonder aanmelden?",
+        "a": "Ja. Tap Time Tracker is gratis en heeft helemaal geen aanmelding. Zie <a href=\"{{@href:no-account}}\">de tijdregistratie zonder account</a>."
+      },
+      "csv": {
+        "q": "Kan ik een urenstaat exporteren?",
+        "a": "Als CSV nog niet; dat staat gepland. Nu kun je een JSON-back-up exporteren en de totalen per activiteit of categorie in het overzicht aflezen."
+      },
+      "team": {
+        "q": "Kan mijn team het gebruiken?",
+        "a": "Iedereen kan het op zijn eigen apparaat gebruiken, maar er is geen gedeelde werkruimte of gezamenlijk rapport."
+      }
+    }
+  },
+  "sources": "Onderzocht in december 2026 aan de hand van de website en helppagina's van Clockify en onafhankelijke reviews. Niets is geïnstalleerd of getest; abonnementen en prijzen veranderen, dus kijk op de prijspagina van Clockify."
+}

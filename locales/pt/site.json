@@ -13,11 +13,33 @@
     "pomodoro": "Apps Pomodoro",
     "privacy": "Privacidade",
     "terms": "Termos de uso",
-    "english": "(em inglês)"
+    "english": "(em inglês)",
+    "demo": "Demo ao vivo",
+    "focus-tracker": "Registro de trabalho profundo",
+    "private": "Controle de tempo privado",
+    "no-account": "Controle de tempo sem cadastro",
+    "offline": "Controle de tempo offline",
+    "local": "Controle de tempo local",
+    "atimelogger": "Alternativa ao aTimeLogger",
+    "toggl": "Alternativa ao Toggl Track",
+    "clockify": "Alternativa ao Clockify",
+    "groups": {
+      "site": "Tap Time Tracker",
+      "uses": "Registre seu tempo",
+      "compare": "Comparações",
+      "about": "Sobre"
+    }
   },
   "banner": {
     "text": "Esta página está disponível em português.",
     "go": "Ver em português",
     "close": "Fechar"
+  },
+  "topic": {
+    "demo": "Experimente a demo",
+    "faq": "Perguntas e respostas",
+    "related": "Outras formas de usar",
+    "compare": "Outras comparações",
+    "alternatives": "Vindo de um app específico?"
   }
 }

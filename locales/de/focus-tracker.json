@@ -1,0 +1,61 @@
+{
+  "title": "Deep Work und Fokusstunden erfassen — Tap Time Tracker",
+  "description": "Erfasse Deep Work gegen Shallow Work: ein Tipp pro Wechsel, Kategorien für Fokus, ein Tagesziel und deine Fokusstunden pro Tag, Woche oder Monat. Kostenlos.",
+  "heading": "Deep Work und deine Fokusstunden erfassen",
+  "answer": "Um Deep Work zu erfassen, lege für jede Art von Arbeit eine Tätigkeit an, markiere jede als <strong>Deep</strong> oder <strong>Shallow</strong> und tippe bei jedem Wechsel auf die, die du gerade tust. Tap Time Tracker zählt dann deine Fokusstunden pro Tag, Woche oder Monat und zeigt sie neben den Meetings und Mails, die den Rest des Tages gefüllt haben. Kostenlos, im Browser und ohne Konto.",
+  "sections": {
+    "setup": {
+      "q": "Wie richte ich die Deep-Work-Erfassung ein?",
+      "howto": "So erfasst du Deep Work mit Tap Time Tracker",
+      "steps": {
+        "s1": "Öffne die App und lege in den Einstellungen deine Tätigkeiten an, etwa <em>Schreiben</em>, <em>Programmieren</em>, <em>Meetings</em>, <em>E-Mail</em> und <em>Pause</em>.",
+        "s2": "Lege unter Einstellungen → Kategorien eine Kategorienliste wie <em>Fokus</em> mit zwei Kategorien an, <em>Deep Work</em> und <em>Shallow Work</em>, und tippe jede Tätigkeit in eine davon.",
+        "s3": "Tippe tagsüber auf die Tätigkeit, mit der du beginnst. Öffne abends die Übersicht und wähle <strong>Gruppieren nach → Fokus</strong>."
+      },
+      "p1": "Mehr ist nicht einzurichten. Die Kategorien ändern nichts daran, wie du erfasst: Du tippst weiter eine Taste pro Wechsel, und die Übersicht sortiert."
+    },
+    "hours": {
+      "q": "Was zählt als Fokusstunde?",
+      "p1": "Alles, was du in die Kategorie Deep Work legst. Cal Newports Definition ist ein guter Anfang: geistig anspruchsvolle Arbeit ohne Ablenkung, die schwer zu kopieren ist. Schreiben, Gestalten, Programmieren und Lernen gehören meist dazu, E-Mail, Chat und Status-Meetings meist nicht.",
+      "p2": "Weil die Uhr nur für die gewählte Tätigkeit läuft, ist eine Fokusstunde hier eine Stunde in einer Deep-Work-Tätigkeit, keine Stunde, in der ein Timer weiterlief, während du Nachrichten beantwortet hast."
+    },
+    "target": {
+      "q": "Kann ich ein tägliches Deep-Work-Ziel setzen?",
+      "p1": "Ja. Jede Tätigkeit kann ein <strong>Tagesziel</strong> haben, etwa drei Stunden Schreiben. Ihre Taste zeigt, wie viel noch fehlt, und die Übersicht zeigt, ob du es erreicht hast. Verteilt sich Deep Work auf mehrere Tätigkeiten, gib jeder ihren Anteil, oder führe eine Tätigkeit <em>Deep Work</em> mit dem Ziel darauf."
+    },
+    "shallow": {
+      "q": "Warum auch Shallow Work erfassen?",
+      "p1": "Wer nur Fokus-Sessions erfasst, weiß, wie viel Deep Work es war, aber nicht, warum es nicht mehr war. Mit dem ganzen Tag auf einer Uhr siehst du, was stattdessen passiert ist:",
+      "points": {
+        "meetings": "<strong>Meetings</strong>, die einen Vormittag in Stücke zerlegt haben, zu kurz, um etwas anzufangen.",
+        "switches": "<strong>Kontextwechsel</strong>: eine Reihe kurzer Blöcke auf der Zeitleiste, wo du zwischen Aufgaben gesprungen bist.",
+        "admin": "<strong>E-Mail und Chat</strong>, die von zwanzig Minuten auf zwei Stunden gewachsen sind, ohne dass es jemand beschlossen hat."
+      },
+      "p2": "Die Übersicht legt die Tage auf dieselbe Uhr, so siehst du auch, wann deine Fokusstunden stattfinden, und kannst diese Zeiten schützen."
+    },
+    "pomodoro": {
+      "q": "Was ist anders als bei einem Pomodoro- oder Fokus-Timer?",
+      "p1": "Ein Fokus-Timer zählt eine Session herunter und speichert sie. Tap Time Tracker zählt hoch und erfasst den ganzen Tag, eine Tätigkeit nach der anderen, also auch die Zeit zwischen den Sessions. Er blockiert keine Apps oder Websites; kombiniere ihn mit einem Blocker, wenn du einen brauchst. So schneidet er gegen <a href=\"{{@href:focus}}\">9 Fokus-Apps</a> und <a href=\"{{@href:pomodoro}}\">11 Pomodoro-Apps</a> ab."
+    }
+  },
+  "faq": {
+    "items": {
+      "automatic": {
+        "q": "Erkennt die App Deep Work automatisch?",
+        "a": "Nein. Du wählst die Tätigkeit mit einem Tipp, also beobachtet nichts deinen Bildschirm oder rät aus Fenstertiteln. Dieser Moment der Wahl gehört zum Fokussiertbleiben, und so zählt auch Arbeit abseits des Bildschirms, etwa Lesen auf Papier."
+      },
+      "forgot": {
+        "q": "Was, wenn ich das Wechseln vergesse?",
+        "a": "Halte die Tätigkeit gedrückt, die hätte laufen sollen, und gib an, wann sie wirklich begann, etwa „aktiv seit 10:40“. Die Zeit wandert von dem, was lief, so stimmen die Fokusstunden."
+      },
+      "week": {
+        "q": "Sehe ich Fokusstunden pro Woche oder Monat?",
+        "a": "Ja. Die Übersicht zeigt einen Tag, eine Woche, einen Monat oder einen beliebigen Zeitraum, gruppiert nach Tätigkeit oder nach einer deiner Kategorienlisten, etwa Deep vs. Shallow Work."
+      },
+      "cost": {
+        "q": "Ist es kostenlos?",
+        "a": "Ja, ohne Konto, ohne Werbung und ohne Bezahlversion. Alles, was du erfasst, bleibt in deinem Browser auf deinem Gerät."
+      }
+    }
+  }
+}

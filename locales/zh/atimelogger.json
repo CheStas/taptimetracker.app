@@ -1,0 +1,90 @@
+{
+  "title": "浏览器里的 aTimeLogger 替代品 — Tap Time Tracker",
+  "description": "在找 aTimeLogger 的替代品？Tap Time Tracker 是在浏览器里运行的免费一键时间记录：不需要账号，也不需要订阅。",
+  "heading": "在任何浏览器里都能用的 aTimeLogger 替代品",
+  "answer": "如果你喜欢 aTimeLogger 那种点一下就记录活动的方式，但想在任何设备上用、又不想为额外功能付订阅费，试试 Tap Time Tracker。它的用法一样，每个活动点一下，在笔记本、平板或手机的浏览器里都能运行。免费，不需要账号，数据留在你的设备上。",
+  "them": "aTimeLogger",
+  "table": {
+    "q": "Tap Time Tracker 和 aTimeLogger 比起来怎么样？",
+    "a": "主要区别，逐项对照。",
+    "feature": "功能",
+    "rows": {
+      "platform": {
+        "feature": "运行平台",
+        "us": "任何现代浏览器：笔记本、平板、手机、墙上的屏幕；可安装",
+        "them": "iPhone 和 iPad 原生应用；订阅后可用网页版"
+      },
+      "price": {
+        "feature": "价格",
+        "us": "免费，没有付费版",
+        "them": "有免费版；高级功能和同步需付费（一次性购买或订阅）"
+      },
+      "account": {
+        "feature": "账号",
+        "us": "无",
+        "them": "跨设备同步时需要"
+      },
+      "running": {
+        "feature": "同时计时的活动",
+        "us": "一个，像棋钟一样：开始一个就停下另一个",
+        "them": "一个，开启设置后可同时多个"
+      },
+      "backdate": {
+        "feature": "忘了切换",
+        "us": "“从 10:40 开始”把时间从正在计时的活动转过来",
+        "them": "事后编辑记录"
+      },
+      "categories": {
+        "feature": "分组",
+        "us": "分组和你自己的分类列表，比如深度与浅层工作",
+        "them": "活动分组"
+      },
+      "goals": {
+        "feature": "目标",
+        "us": "每个活动的每日目标",
+        "them": "目标，部分在高级版中"
+      },
+      "export": {
+        "feature": "导出",
+        "us": "JSON 备份；CSV 已在计划中",
+        "them": "CSV 报告和备份"
+      }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "哪些人适合从 aTimeLogger 换过来？",
+      "points": {
+        "devices": "你在<strong>电脑</strong>上记录的时候和在手机上一样多，或者用桌边的平板记录。",
+        "free": "你想<strong>免费</strong>用到全部功能，而不是分出高级版。",
+        "private": "你想要<strong>没有账号</strong>，也不想让一天的记录在云端留副本。",
+        "one": "你想要严格的<strong>一次只计一项</strong>的记录，让一天正好是 24 小时。"
+      }
+    },
+    "stay": {
+      "q": "什么时候 aTimeLogger 更合适？",
+      "p1": "如果你主要在 iPhone 上记录，想要一款带番茄钟、位置提醒、能在 Apple 设备之间自动同步的原生应用，那么在这些方面 aTimeLogger 做得更多。它也已经有 CSV 报告，而 Tap Time Tracker 还没有。"
+    },
+    "move": {
+      "q": "怎么迁移过来？",
+      "p1": "目前还不能导入 aTimeLogger 的文件。在设置里重新创建活动（可以一次粘贴整张列表，每行一个名称），然后开始记录；把 aTimeLogger 的历史导出为 CSV 留作参考。"
+    }
+  },
+  "faq": {
+    "items": {
+      "same": {
+        "q": "Tap Time Tracker 是像 aTimeLogger 那样的一键记录吗？",
+        "a": "是的。每个活动都是一个大按钮：点它开始，点另一个切换，点正在计时的那个停止。"
+      },
+      "iphone": {
+        "q": "能在 iPhone 上用吗？",
+        "a": "能。在 Safari 中打开 taptimetracker.app/app/ 并添加到主屏幕：它会像应用一样打开，也能离线使用。"
+      },
+      "sync": {
+        "q": "能在设备之间同步吗？",
+        "a": "不能。每个浏览器各有一份记录；数据靠导出的备份文件迁移。这是没有账号的代价。"
+      }
+    }
+  },
+  "sources": "2026 年 12 月根据 aTimeLogger 在 App Store 的页面整理。没有安装或测试任何应用；功能和价格会变化，请以应用自己的页面为准。"
+}

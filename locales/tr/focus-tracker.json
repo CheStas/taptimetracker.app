@@ -1,0 +1,61 @@
+{
+  "title": "Derin çalışma ve odak saatleri takibi — Tap Time Tracker",
+  "description": "Derin çalışmayı yüzeysel çalışmaya karşı takip edin: her geçişte bir dokunuş, kategoriler, günlük hedef ve gün, hafta ya da ay bazında odak saatleri.",
+  "heading": "Derin çalışmayı ve odak saatlerinizi takip edin",
+  "answer": "Derin çalışmayı takip etmek için her iş türü için bir etkinlik oluşturun, her birini <strong>derin</strong> ya da <strong>yüzeysel</strong> olarak etiketleyin ve her geçişte o an yaptığınız etkinliğe dokunun. Tap Time Tracker odak saatlerinizi gün, hafta ya da ay bazında toplar ve günün geri kalanını dolduran toplantıların ve e-postaların yanında gösterir. Ücretsizdir, tarayıcıda çalışır ve hesap gerektirmez.",
+  "sections": {
+    "setup": {
+      "q": "Derin çalışma takibini nasıl kurarım?",
+      "howto": "Tap Time Tracker ile derin çalışma nasıl takip edilir",
+      "steps": {
+        "s1": "Uygulamayı açın ve Ayarlar’da etkinliklerinizi ekleyin, örneğin <em>Yazma</em>, <em>Kodlama</em>, <em>Toplantılar</em>, <em>E-posta</em> ve <em>Mola</em>.",
+        "s2": "Ayarlar → Kategoriler’de <em>Odak</em> gibi bir kategori listesi ekleyin; içine <em>Derin çalışma</em> ve <em>Yüzeysel çalışma</em> adlı iki kategori koyun ve her etkinliği dokunarak birine yerleştirin.",
+        "s3": "Gün içinde başladığınız etkinliğe dokunun. Akşam Özet’i açın ve <strong>Gruplandır → Odak</strong>’ı seçin."
+      },
+      "p1": "Kurulum bu kadar. Kategoriler takip şeklinizi değiştirmez: yine her geçişte bir düğmeye dokunursunuz, sıralamayı özet yapar."
+    },
+    "hours": {
+      "q": "Odak saati olarak ne sayılır?",
+      "p1": "Derin çalışma kategorisine ne koyarsanız o. Cal Newport’un tanımı iyi bir başlangıçtır: dikkat dağılmadan yapılan, zihinsel olarak zorlayıcı ve kopyalanması zor iş. Yazmak, tasarlamak, kod yazmak ve çalışmak genellikle bu gruba girer; e-posta, sohbet ve durum toplantıları genellikle girmez.",
+      "p2": "Saat yalnızca seçtiğiniz etkinlikte işlediği için buradaki bir odak saati, bir derin çalışma etkinliğinde geçen bir saattir; siz mesajlara yanıt verirken açık kalan bir zamanlayıcının saati değildir."
+    },
+    "target": {
+      "q": "Günlük derin çalışma hedefi koyabilir miyim?",
+      "p1": "Evet. Her etkinliğin bir <strong>günlük hedefi</strong> olabilir, örneğin üç saat Yazma. Düğmesi ne kadar kaldığını, özet de hedefe ulaşıp ulaşmadığınızı gösterir. Derin çalışma birkaç etkinliğe yayılıyorsa her birine kendi payını verin ya da hedefi taşıyan <em>Derin çalışma</em> adlı tek bir etkinlik tutun."
+    },
+    "shallow": {
+      "q": "Yüzeysel çalışmayı neden takip etmeli?",
+      "p1": "Yalnızca odak oturumlarını takip etmek ne kadar derin çalışma yaptığınızı söyler, neden daha fazla olmadığını değil. Bütün gün tek bir saatte olunca onun yerini neyin aldığını görürsünüz:",
+      "points": {
+        "meetings": "Bir sabahı, bir şeye başlamak için fazla kısa parçalara bölen <strong>toplantılar</strong>.",
+        "switches": "<strong>Bağlam değiştirme</strong>: görevler arasında atladığınız yerlerde zaman çizelgesinde bir dizi kısa blok.",
+        "admin": "Kimse karar vermeden yirmi dakikadan iki saate çıkan <strong>e-posta ve sohbet</strong>."
+      },
+      "p2": "Özet günleri aynı saat üzerine koyar; böylece odak saatlerinizin günün hangi saatlerine denk geldiğini de görür ve o saatleri koruyabilirsiniz."
+    },
+    "pomodoro": {
+      "q": "Pomodoro ya da odak zamanlayıcısından farkı ne?",
+      "p1": "Bir odak zamanlayıcısı bir oturumu geri sayar ve kaydeder. Tap Time Tracker ileri sayar ve günün tamamını, her seferinde bir etkinlik olarak kaydeder; yani oturumlar arasındaki süre de sayılır. Uygulamaları ya da siteleri engellemez; gerekirse bir engelleyiciyle birlikte kullanın. <a href=\"{{@href:focus}}\">9 odak uygulaması</a> ve <a href=\"{{@href:pomodoro}}\">11 Pomodoro uygulaması</a> ile karşılaştırmasına bakın."
+    }
+  },
+  "faq": {
+    "items": {
+      "automatic": {
+        "q": "Derin çalışmayı otomatik algılıyor mu?",
+        "a": "Hayır. Etkinliği bir dokunuşla siz seçersiniz; hiçbir şey ekranınızı izlemez ya da pencere başlıklarından tahmin yürütmez. Bu seçim anı odakta kalmanın bir parçasıdır ve kâğıttan okumak gibi ekran dışı işleri de saymayı sağlar."
+      },
+      "forgot": {
+        "q": "Geçiş yapmayı unutursam?",
+        "a": "Çalışıyor olması gereken etkinliğe basılı tutun ve gerçekte ne zaman başladığını seçin, örneğin “10:40’tan beri etkin”. Süre o sırada çalışan etkinlikten aktarılır, böylece odak saatleri doğru kalır."
+      },
+      "week": {
+        "q": "Odak saatlerini hafta ya da ay bazında görebilir miyim?",
+        "a": "Evet. Özet bir günü, haftayı, ayı ya da istediğiniz aralığı gösterir; etkinliğe ya da derin ve yüzeysel çalışma gibi kategori listelerinizden birine göre gruplandırılmış olarak."
+      },
+      "cost": {
+        "q": "Ücretsiz mi?",
+        "a": "Evet; hesap, reklam ya da ücretli sürüm yok. Takip ettiğiniz her şey cihazınızda, tarayıcınızda kalır."
+      }
+    }
+  }
+}

@@ -105,7 +105,9 @@ describe('site pages', () => {
 
   it('list every page and language in the sitemap', () => {
     const xml = sitemap(locales);
-    expect(xml).toContain('<loc>https://taptimetracker.app/uk/similar/</loc>\n    <lastmod>2026-11-10</lastmod>');
+    expect(xml).toContain('<loc>https://taptimetracker.app/uk/similar/</loc>\n    <lastmod>2026-12-11</lastmod>');
+    expect(xml).toContain('<loc>https://taptimetracker.app/private-time-tracker/</loc>');
+    expect(xml).toContain('<loc>https://taptimetracker.app/uk/private-time-tracker/</loc>');
     expect(xml).toContain('<loc>https://taptimetracker.app/uk/similar/</loc>');
     expect(xml).toContain('<loc>https://taptimetracker.app/privacy/</loc>');
     expect(xml).not.toContain('uk/privacy');
@@ -161,8 +163,9 @@ describe('structured data and answers', () => {
 
   it('compare the similar apps in a table, after question headings with short answers', () => {
     const html = renderPage(page('similar'), 'en', locales);
-    expect(html.match(/<h2>[^<]*\?<\/h2>/g)?.length).toBe(3);
+    expect(html.match(/<h2>[^<]*\?<\/h2>/g)?.length).toBe(4);
     expect(html).toContain('<table class="tools">');
+    expect(html).toContain('<li><a href="../atimelogger-alternative/">aTimeLogger alternative</a></li>');
     expect(html.match(/<th scope="row">/g)?.length).toBe(13);
   });
 
@@ -180,10 +183,42 @@ describe('structured data and answers', () => {
   });
 
   it('link the FAQ and the contact address from every footer', () => {
-    expect(renderPage(page('home'), 'en', locales)).toContain('<a href="#faq">FAQ</a>');
+    expect(renderPage(page('home'), 'en', locales)).toContain('<a href="./#faq">FAQ</a>');
     expect(renderPage(page('home'), 'en', locales)).toContain('<p class="fine"><a href="./similar/">');
     const html = renderPage(page('similar'), 'uk', locales);
     expect(html).toContain('<a href="../../uk/#faq">Часті запитання</a>');
     expect(html).toContain(`<a href="mailto:${CONTACT}">${CONTACT}</a>`);
+  });
+
+  it('show the same footer on every page: every listed page by group, the current one marked, alternatives left out', () => {
+    const home = renderPage(page('home'), 'en', locales);
+    for (const p of PAGES.filter((x) => !x.notFound && x.id !== 'home')) {
+      const html = renderPage(p, 'en', locales);
+      expect(html.slice(html.indexOf('<nav class="pages"'), html.indexOf('<details')).match(/<a /g)?.length, p.id)
+        .toBe(home.slice(home.indexOf('<nav class="pages"'), home.indexOf('<details')).match(/<a /g)?.length);
+      if (p.group === 'alternatives') expect(html, p.id).not.toContain('aria-current="page"');
+      else expect(html, p.id).toMatch(new RegExp(`<a href="[^"]*" aria-current="page">${p.id === 'privacy' ? 'Privacy' : ''}`));
+    }
+    expect(home).toContain('<p class="col-title">Track your time</p>');
+    expect(home).not.toMatch(/<footer[\s\S]*atimelogger-alternative/);
+    // Every new page is translated, so a German footer links the German pages, not English ones.
+    expect(renderPage(page('similar'), 'de', locales)).toContain('<a href="../../de/offline-time-tracker/">Offline-Zeiterfassung</a>');
+    for (const p of PAGES.filter((x) => x.template)) expect(pageLocales(p, locales).length, p.id).toBe(locales.length);
+  });
+
+  it('answer first on the topic and alternative pages, with their FAQ and steps in structured data', () => {
+    for (const p of PAGES.filter((x) => x.template)) {
+      const html = renderPage(p, 'en', locales);
+      expect(html, p.id).toMatch(/<h1>[^<]+<\/h1>\n    <p class="lead answer">/);
+      expect(html.match(/<h2>[^<]*\?<\/h2>/g)!.length, p.id).toBeGreaterThanOrEqual(2);
+      const types = ld(html).map((d) => d['@type']);
+      expect(types.slice(0, 2), p.id).toEqual(['WebPage', 'FAQPage']);
+      const faq = ld(html)[1];
+      for (const q of faq.mainEntity) expect(html).toContain(`<h3>${q.name}</h3>`);
+      expect(html).not.toContain('{{');
+    }
+    expect(ld(renderPage(page('focus-tracker'), 'en', locales)).map((d) => d['@type'])).toEqual(['WebPage', 'FAQPage', 'HowTo']);
+    expect(renderPage(page('toggl'), 'en', locales).match(/<th scope="row">/g)?.length).toBe(8);
+    expect(renderPage(page('home'), 'en', locales)).toContain('<a href="./private-time-tracker/">private time tracker</a>');
   });
 });

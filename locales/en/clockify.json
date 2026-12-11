@@ -1,0 +1,45 @@
+{
+  "title": "Clockify alternative, no account needed — Tap Time Tracker",
+  "description": "A free Clockify alternative for personal time tracking: one tap per activity, no account, no cloud, works offline. Your data stays on your device.",
+  "heading": "A simple Clockify alternative without an account",
+  "answer": "For tracking your own day, Tap Time Tracker is a lighter alternative to Clockify: tap a button per activity instead of filling in timers and timesheets, with no account and no cloud. Clockify remains the better pick for teams, timesheets and payroll; Tap Time Tracker is for one person who wants to see where the time goes.",
+  "them": "Clockify",
+  "table": {
+    "q": "How does Tap Time Tracker compare with Clockify?",
+    "a": "Clockify is a cloud timesheet for teams; Tap Time Tracker is a personal tracker that stays on your device.",
+    "feature": "Feature",
+    "rows": {
+      "built": { "feature": "Built for", "us": "One person seeing where the day goes", "them": "Teams: timesheets, projects, attendance" },
+      "account": { "feature": "Account", "us": "None", "them": "Required; data is stored in Clockify’s cloud" },
+      "price": { "feature": "Price", "us": "Free, with no paid tier", "them": "Free plan with limits; paid plans per user and month" },
+      "tracking": { "feature": "How you track", "us": "Tap an activity; the next tap switches", "them": "Timer with a description and project, timesheet, or a shared kiosk" },
+      "shared": { "feature": "Shared screen", "us": "Full-screen layout for a wall screen or tablet, one person’s activities", "them": "Kiosk for several people with PIN sign-in (paid plans)" },
+      "billing": { "feature": "Clients and billing", "us": "Categories for clients or billable work; hours only", "them": "Billable rates, expenses and invoicing on paid plans" },
+      "offline": { "feature": "Offline", "us": "Fully offline; nothing to sync", "them": "Apps can track offline and sync later" },
+      "privacy": { "feature": "Who sees your time", "us": "Only you, on your device", "them": "You and your workspace admins" }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "Who should use Tap Time Tracker instead?",
+      "points": {
+        "personal": "You are tracking <strong>for yourself</strong>, and timesheets, approvals and admins are more than you need.",
+        "fast": "You switch often and want each switch to be <strong>one tap</strong>.",
+        "private": "You don’t want an <strong>account</strong> or your day in a company’s cloud.",
+        "day": "You want the <strong>whole day</strong> on one clock, meetings and breaks included."
+      }
+    },
+    "stay": {
+      "q": "When is Clockify the better choice?",
+      "p1": "When a team has to report hours: timesheets, approvals, payroll, invoices, or one kiosk that many people clock in on. Tap Time Tracker has no team features and never sends your time anywhere."
+    }
+  },
+  "faq": {
+    "items": {
+      "free": { "q": "Is there a free Clockify alternative with no sign-up?", "a": "Yes. Tap Time Tracker is free and has no sign-up at all. See <a href=\"{{@href:no-account}}\">the time tracker without an account</a>." },
+      "csv": { "q": "Can I export a timesheet?", "a": "Not as CSV yet; it is planned. Today you can export a JSON backup and read totals per activity or category in the summary." },
+      "team": { "q": "Can my team use it?", "a": "Each person can use it on their own device, but there is no shared workspace or combined report." }
+    }
+  },
+  "sources": "Researched in December 2026 from Clockify’s website and help pages, plus third-party reviews. Nothing was installed or tested; plans and prices change, so check Clockify’s own pricing page."
+}

@@ -1,0 +1,86 @@
+{
+  "title": "Alternativa a Clockify sin cuenta — Tap Time Tracker",
+  "description": "Una alternativa gratis a Clockify para tu propio tiempo: un toque por actividad, sin cuenta, sin nube, sin conexión. Tus datos se quedan en tu dispositivo.",
+  "heading": "Una alternativa sencilla a Clockify sin cuenta",
+  "answer": "Para registrar tu propio día, Tap Time Tracker es una alternativa más ligera a Clockify: tocas un botón por actividad en lugar de rellenar temporizadores y hojas de horas, sin cuenta y sin nube. Clockify sigue siendo mejor para equipos, hojas de horas y nóminas; Tap Time Tracker es para una persona que quiere ver adónde se va el tiempo.",
+  "them": "Clockify",
+  "table": {
+    "q": "¿Cómo se compara Tap Time Tracker con Clockify?",
+    "a": "Clockify es una hoja de horas en la nube para equipos; Tap Time Tracker es un registro personal que se queda en tu dispositivo.",
+    "feature": "Función",
+    "rows": {
+      "built": {
+        "feature": "Pensado para",
+        "us": "Una persona que quiere ver adónde se va el día",
+        "them": "Equipos: hojas de horas, proyectos, asistencia"
+      },
+      "account": {
+        "feature": "Cuenta",
+        "us": "Ninguna",
+        "them": "Obligatoria; los datos se guardan en la nube de Clockify"
+      },
+      "price": {
+        "feature": "Precio",
+        "us": "Gratis, sin versión de pago",
+        "them": "Plan gratis con límites; planes de pago por usuario y mes"
+      },
+      "tracking": {
+        "feature": "Cómo registras",
+        "us": "Toca una actividad; el siguiente toque cambia",
+        "them": "Temporizador con descripción y proyecto, hoja de horas o un quiosco compartido"
+      },
+      "shared": {
+        "feature": "Pantalla compartida",
+        "us": "Diseño a pantalla completa para una pantalla de pared o tableta, con las actividades de una persona",
+        "them": "Quiosco para varias personas con acceso por PIN (planes de pago)"
+      },
+      "billing": {
+        "feature": "Clientes y facturación",
+        "us": "Categorías para clientes o trabajo facturable; solo horas",
+        "them": "Tarifas facturables, gastos y facturas en los planes de pago"
+      },
+      "offline": {
+        "feature": "Sin conexión",
+        "us": "Totalmente sin conexión; nada que sincronizar",
+        "them": "Las apps pueden registrar sin conexión y sincronizar después"
+      },
+      "privacy": {
+        "feature": "Quién ve tu tiempo",
+        "us": "Solo tú, en tu dispositivo",
+        "them": "Tú y los administradores de tu espacio de trabajo"
+      }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "¿Quién debería usar Tap Time Tracker en su lugar?",
+      "points": {
+        "personal": "Registras <strong>para ti</strong>, y las hojas de horas, aprobaciones y administradores son más de lo que necesitas.",
+        "fast": "Cambias a menudo y quieres que cada cambio sea <strong>un toque</strong>.",
+        "private": "No quieres una <strong>cuenta</strong> ni tu día en la nube de una empresa.",
+        "day": "Quieres el <strong>día entero</strong> en un mismo reloj, reuniones y descansos incluidos."
+      }
+    },
+    "stay": {
+      "q": "¿Cuándo es mejor Clockify?",
+      "p1": "Cuando un equipo tiene que informar de sus horas: hojas de horas, aprobaciones, nóminas, facturas o un quiosco donde ficha mucha gente. Tap Time Tracker no tiene funciones de equipo y nunca envía tu tiempo a ninguna parte."
+    }
+  },
+  "faq": {
+    "items": {
+      "free": {
+        "q": "¿Hay una alternativa gratis a Clockify sin registro?",
+        "a": "Sí. Tap Time Tracker es gratis y no tiene ningún registro. Mira <a href=\"{{@href:no-account}}\">el control de tiempo sin cuenta</a>."
+      },
+      "csv": {
+        "q": "¿Puedo exportar una hoja de horas?",
+        "a": "En CSV todavía no; está previsto. Hoy puedes exportar una copia en JSON y leer los totales por actividad o categoría en el resumen."
+      },
+      "team": {
+        "q": "¿Puede usarlo mi equipo?",
+        "a": "Cada persona puede usarlo en su propio dispositivo, pero no hay un espacio compartido ni un informe conjunto."
+      }
+    }
+  },
+  "sources": "Investigado en diciembre de 2026 a partir del sitio web y la ayuda de Clockify, además de reseñas independientes. No se instaló ni probó nada; los planes y precios cambian, así que consulta la página de precios de Clockify."
+}

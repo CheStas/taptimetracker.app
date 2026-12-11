@@ -1,0 +1,49 @@
+{
+  "title": "Time tracker privato, niente caricato — Tap Time Tracker",
+  "description": "Un time tracker privato: niente account, niente cloud, niente pubblicità, niente cookie. Ciò che tracci resta nel browser e non viene mai caricato. Gratis.",
+  "heading": "Un time tracker privato: la tua giornata resta sul tuo dispositivo",
+  "answer": "Tap Time Tracker è privato perché non ha nessun posto dove inviare i tuoi dati. Non c’è un account né un server che conservi ciò che tracci: ogni attività e ogni sessione vive nella memoria del tuo browser, sul tuo dispositivo, ed è l’unica copia. Niente pubblicità, niente cookie, gratis.",
+  "sections": {
+    "who": {
+      "q": "Chi può vedere ciò che traccio?",
+      "p1": "Solo tu, sul dispositivo su cui tracci. La maggior parte dei time tracker sono servizi cloud: ti registri e ogni voce viene caricata sui loro server, dove viene conservata, copiata e, in un piano per team, vista da un amministratore. Qui non viene caricato nulla, nemmeno su questo sito.",
+      "p2": "Così puoi tracciare le parti della giornata che non metteresti mai in uno strumento di lavoro: la visita dal medico, il colloquio di lavoro, il pranzo lungo o l’ora sui social."
+    },
+    "stored": {
+      "q": "Che cosa viene salvato, esattamente, e dove?",
+      "points": {
+        "device": "<strong>Sul tuo dispositivo:</strong> attività, sessioni, gruppi, categorie, profili e impostazioni, nella memoria IndexedDB del browser.",
+        "nowhere": "<strong>Da nessun’altra parte:</strong> non esiste un tuo database su alcun server, quindi niente che possa trapelare, essere venduto o consegnato.",
+        "stats": "<strong>Conteggio anonimo delle visite:</strong> il sito conta le pagine viste e l’uso delle funzioni senza cookie, mai ciò che tracci, e puoi disattivarlo. La <a href=\"{{@href:privacy}}\">pagina sulla privacy</a> elenca ogni campo."
+      }
+    },
+    "account": {
+      "q": "Perché non c’è un account?",
+      "p1": "Un account serve a tenere i tuoi dati su un server. Senza server non c’è niente in cui accedere: niente email, niente password, niente link di reimpostazione. Apri l’app e inizia a toccare. Per saperne di più: <a href=\"{{@href:no-account}}\">un time tracker senza account</a>."
+    },
+    "cost": {
+      "q": "Quanto mi costa la privacy?",
+      "p1": "Due cose, onestamente. Non c’è sincronizzazione, quindi ogni browser ha il suo tracker; passi da un dispositivo all’altro con un file di backup che esporti tu. E se cancelli i dati del sito nel browser, il tracker se ne va con loro, quindi esporta un backup ogni tanto. Entrambe vengono dalla stessa scelta: l’unica copia è tua."
+    }
+  },
+  "faq": {
+    "items": {
+      "employer": {
+        "q": "Il mio datore di lavoro può vedere il mio tempo?",
+        "a": "No. Non ci sono team, amministratori o spazi condivisi, e niente arriva a un server. Se devi dichiarare le ore, leggi i totali nel riepilogo e passa solo ciò che scegli."
+      },
+      "ai": {
+        "q": "I miei dati servono ad addestrare l’IA o per la pubblicità?",
+        "a": "No. I tuoi dati non lasciano mai il dispositivo, quindi non possono essere usati per nulla. Il sito non mostra pubblicità."
+      },
+      "export": {
+        "q": "Posso portare via i miei dati?",
+        "a": "Sì. Impostazioni → Backup → Esporta JSON salva tutto in un file che tieni tu. Importalo nell’app su qualsiasi altro dispositivo."
+      },
+      "open": {
+        "q": "Funziona offline?",
+        "a": "Sì. Una volta aperta, l’app parte senza connessione, perché non ne ha mai avuto bisogno per tracciare. Vedi <a href=\"{{@href:offline}}\">il time tracker offline</a>."
+      }
+    }
+  }
+}

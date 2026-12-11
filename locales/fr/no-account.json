@@ -1,0 +1,50 @@
+{
+  "title": "Suivi du temps sans compte — Tap Time Tracker",
+  "description": "Un suivi du temps gratuit sans compte ni inscription : pas d’e-mail, pas de mot de passe. Ouvrez-le dans le navigateur et commencez en quelques secondes.",
+  "heading": "Un suivi du temps sans compte",
+  "answer": "Oui, vous pouvez suivre votre temps sans vous inscrire. Tap Time Tracker n’a aucun compte : ni e-mail, ni mot de passe, ni essai. Ouvrez <strong>taptimetracker.app/app/</strong>, ajoutez quelques activités et touchez celle que vous commencez. Vos données sont enregistrées dans le navigateur de votre appareil : il n’y a rien où se connecter.",
+  "sections": {
+    "start": {
+      "q": "Comment commencer sans m’inscrire ?",
+      "howto": "Comment suivre son temps sans compte",
+      "steps": {
+        "s1": "Ouvrez <strong>taptimetracker.app/app/</strong> dans un navigateur récent, sur un ordinateur portable, une tablette ou un téléphone.",
+        "s2": "Ajoutez vos activités dans Réglages, une par une ou toute une liste d’un coup.",
+        "s3": "Touchez une activité pour la démarrer. Touchez-en une autre pour changer ; touchez celle qui tourne pour arrêter."
+      },
+      "p1": "Envie de regarder d’abord ? La <a href=\"{{@app}}?demo\">démo en direct</a> s’ouvre sur trois semaines de données d’exemple dans son propre bac à sable, elle aussi sans inscription."
+    },
+    "why": {
+      "q": "Pourquoi les autres outils exigent-ils un compte ?",
+      "p1": "Parce qu’ils gardent votre temps sur leurs serveurs : le compte en est la clé, et il leur permet de synchroniser vos appareils, de partager avec une équipe et de facturer un abonnement. Tap Time Tracker garde votre temps dans votre navigateur, il n’a donc besoin d’aucune clé. En contrepartie, pas de synchronisation automatique ; un fichier de sauvegarde déplace vos données quand il le faut."
+    },
+    "lost": {
+      "q": "Sans compte, puis-je perdre mes données ?",
+      "p1": "Vos données restent tant que le navigateur garde les données du site. Effacer les données de navigation du site ou désinstaller le navigateur les supprime. Exportez une sauvegarde de temps en temps (Réglages → Sauvegarde → Exporter en JSON) et gardez le fichier en lieu sûr ; l’importer restaure tout, sur cet appareil ou un autre."
+    },
+    "free": {
+      "q": "Où est le piège ?",
+      "p1": "Pas d’inscription obligatoire, pas d’essai qui expire, pas de publicité. C’est gratuit, et tout ce qu’il fait aujourd’hui le restera. Le site compte les visites anonymement pour que je sache qu’il vaut la peine d’être maintenu, et vous pouvez le désactiver."
+    }
+  },
+  "faq": {
+    "items": {
+      "email": {
+        "q": "Dois-je donner une adresse e-mail ?",
+        "a": "Non. Rien ne demande d’e-mail, de nom ni de mot de passe, pas même pour envoyer un avis."
+      },
+      "devices": {
+        "q": "Puis-je l’utiliser sur deux appareils sans compte ?",
+        "a": "Oui, mais chaque navigateur garde son propre suivi. Exportez une sauvegarde sur l’un et importez-la sur l’autre pour déplacer vos données."
+      },
+      "install": {
+        "q": "Dois-je installer quelque chose ?",
+        "a": "Non. Il fonctionne dans le navigateur. Vous pouvez l’ajouter à l’écran d’accueil ou au bureau pour l’ouvrir comme une app, toujours sans compte."
+      },
+      "private": {
+        "q": "Est-ce privé ?",
+        "a": "Oui : ce que vous suivez n’est jamais envoyé. Voir <a href=\"{{@href:private}}\">le suivi du temps privé</a> pour savoir ce qui est stocké où."
+      }
+    }
+  }
+}

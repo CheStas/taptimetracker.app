@@ -598,6 +598,8 @@ Every popup uses one dialog component.
 | `/terms/` | `src/site/pages/terms.html` | Terms of use: free, as is, backups are the user's job. English only. |
 | `/similar/`, `/uk/similar/` | `src/site/pages/similar.html` | Similar apps, titled "13 one-tap time tracker apps compared" (the footer link stays "Similar apps"): an intro, three question `<h2>`s with short answers (which app is most like it, what it does that they don't, how they compare), then a comparison table (rank, app, platform, why it is similar, main differences), most similar first; below 760 px each row becomes a card with labelled fields. A normal page with its text in locale files; `docs/SIMILAR-TOOLS.md` stays as the research notes behind it and is not built. Linked from the landing footer, the landing page's closing section ("How it compares with 13 similar time trackers") and the app's Similar apps. |
 | `/focus-apps/`, `/pomodoro-apps/` | `src/site/pages/focus.html`, `pomodoro.html` | Focus apps ("9 focus apps compared") and Pomodoro apps ("11 Pomodoro apps compared"): the same layout and styles as `/similar/` (body class `similar`), with a fourth question `<h2>` on what those apps do that this one does not (blocking, countdowns, break reminders), and an `ItemList` of the apps. In every language. The research notes are in `docs/SIMILAR-TOOLS.md`. Linked from every footer and from the landing page's closing section, under the similar apps link. |
+| `/focus-time-tracker/`, `/private-time-tracker/`, `/time-tracker-without-account/`, `/offline-time-tracker/`, `/local-time-tracker/` | `src/site/pages/topic.html` | One page per search ("track deep work", "private time tracker", "time tracker without account", "offline time tracker", "local time tracker"): the answer in the first paragraph, the app and demo buttons, question sections, a FAQ (FAQPage) and links to the other use cases (body class `topic`). In every language. Linked from the footer's "Track your time" column and from the landing page's copy. |
+| `/atimelogger-alternative/`, `/toggl-alternative/`, `/clockify-alternative/` | `src/site/pages/alternative.html` | "<app> alternative": the answer first, a side-by-side table (feature, this app, the other), who should switch and when the other app is the better choice, a FAQ and the sources. In every language. Not in the footer: linked from the similar page ("Switching from a specific app?") and from each other. |
 | `/llms.txt` | `public/llms.txt` | Plain-text summary for AI crawlers (below). |
 | `/404.html`, `/uk/404.html` | `src/site/pages/404.html` | Not found (below): served with status 404 for any missing URL. Not a page of its own. |
 
@@ -742,6 +744,18 @@ is generated at build time and the app uses a small typed `t()` (`src/i18n.ts`).
   language the page exists in plus `x-default` (English), and, on the landing page, `og:locale` and
   `og:locale:alternate`, translated Open Graph text and JSON-LD with `inLanguage`. `sitemap.xml` lists every page in
   every language with `xhtml:link` alternates.
+- **Footer:** the same on every page, so it never changes as you navigate: one column per group of `PAGES`
+  (`group`): Tap Time Tracker (Home, FAQ, Open the app, Live demo), Track your time (the use-case pages), Compare (similar,
+  focus and Pomodoro apps), About (privacy, terms, the contact address), then the language picker. The current page
+  stays in the list, marked `aria-current="page"`. The header and footer are 1120 px wide on every page.
+- **Use-case pages** (template `topic.html`: `/focus-time-tracker/`, `/private-time-tracker/`,
+  `/time-tracker-without-account/`, `/offline-time-tracker/`, `/local-time-tracker/`): one page per search, the answer
+  in the first paragraph, then question sections (`sections.<id>`: `q`, paragraphs, `points`, `howto` + `steps`), a
+  FAQ and links to the other use cases. Their FAQ and step lists are marked up as FAQPage and HowTo.
+- **Alternative pages** (template `alternative.html`: `/atimelogger-alternative/`, `/toggl-alternative/`,
+  `/clockify-alternative/`): the answer first, a side-by-side table (`table.rows.<id>`: feature, us, them), when to
+  switch and when not to, a FAQ, and the sources. They are not in the footer: the similar page and each alternative
+  link them (`{{@links:alternatives}}`).
 - **English-only pages** (privacy, terms) are linked from the footer of every language; on a non-English page the link
   says "(English)" and has `hreflang="en"`. There is no `/uk/privacy/`: an English copy under a Ukrainian address would
   be duplicate content.

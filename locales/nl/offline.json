@@ -1,0 +1,53 @@
+{
+  "title": "Offline tijdregistratie zonder internet — Tap Time Tracker",
+  "description": "Een gratis offline tijdregistratie: eenmaal geladen werkt hij zonder verbinding, op laptop, tablet of telefoon. Geen account, niets te synchroniseren.",
+  "heading": "Een offline tijdregistratie die nooit internet nodig heeft",
+  "answer": "Tap Time Tracker werkt volledig offline. Open hem terwijl je online bent en je browser bewaart een kopie; daarna start hij, registreert, bewerkt en toont het overzicht zonder verbinding. Voor het bijhouden was internet sowieso nooit nodig: wat je bijhoudt staat op je apparaat en wordt nergens naartoe gestuurd.",
+  "sections": {
+    "how": {
+      "q": "Hoe gebruik ik het offline?",
+      "howto": "Zo maak je Tap Time Tracker klaar voor offline gebruik",
+      "steps": {
+        "s1": "Open <strong>taptimetracker.app/app/</strong> terwijl je online bent en laad de pagina één keer opnieuw, zodat je browser een kopie bewaart.",
+        "s2": "Optioneel: zet het op je beginscherm of bureaublad (Deel → Zet op beginscherm op de iPhone, App installeren in Chrome of Edge).",
+        "s3": "Open het wanneer je wilt via het icoon of hetzelfde adres. Het start zonder verbinding."
+      }
+    },
+    "what": {
+      "q": "Wat werkt er zonder verbinding?",
+      "p1": "Alles: tikken tussen activiteiten, een vergeten wissel herstellen, eerdere dagen bewerken, het overzicht, instellingen, thema's en het exporteren van een back-up. Geen enkel onderdeel wacht op een server, want er is geen server met jouw gegevens."
+    },
+    "sync": {
+      "q": "Moet er iets gesynchroniseerd worden als ik weer online ben?",
+      "p1": "Nee. Veel tijdregistraties hebben een offlinemodus die invoer in een wachtrij zet en later uploadt, wat kan mislukken of dubbele invoer kan geven. Hier wordt helemaal niets geüpload, dus er is geen synchronisatie om op te wachten of die mis kan gaan. Wil je gegevens naar een ander apparaat, exporteer dan een back-upbestand en importeer het daar."
+    },
+    "where": {
+      "q": "Waar is het handig?",
+      "points": {
+        "travel": "<strong>Onderweg:</strong> in het vliegtuig, in de trein en op plekken met slecht bereik.",
+        "wall": "<strong>Op een wandscherm of tablet</strong> in een werkplaats, studio of lab zonder wifi.",
+        "focus": "<strong>Met internet bewust uit</strong>, voor een ochtend <a href=\"{{@href:focus-tracker}}\">diep werk</a>."
+      }
+    }
+  },
+  "faq": {
+    "items": {
+      "first": {
+        "q": "Heb ik de eerste keer internet nodig?",
+        "a": "Ja, om de app te laden: open hem en laad hem één keer opnieuw terwijl je online bent. Daarna heeft je browser een kopie en opent hij offline."
+      },
+      "updates": {
+        "q": "Hoe wordt hij bijgewerkt?",
+        "a": "Elke keer dat je hem online opent, laadt hij de nieuwste versie en bewaart die kopie voor offline gebruik. Je gegevens blijven onaangeroerd."
+      },
+      "phone": {
+        "q": "Werkt het offline op een telefoon?",
+        "a": "Ja, in Safari op iPhone en iPad en in Chrome op Android, het best als het op het beginscherm staat."
+      },
+      "local": {
+        "q": "Waar staan mijn gegevens als ik offline ben?",
+        "a": "In de opslag van de browser op je apparaat, net als online. Zie <a href=\"{{@href:local}}\">de lokale tijdregistratie</a>."
+      }
+    }
+  }
+}

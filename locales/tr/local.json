@@ -1,0 +1,54 @@
+{
+  "title": "Yerel zaman takibi, veriler cihazda — Tap Time Tracker",
+  "description": "Önce yerel çalışan bir zaman takibi: her oturum cihazınızdaki tarayıcıda saklanır; bulut kopyası ya da sunucu yok. Size ait bir dosyaya yedek. Ücretsiz.",
+  "heading": "Yerel zaman takibi: bulut yok, verileriniz cihazınızda",
+  "answer": "Tap Time Tracker önce yerel (local-first) çalışır: verilerinizin tek kopyası cihazınızda, tarayıcınızın IndexedDB depolamasındadır. Bulut kopyası ya da sunucu yoktur ve bağlantı olsa da olmasa da aynı şekilde çalışır. Yedek de sizindir: kendiniz dışa aktarıp sakladığınız düz bir JSON dosyası.",
+  "sections": {
+    "means": {
+      "q": "Burada “yerel” ne demek?",
+      "points": {
+        "storage": "<strong>Yerelde saklanır:</strong> etkinlikler, oturumlar, kategoriler ve ayarlar bu cihazdaki tarayıcıda durur.",
+        "compute": "<strong>Yerelde hesaplanır:</strong> toplamlar, zaman çizelgeleri ve özet bir sunucuda değil, cihazınızda hesaplanır.",
+        "file": "<strong>Yerelde yedeklenir:</strong> dışa aktardığınız, sakladığınız ve istediğiniz yere içe aktardığınız bir JSON dosyası."
+      }
+    },
+    "why": {
+      "q": "Zaman kaydını neden yerelde tutmalı?",
+      "p1": "Bir günün zaman çizelgesi sizin hakkınızda çok şey söyler: ne zaman başladığınızı, öğle arasının ne kadar sürdüğünü, ne zaman doktora gittiğinizi. Yerelde tutulduğunda başkasının veri ihlalinde sızamaz, bir yönetici tarafından okunamaz ve bir hizmet kapandığında kaybolmaz. Ayrıca hızlıdır: her dokunuş gidip gelmeden, anında cihaza kaydedilir."
+    },
+    "backup": {
+      "q": "Yerel bir takibi nasıl yedeklerim?",
+      "howto": "Yerel takibinizi nasıl yedekler ve geri yüklersiniz",
+      "steps": {
+        "s1": "Uygulamada Ayarlar → Yedek’i açın ve <strong>JSON dışa aktar</strong>’a dokunun.",
+        "s2": "Dosyayı diğer önemli dosyalarınızı tuttuğunuz yerde saklayın: bir USB bellek, kendi bulut klasörünüz, başka bir bilgisayar.",
+        "s3": "Geri yüklemek ya da başka bir cihaza geçmek için orada uygulamayı açın ve aynı yerdeki <strong>JSON içe aktar</strong>’ı kullanın."
+      },
+      "p1": "İçe aktarma açık profilin verilerinin yerini alır; profilde veri varsa önce o profilden dışa aktarın."
+    },
+    "limits": {
+      "q": "Sınırları neler?",
+      "p1": "Her tarayıcının kendi takibi vardır ve cihazlar arasında otomatik senkronizasyon yoktur. Tarayıcıda sitenin verilerini silmek takibi de siler, bu yüzden güncel bir yedek tutun. CSV dışa aktarma henüz yok; planlanıyor."
+    }
+  },
+  "faq": {
+    "items": {
+      "selfhost": {
+        "q": "Bir sunucu çalıştırmam gerekiyor mu?",
+        "a": "Hayır. Uygulama statik bir web sayfasıdır; bütün işi tarayıcınız yapar. Barındırılacak ya da bakımı yapılacak bir şey yoktur."
+      },
+      "browsers": {
+        "q": "Hangi tarayıcılar verileri saklar?",
+        "a": "Her güncel tarayıcı: masaüstünde ve mobilde Chrome, Edge, Firefox ve Safari. Her biri kendi kopyasını tutar."
+      },
+      "offline": {
+        "q": "Yerel bir zaman takibi çevrimdışı çalışır mı?",
+        "a": "Evet. Kurulumu için <a href=\"{{@href:offline}}\">çevrimdışı zaman takibi</a> sayfasına bakın."
+      },
+      "private": {
+        "q": "Yerel, gizli ile aynı şey mi?",
+        "a": "Burada evet: hiçbir şey yüklenmez, dolayısıyla başka kimse okuyamaz. Bkz. <a href=\"{{@href:private}}\">gizli zaman takibi</a>."
+      }
+    }
+  }
+}

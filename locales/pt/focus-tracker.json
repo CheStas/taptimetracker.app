@@ -1,0 +1,61 @@
+{
+  "title": "Trabalho profundo e horas de foco — Tap Time Tracker",
+  "description": "Registre trabalho profundo versus superficial: um toque por troca, categorias de foco, uma meta diária e suas horas de foco por dia, semana ou mês. Grátis.",
+  "heading": "Registre o trabalho profundo e suas horas de foco",
+  "answer": "Para registrar trabalho profundo, crie uma atividade para cada tipo de trabalho, marque cada uma como <strong>profundo</strong> ou <strong>superficial</strong> e toque na que você está fazendo sempre que trocar. O Tap Time Tracker soma suas horas de foco por dia, semana ou mês e as mostra ao lado das reuniões e dos e-mails que ocuparam o resto do dia. É grátis, roda no navegador e não precisa de conta.",
+  "sections": {
+    "setup": {
+      "q": "Como configuro o registro de trabalho profundo?",
+      "howto": "Como registrar trabalho profundo com o Tap Time Tracker",
+      "steps": {
+        "s1": "Abra o app e adicione suas atividades em Configurações, como <em>Escrita</em>, <em>Programação</em>, <em>Reuniões</em>, <em>E-mail</em> e <em>Pausa</em>.",
+        "s2": "Em Configurações → Categorias, adicione uma lista de categorias como <em>Foco</em> com duas categorias, <em>Trabalho profundo</em> e <em>Trabalho superficial</em>, e toque em cada atividade para colocá-la em uma delas.",
+        "s3": "Durante o dia, toque na atividade que você começa. À noite abra o Resumo e escolha <strong>Agrupar por → Foco</strong>."
+      },
+      "p1": "Essa é toda a configuração. As categorias não mudam o jeito de registrar: você continua tocando um botão por troca, e o resumo faz a separação."
+    },
+    "hours": {
+      "q": "O que conta como hora de foco?",
+      "p1": "O que você colocar na categoria trabalho profundo. A definição de Cal Newport é um bom começo: trabalho cognitivamente exigente, feito sem distração, do tipo difícil de copiar. Escrever, projetar, programar e estudar costumam entrar; e-mail, chat e reuniões de status costumam ficar de fora.",
+      "p2": "Como o relógio só corre na atividade que você escolheu, uma hora de foco aqui é uma hora dentro de uma atividade de trabalho profundo, não uma hora em que um timer ficou ligado enquanto você respondia mensagens."
+    },
+    "target": {
+      "q": "Posso definir uma meta diária de trabalho profundo?",
+      "p1": "Sim. Qualquer atividade pode ter uma <strong>meta diária</strong>, como três horas de Escrita. O botão dela mostra quanto falta, e o resumo mostra se você chegou lá. Se o trabalho profundo se divide em várias atividades, dê a cada uma sua parte, ou mantenha uma atividade chamada <em>Trabalho profundo</em> com a meta."
+    },
+    "shallow": {
+      "q": "Por que registrar também o trabalho superficial?",
+      "p1": "Registrar só as sessões de foco mostra quanto trabalho profundo você fez, não por que não houve mais. Com o dia todo no mesmo relógio, você vê o que tomou o lugar dele:",
+      "points": {
+        "meetings": "<strong>Reuniões</strong> que quebraram a manhã em pedaços curtos demais para começar qualquer coisa.",
+        "switches": "<strong>Troca de contexto</strong>: uma fileira de blocos curtos na linha do tempo, onde você pulava de tarefa em tarefa.",
+        "admin": "<strong>E-mail e chat</strong> que cresceram de vinte minutos para duas horas sem ninguém decidir isso."
+      },
+      "p2": "O resumo coloca os dias no mesmo relógio, então você também vê em que horas o foco acontece e pode proteger esses horários."
+    },
+    "pomodoro": {
+      "q": "Qual a diferença para um timer Pomodoro ou de foco?",
+      "p1": "Um timer de foco faz contagem regressiva de uma sessão e a registra. O Tap Time Tracker conta para frente e registra o dia todo, uma atividade por vez, então o tempo entre as sessões também conta. Ele não bloqueia apps nem sites; use junto com um bloqueador se precisar. Veja como ele se compara a <a href=\"{{@href:focus}}\">9 apps de foco</a> e <a href=\"{{@href:pomodoro}}\">11 apps Pomodoro</a>."
+    }
+  },
+  "faq": {
+    "items": {
+      "automatic": {
+        "q": "Ele detecta trabalho profundo automaticamente?",
+        "a": "Não. Você escolhe a atividade com um toque, então nada observa sua tela nem adivinha pelos títulos das janelas. Esse momento de escolha faz parte de manter o foco, e também conta o trabalho longe da tela, como ler no papel."
+      },
+      "forgot": {
+        "q": "E se eu esquecer de trocar?",
+        "a": "Segure a atividade que deveria estar rodando e diga quando ela começou de verdade, por exemplo “ativa desde 10:40”. O tempo passa do que estava rodando, e suas horas de foco continuam certas."
+      },
+      "week": {
+        "q": "Consigo ver as horas de foco por semana ou mês?",
+        "a": "Sim. O Resumo mostra um dia, uma semana, um mês ou qualquer período, agrupado por atividade ou por qualquer lista de categorias sua, como trabalho profundo versus superficial."
+      },
+      "cost": {
+        "q": "É grátis?",
+        "a": "Sim, sem conta, sem anúncios e sem versão paga. Tudo o que você registra fica no seu navegador, no seu dispositivo."
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Control de tiempo sin conexión a internet — Tap Time Tracker",
+  "description": "Un control de tiempo gratis sin conexión: una vez cargado, se abre y registra sin internet, en portátil, tableta o móvil. Sin cuenta; nada que sincronizar.",
+  "heading": "Un control de tiempo sin conexión que nunca necesita internet",
+  "answer": "Tap Time Tracker funciona totalmente sin conexión. Ábrelo con conexión y tu navegador guarda una copia; a partir de ahí arranca, registra, edita y muestra el resumen sin conexión. Registrar nunca usó internet: lo que registras se guarda en tu dispositivo y no se envía a ninguna parte.",
+  "sections": {
+    "how": {
+      "q": "¿Cómo lo uso sin conexión?",
+      "howto": "Cómo preparar Tap Time Tracker para usarlo sin conexión",
+      "steps": {
+        "s1": "Abre <strong>taptimetracker.app/app/</strong> con conexión y recarga la página una vez, para que tu navegador guarde una copia.",
+        "s2": "Opcional: añádelo a la pantalla de inicio o al escritorio (Compartir → Añadir a pantalla de inicio en iPhone, Instalar aplicación en Chrome o Edge).",
+        "s3": "Ábrelo cuando quieras desde el icono o la misma dirección. Arranca sin conexión."
+      }
+    },
+    "what": {
+      "q": "¿Qué funciona sin conexión?",
+      "p1": "Todo: tocar entre actividades, corregir un cambio olvidado, editar días pasados, el resumen, los ajustes, los temas y la exportación de copias. Ninguna parte espera a un servidor, porque no hay ningún servidor con tus datos."
+    },
+    "sync": {
+      "q": "¿Hay algo que sincronizar al volver a conectarme?",
+      "p1": "No. Muchos registros de tiempo tienen un modo sin conexión que guarda las entradas en cola y las sube después, lo que puede fallar o crear duplicados. Aquí no se sube nada, así que no hay sincronización que esperar ni que salga mal. Para pasar los datos a otro dispositivo, exporta un archivo de copia e impórtalo allí."
+    },
+    "where": {
+      "q": "¿Dónde resulta útil?",
+      "points": {
+        "travel": "<strong>De viaje:</strong> aviones, trenes y sitios con mala cobertura.",
+        "wall": "<strong>En una pantalla de pared o una tableta</strong> en un taller, un estudio o un laboratorio sin wifi.",
+        "focus": "<strong>Con internet apagado a propósito</strong>, para una mañana de <a href=\"{{@href:focus-tracker}}\">trabajo profundo</a>."
+      }
+    }
+  },
+  "faq": {
+    "items": {
+      "first": {
+        "q": "¿Necesito internet la primera vez?",
+        "a": "Sí, para cargar la app: ábrela y recárgala una vez con conexión. Después tu navegador tiene una copia y se abre sin conexión."
+      },
+      "updates": {
+        "q": "¿Cómo se actualiza?",
+        "a": "Cada vez que la abres con conexión, carga la última versión y guarda esa copia para usarla sin conexión. Tus datos no se tocan."
+      },
+      "phone": {
+        "q": "¿Funciona sin conexión en el móvil?",
+        "a": "Sí, en Safari en iPhone y iPad y en Chrome en Android, mejor si la añades a la pantalla de inicio."
+      },
+      "local": {
+        "q": "¿Dónde están mis datos sin conexión?",
+        "a": "En el almacenamiento del navegador en tu dispositivo, igual que con conexión. Mira <a href=\"{{@href:local}}\">el control de tiempo local</a>."
+      }
+    }
+  }
+}

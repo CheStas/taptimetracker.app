@@ -13,11 +13,33 @@
     "pomodoro": "App Pomodoro",
     "privacy": "Privacy",
     "terms": "Condizioni d’uso",
-    "english": "(in inglese)"
+    "english": "(in inglese)",
+    "demo": "Demo dal vivo",
+    "focus-tracker": "Tracciare il lavoro profondo",
+    "private": "Time tracker privato",
+    "no-account": "Time tracker senza registrazione",
+    "offline": "Time tracker offline",
+    "local": "Time tracker locale",
+    "atimelogger": "Alternativa ad aTimeLogger",
+    "toggl": "Alternativa a Toggl Track",
+    "clockify": "Alternativa a Clockify",
+    "groups": {
+      "site": "Tap Time Tracker",
+      "uses": "Traccia il tuo tempo",
+      "compare": "Confronti",
+      "about": "Informazioni"
+    }
   },
   "banner": {
     "text": "Questa pagina è disponibile in italiano.",
     "go": "Leggi in italiano",
     "close": "Chiudi"
+  },
+  "topic": {
+    "demo": "Prova la demo",
+    "faq": "Domande e risposte",
+    "related": "Altri modi di usarlo",
+    "compare": "Altri confronti",
+    "alternatives": "Arrivi da un’app in particolare?"
   }
 }

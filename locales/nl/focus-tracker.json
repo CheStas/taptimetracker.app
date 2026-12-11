@@ -1,0 +1,61 @@
+{
+  "title": "Diep werk en focusuren bijhouden — Tap Time Tracker",
+  "description": "Houd diep werk bij tegenover oppervlakkig werk: één tik per wissel, categorieën voor focus, een dagdoel en je focusuren per dag, week of maand. Gratis.",
+  "heading": "Diep werk en je focusuren bijhouden",
+  "answer": "Om diep werk bij te houden maak je een activiteit voor elk soort werk, label je elke activiteit als <strong>diep</strong> of <strong>oppervlakkig</strong> en tik je bij elke wissel op wat je op dat moment doet. Tap Time Tracker telt dan je focusuren per dag, week of maand op en toont ze naast de vergaderingen en e-mails die de rest van de dag vulden. Gratis, in de browser en zonder account.",
+  "sections": {
+    "setup": {
+      "q": "Hoe stel ik het bijhouden van diep werk in?",
+      "howto": "Zo houd je diep werk bij met Tap Time Tracker",
+      "steps": {
+        "s1": "Open de app en voeg je activiteiten toe in Instellingen, zoals <em>Schrijven</em>, <em>Programmeren</em>, <em>Vergaderingen</em>, <em>E-mail</em> en <em>Pauze</em>.",
+        "s2": "Voeg in Instellingen → Categorieën een categorielijst toe, zoals <em>Focus</em>, met twee categorieën, <em>Diep werk</em> en <em>Oppervlakkig werk</em>, en tik elke activiteit in een van beide.",
+        "s3": "Tik overdag op de activiteit waarmee je begint. Open 's avonds het Overzicht en kies <strong>Groeperen op → Focus</strong>."
+      },
+      "p1": "Meer hoef je niet in te stellen. De categorieën veranderen niets aan hoe je bijhoudt: je tikt nog steeds één knop per wissel, en het overzicht doet het sorteren."
+    },
+    "hours": {
+      "q": "Wat telt als focusuur?",
+      "p1": "Wat je in de categorie diep werk zet. De definitie van Cal Newport is een goed begin: cognitief veeleisend werk, zonder afleiding gedaan, het soort werk dat moeilijk te kopiëren is. Schrijven, ontwerpen, programmeren en studeren horen er meestal bij; e-mail, chat en statusoverleg meestal niet.",
+      "p2": "Omdat de klok alleen loopt op de activiteit die je kiest, is een focusuur hier een uur in een activiteit van diep werk, geen uur waarin een timer doorliep terwijl je berichten beantwoordde."
+    },
+    "target": {
+      "q": "Kan ik een dagelijks doel voor diep werk instellen?",
+      "p1": "Ja. Elke activiteit kan een <strong>dagdoel</strong> hebben, zoals drie uur Schrijven. De knop toont hoeveel er nog over is, en het overzicht toont of je het haalde. Is diep werk over meerdere activiteiten verdeeld, geef dan elke activiteit haar deel, of houd één activiteit <em>Diep werk</em> aan met het doel erop."
+    },
+    "shallow": {
+      "q": "Waarom ook oppervlakkig werk bijhouden?",
+      "p1": "Als je alleen focussessies bijhoudt, weet je hoeveel diep werk je deed, maar niet waarom het niet meer was. Met de hele dag op één klok zie je wat ervoor in de plaats kwam:",
+      "points": {
+        "meetings": "<strong>Vergaderingen</strong> die een ochtend in stukken braken die te kort waren om iets te beginnen.",
+        "switches": "<strong>Contextwisselingen</strong>: een rij korte blokjes op de tijdlijn waar je tussen taken heen en weer sprong.",
+        "admin": "<strong>E-mail en chat</strong> die van twintig minuten groeiden naar twee uur zonder dat iemand dat besloot."
+      },
+      "p2": "Het overzicht zet de dagen op dezelfde klok, dus je ziet ook wanneer je focusuren vallen, en kunt die uren beschermen."
+    },
+    "pomodoro": {
+      "q": "Wat is het verschil met een Pomodoro- of focustimer?",
+      "p1": "Een focustimer telt een sessie af en slaat die op. Tap Time Tracker telt op en legt de hele dag vast, één activiteit tegelijk, dus ook de tijd tussen sessies telt mee. Het blokkeert geen apps of websites; combineer het met een blocker als je die nodig hebt. Zie hoe het zich verhoudt tot <a href=\"{{@href:focus}}\">9 focus-apps</a> en <a href=\"{{@href:pomodoro}}\">11 Pomodoro-apps</a>."
+    }
+  },
+  "faq": {
+    "items": {
+      "automatic": {
+        "q": "Herkent het diep werk automatisch?",
+        "a": "Nee. Je kiest de activiteit met een tik, dus niets kijkt mee op je scherm of raadt op basis van venstertitels. Dat moment van kiezen hoort bij gefocust blijven, en zo telt ook werk weg van het scherm mee, zoals lezen op papier."
+      },
+      "forgot": {
+        "q": "Wat als ik vergeet te wisselen?",
+        "a": "Houd de activiteit ingedrukt die had moeten lopen en geef aan wanneer die echt begon, bijvoorbeeld ‘actief sinds 10:40’. De tijd gaat over van wat er liep, dus je focusuren kloppen."
+      },
+      "week": {
+        "q": "Kan ik focusuren per week of maand zien?",
+        "a": "Ja. Het Overzicht toont een dag, een week, een maand of elke gewenste periode, gegroepeerd per activiteit of per een van je categorielijsten, zoals diep tegenover oppervlakkig werk."
+      },
+      "cost": {
+        "q": "Is het gratis?",
+        "a": "Ja, zonder account, zonder advertenties en zonder betaalde versie. Alles wat je bijhoudt blijft in je browser op je apparaat."
+      }
+    }
+  }
+}

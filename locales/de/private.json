@@ -1,0 +1,49 @@
+{
+  "title": "Privater Zeiterfasser, nichts hochgeladen — Tap Time Tracker",
+  "description": "Ein privater Zeiterfasser: kein Konto, keine Cloud, keine Werbung, keine Cookies. Was du erfasst, bleibt im Browser auf deinem Gerät. Kostenlos.",
+  "heading": "Ein privater Zeiterfasser: dein Tag bleibt auf deinem Gerät",
+  "answer": "Tap Time Tracker ist privat, weil er nirgendwohin senden kann. Es gibt kein Konto und keinen Server, der speichert, was du erfasst: Jede Tätigkeit und jede Sitzung liegt im Speicher deines Browsers auf deinem Gerät, und das ist die einzige Kopie. Keine Werbung, keine Cookies, kostenlos.",
+  "sections": {
+    "who": {
+      "q": "Wer kann sehen, was ich erfasse?",
+      "p1": "Nur du, auf dem Gerät, auf dem du erfasst. Die meisten Zeiterfasser sind Cloud-Dienste: Du meldest dich an, und jeder Eintrag landet auf ihren Servern, wird dort aufbewahrt, gesichert und im Team-Tarif für einen Admin sichtbar. Hier wird nichts hochgeladen, nicht einmal zu dieser Website.",
+      "p2": "So kannst du auch die Teile des Tages erfassen, die du nie in ein Arbeitstool eintragen würdest: den Arzttermin, das Vorstellungsgespräch, die lange Mittagspause oder die Stunde in sozialen Medien."
+    },
+    "stored": {
+      "q": "Was genau wird wo gespeichert?",
+      "points": {
+        "device": "<strong>Auf deinem Gerät:</strong> deine Tätigkeiten, Sitzungen, Gruppen, Kategorien, Profile und Einstellungen, im IndexedDB-Speicher des Browsers.",
+        "nowhere": "<strong>Sonst nirgends:</strong> Es gibt keine Datenbank von dir auf irgendeinem Server, also nichts, das durchsickern, verkauft oder herausgegeben werden könnte.",
+        "stats": "<strong>Anonyme Besuchszahlen:</strong> Die Website zählt Seitenaufrufe und Funktionsnutzung ohne Cookies, nie, was du erfasst, und du kannst das abschalten. Die <a href=\"{{@href:privacy}}\">Datenschutzseite</a> listet jedes Feld."
+      }
+    },
+    "account": {
+      "q": "Warum gibt es kein Konto?",
+      "p1": "Ein Konto gibt es, um deine Daten auf einem Server zu halten. Ohne Server gibt es nichts, wo man sich anmeldet: keine E-Mail, kein Passwort, keine Links zum Zurücksetzen. Öffne die App und tippe los. Mehr dazu: <a href=\"{{@href:no-account}}\">Zeiterfassung ohne Konto</a>."
+    },
+    "cost": {
+      "q": "Was kostet mich die Privatsphäre?",
+      "p1": "Ehrlich gesagt zwei Dinge. Es gibt keine Synchronisierung, jeder Browser hat seinen eigenen Tracker; zwischen Geräten ziehst du mit einer Sicherungsdatei um, die du selbst exportierst. Und wenn du die Websitedaten im Browser löschst, ist der Tracker weg, also exportiere ab und zu eine Sicherung. Beides folgt aus derselben Entscheidung: Die einzige Kopie gehört dir."
+    }
+  },
+  "faq": {
+    "items": {
+      "employer": {
+        "q": "Kann mein Arbeitgeber meine Zeit sehen?",
+        "a": "Nein. Es gibt kein Team, keinen Admin und keinen geteilten Arbeitsbereich, und nichts erreicht einen Server. Musst du Stunden melden, lies die Summen in der Übersicht ab und gib nur weiter, was du willst."
+      },
+      "ai": {
+        "q": "Werden meine Daten für KI-Training oder Werbung genutzt?",
+        "a": "Nein. Deine Daten verlassen dein Gerät nie, also können sie für nichts genutzt werden. Die Website zeigt keine Werbung."
+      },
+      "export": {
+        "q": "Kann ich meine Daten mitnehmen?",
+        "a": "Ja. Einstellungen → Sicherung → JSON exportieren speichert alles in einer Datei, die du behältst. Importiere sie in der App auf jedem anderen Gerät."
+      },
+      "open": {
+        "q": "Funktioniert es offline?",
+        "a": "Ja. Einmal geöffnet, startet die App ohne Verbindung, denn zum Erfassen hat sie nie eine gebraucht. Siehe <a href=\"{{@href:offline}}\">Offline-Zeiterfassung</a>."
+      }
+    }
+  }
+}

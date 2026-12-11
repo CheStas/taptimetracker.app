@@ -26,7 +26,7 @@
   "focus": {
     "title": "Wie hilft es mir, fokussiert zu bleiben?",
     "p1": "Deine Zeit ist das Wertvollste, was du hast. Jeder Tipp ist eine kleine Entscheidung: Dem gebe ich jetzt meine Zeit. Nicht der Benachrichtigung, nicht dem Posteingang, nicht dem, der am lautesten fragt, sondern dem, was du gewählt hast.",
-    "p2": "Wenn immer nur eins läuft, bleibst du dabei und bist ganz da. Zieht dich etwas weg, kostet der Wechsel einen Tipp, also merkst du ihn, statt abzudriften. Abends zeigt die Übersicht deine Fokusstunden und wie viel vom Tag Deep Work war.",
+    "p2": "Wenn immer nur eins läuft, bleibst du dabei und bist ganz da. Zieht dich etwas weg, kostet der Wechsel einen Tipp, also merkst du ihn, statt abzudriften. Abends zeigt die Übersicht <a href=\"{{@href:focus-tracker}}\">deine Fokusstunden und wie viel vom Tag Deep Work war</a>.",
     "label": "Wie die Erfassung beim Fokussieren hilft",
     "choice": { "title": "Deine Entscheidung", "text": "Eine Tätigkeit zu starten ist deine Wahl, nicht etwas, das eine App für dich errät." },
     "one": { "title": "Eins nach dem anderen", "text": "Nur eine Uhr läuft, also bist du in einer Aufgabe und nicht halb in dreien." },
@@ -72,7 +72,7 @@
   },
   "privacy": {
     "title": "Wer kann sehen, was ich erfasse?",
-    "p1": "Niemand außer dir. Die meisten Zeiterfassungen wollen ein Konto und laden dann jede Minute deines Tages in ihre Cloud. Diese hier hat keinen Ort, an den sie etwas schicken könnte. Deine Sitzungen liegen im Speicher deines Browsers auf diesem Gerät, und das ist die einzige Kopie.",
+    "p1": "Niemand außer dir: Das ist ein <a href=\"{{@href:private}}\">privater Zeiterfasser</a>. Die meisten Zeiterfassungen wollen ein Konto und laden dann jede Minute deines Tages in ihre Cloud. Diese hier hat keinen Ort, an den sie etwas schicken könnte. Deine Sitzungen liegen im Speicher deines Browsers auf diesem Gerät, und das ist die einzige Kopie.",
     "p2": "Keine Anmeldung, keine Werbung, keine Cookies. Erfasse den Zahnarzt, das Vorstellungsgespräch und die lange Mittagspause, ohne dich zu fragen, wer das noch sehen kann."
   },
   "vault": {
@@ -124,11 +124,11 @@
     "items": {
       "free": { "q": "Ist Tap Time Tracker kostenlos?", "a": "Ja. Es ist kostenlos, ohne Werbung, ohne Bezahlversion und ohne Konto. Öffne die App in einem modernen Browser und leg los; mit der Live-Demo kannst du sie vorher mit Beispieldaten ausprobieren." },
       "staysFree": { "q": "Bleibt es kostenlos?", "a": "Ja. Alles, was es heute kann, bleibt kostenlos. Falls es je bezahlte Extras gibt, kommen sie dazu – nie als Preis für das, was jetzt kostenlos ist." },
-      "account": { "q": "Brauche ich ein Konto?", "a": "Nein. Keine Registrierung, keine E-Mail, kein Passwort. Deine Zeiterfassung liegt in dem Browser, in dem du sie öffnest, also gibt es nichts zum Anmelden und nichts zu vergessen." },
+      "account": { "q": "Brauche ich ein Konto?", "a": "Nein. <a href=\"{{@href:no-account}}\">Keine Registrierung</a>, keine E-Mail, kein Passwort. Deine Zeiterfassung liegt in dem Browser, in dem du sie öffnest, also gibt es nichts zum Anmelden und nichts zu vergessen." },
       "what": { "q": "Was kann ich damit erfassen?", "a": "Jede Tätigkeit, die du in den Einstellungen anlegst: Meetings, Aufgaben, Reviews, E-Mails, Pausen, den Arbeitsweg oder Übungszeit. Ordne sie Gruppen wie Arbeit und Zuhause zu, versieh sie mit eigenen Kategorien wie Fokusarbeit oder einem Kunden und gib jeder davon ein Tagesziel." },
       "clients": { "q": "Kann ich Zeit für Kunden oder abrechenbare Arbeit erfassen?", "a": "Ja, mit Kategorien: Versieh Tätigkeiten mit einem Kunden, einem Projekt oder abrechenbar oder nicht, und die Übersicht zeigt die Stunden für jede davon über einen Tag, eine Woche, einen Monat oder einen beliebigen Zeitraum. Sie zählt nur Zeit; Stundensätze oder Rechnungen gibt es nicht." },
-      "data": { "q": "Wo werden meine Daten gespeichert?", "a": "Im eigenen Speicher deines Browsers (IndexedDB) auf diesem Gerät und nirgendwo sonst. Sie werden nie hochgeladen, auch nicht auf diese Website. Den Browser verlassen sie nur in einer Sicherungsdatei, die du selbst exportierst." },
-      "offline": { "q": "Funktioniert es offline?", "a": "Ja. Wenn du die App einmal geöffnet hast, startet sie auch ohne Verbindung, und auf dem Startbildschirm oder Desktop installiert läuft sie wie jede andere App. Die Erfassung braucht nie Internet, weil nichts verschickt wird." },
+      "data": { "q": "Wo werden meine Daten gespeichert?", "a": "Im eigenen Speicher deines Browsers (IndexedDB) <a href=\"{{@href:local}}\">auf diesem Gerät</a> und nirgendwo sonst. Sie werden nie hochgeladen, auch nicht auf diese Website. Den Browser verlassen sie nur in einer Sicherungsdatei, die du selbst exportierst." },
+      "offline": { "q": "Funktioniert es offline?", "a": "Ja. Wenn du die App einmal geöffnet hast, <a href=\"{{@href:offline}}\">startet sie auch ohne Verbindung</a>, und auf dem Startbildschirm oder Desktop installiert läuft sie wie jede andere App. Die Erfassung braucht nie Internet, weil nichts verschickt wird." },
       "move": { "q": "Wie bringe ich meine Daten auf ein anderes Gerät?", "a": "Exportiere eine Sicherung: Öffne in der App Einstellungen → Sicherung und tippe auf JSON exportieren. Kopiere die Datei auf das andere Gerät, öffne dort die App und nutze an derselben Stelle JSON importieren. Der Import ersetzt die Daten dieses Profils, also exportiere vorher, falls es schon welche hat." },
       "csv": { "q": "Kann ich nach CSV oder Excel exportieren?", "a": "Noch nicht: Ein CSV-Export ist für eine künftige Version geplant. Heute ist der Export eine JSON-Sicherungsdatei (Einstellungen → Sicherung → JSON exportieren), die alles enthält und sich auf jedem Gerät importieren lässt, und die Übersicht zeigt die Summen pro Tätigkeit, Gruppe oder Kategorie." },
       "several": { "q": "Können zwei Tätigkeiten gleichzeitig laufen?", "a": "Nein, und das mit Absicht. Wie bei einer Schachuhr stoppt der Start einer Tätigkeit die andere, sodass der Tag nie mehr als 24 Stunden ergibt. Tippe auf die laufende, um die Erfassung ganz zu stoppen." },

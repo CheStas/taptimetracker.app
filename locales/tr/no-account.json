@@ -1,0 +1,50 @@
+{
+  "title": "Hesapsız zaman takibi — Tap Time Tracker",
+  "description": "Hesap ve kayıt gerektirmeyen ücretsiz zaman takibi: e-posta yok, şifre yok. Tarayıcıda açın ve saniyeler içinde başlayın. Hiçbir şey yüklenmez.",
+  "heading": "Hesap gerektirmeyen bir zaman takip aracı",
+  "answer": "Evet, kaydolmadan zamanınızı takip edebilirsiniz. Tap Time Tracker’ın hiç hesabı yok: e-posta yok, şifre yok, deneme süresi yok. <strong>taptimetracker.app/app/</strong> adresini açın, birkaç etkinlik ekleyin ve başladığınıza dokunun. Verileriniz cihazınızdaki tarayıcıda saklanır, yani giriş yapılacak bir şey yoktur.",
+  "sections": {
+    "start": {
+      "q": "Kaydolmadan nasıl başlarım?",
+      "howto": "Hesapsız zaman takibine nasıl başlanır",
+      "steps": {
+        "s1": "<strong>taptimetracker.app/app/</strong> adresini dizüstü bilgisayarda, tablette ya da telefonda güncel bir tarayıcıda açın.",
+        "s2": "Etkinliklerinizi Ayarlar’da tek tek ya da bir listeyi bir kerede ekleyin.",
+        "s3": "Başlatmak için bir etkinliğe dokunun. Geçmek için başka birine, durdurmak için çalışana dokunun."
+      },
+      "p1": "Önce bakmak mı istiyorsunuz? <a href=\"{{@app}}?demo\">Canlı demo</a>, kendi ayrı alanında üç haftalık örnek veriyle açılır; o da kayıt istemez."
+    },
+    "why": {
+      "q": "Diğer zaman takip araçları neden hesap istiyor?",
+      "p1": "Çünkü zamanınızı kendi sunucularında tutarlar: hesap bunun anahtarıdır; cihazları senkronize etmeye, ekiple paylaşmaya ve abonelik ücreti almaya yarar. Tap Time Tracker zamanınızı tarayıcınızda tutar, bu yüzden anahtara gerek yoktur. Karşılığında otomatik senkronizasyon yoktur; gerektiğinde verilerinizi bir yedek dosyası taşır."
+    },
+    "lost": {
+      "q": "Hesap olmadan verilerimi kaybedebilir miyim?",
+      "p1": "Verileriniz, tarayıcı site verilerini sakladığı sürece kalır. Sitenin tarama verilerini silmek ya da tarayıcıyı kaldırmak onları da siler. Arada bir yedek alın (Ayarlar → Yedek → JSON dışa aktar) ve dosyayı güvenli bir yerde saklayın; içe aktarmak her şeyi bu ya da başka bir cihazda geri getirir."
+    },
+    "free": {
+      "q": "İşin püf noktası ne?",
+      "p1": "Kayıt duvarı yok, süresi dolan deneme yok, reklam yok. Ücretsizdir ve bugün yaptığı her şey ücretsiz kalacak. Site, bakımına değip değmediğini bilmem için ziyaretleri anonim olarak sayar; bunu kapatabilirsiniz."
+    }
+  },
+  "faq": {
+    "items": {
+      "email": {
+        "q": "E-posta adresi vermem gerekiyor mu?",
+        "a": "Hayır. Hiçbir şey e-posta, ad ya da şifre istemez; geri bildirim göndermek için bile."
+      },
+      "devices": {
+        "q": "Hesapsız iki cihazda kullanabilir miyim?",
+        "a": "Evet, ama her tarayıcının kendi takibi vardır. Verilerinizi taşımak için birinde yedek alın, diğerinde içe aktarın."
+      },
+      "install": {
+        "q": "Bir şey yüklemem gerekiyor mu?",
+        "a": "Hayır. Tarayıcıda çalışır. Uygulama gibi açmak için ana ekrana ya da masaüstüne ekleyebilirsiniz; yine hesapsız."
+      },
+      "private": {
+        "q": "Gizli mi?",
+        "a": "Evet: takip ettikleriniz asla yüklenmez. Neyin nerede saklandığı için <a href=\"{{@href:private}}\">gizli zaman takibi</a> sayfasına bakın."
+      }
+    }
+  }
+}

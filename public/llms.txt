@@ -23,6 +23,12 @@ Key facts:
 - [Similar apps](https://taptimetracker.app/similar/): a ranked comparison of 13 similar time trackers and how they differ
 - [Focus apps](https://taptimetracker.app/focus-apps/): how 9 focus apps (Track Focus, Session, Rize, RescueTime, Forest, Opal, Freedom, Focusmate, deep-work timers) compare
 - [Pomodoro apps](https://taptimetracker.app/pomodoro-apps/): how 11 Pomodoro apps (TickTick, Pomodor, Flowtime timers, Toggl Track, Be Focused, Focus To-Do, Pomofocus and more) compare
+- [Deep work tracker](https://taptimetracker.app/focus-time-tracker/): how to track deep work against shallow work and your focus hours, with categories and daily targets
+- [Private time tracker](https://taptimetracker.app/private-time-tracker/): who can see what you track (nobody), what is stored where, and what privacy costs
+- [Time tracker without an account](https://taptimetracker.app/time-tracker-without-account/): starting with no sign-up, and how not to lose data without one
+- [Offline time tracker](https://taptimetracker.app/offline-time-tracker/): using it without internet, and why there is nothing to sync
+- [Local time tracker](https://taptimetracker.app/local-time-tracker/): local-first storage on the device, backups and limits
+- Alternatives, side by side: [aTimeLogger](https://taptimetracker.app/atimelogger-alternative/), [Toggl Track](https://taptimetracker.app/toggl-alternative/), [Clockify](https://taptimetracker.app/clockify-alternative/)
 - [Privacy](https://taptimetracker.app/privacy/): what is stored where, and the anonymous usage stats
 - [Terms of use](https://taptimetracker.app/terms/)
 

@@ -31,18 +31,35 @@ export interface Page {
   /** When the page's content last changed (YYYY-MM-DD), set by hand with the change: shown as {{@updated}}, and the
    *  page's JSON-LD dateModified and sitemap lastmod. Every listed page has one. */
   updated?: string;
+  /** The template, when several pages share one (src/site/pages/<template>.html); else the page's id. */
+  template?: string;
+  /** Where the page sits: a footer column (site, uses, compare, about), or `alternatives`, which the footer leaves
+   *  out (the similar page and each alternative link them instead). */
+  group?: 'site' | 'uses' | 'compare' | 'alternatives' | 'about';
 }
 
-/** Footer order. A new page is a template, an entry here and its locale files. */
+/** Footer order within each group. A new page is a template, an entry here and its locale files. */
 export const PAGES: Page[] = [
-  { id: 'home', path: '', body: 'landing', updated: '2026-12-11' },
-  { id: 'similar', path: 'similar/', body: 'similar', updated: '2026-11-10' },
-  { id: 'focus', path: 'focus-apps/', body: 'similar', updated: '2026-12-11' },
-  { id: 'pomodoro', path: 'pomodoro-apps/', body: 'similar', updated: '2026-12-11' },
-  { id: 'privacy', path: 'privacy/', body: 'legal', englishOnly: true, updated: '2026-11-04' },
-  { id: 'terms', path: 'terms/', body: 'legal', englishOnly: true, updated: '2026-11-04' },
+  { id: 'home', path: '', body: 'landing', group: 'site', updated: '2026-12-11' },
+  // One page per search (time tracking without an account, offline, …): an answer first, then the questions around it.
+  { id: 'focus-tracker', path: 'focus-time-tracker/', body: 'topic', template: 'topic', group: 'uses', updated: '2026-12-11' },
+  { id: 'private', path: 'private-time-tracker/', body: 'topic', template: 'topic', group: 'uses', updated: '2026-12-11' },
+  { id: 'no-account', path: 'time-tracker-without-account/', body: 'topic', template: 'topic', group: 'uses', updated: '2026-12-11' },
+  { id: 'offline', path: 'offline-time-tracker/', body: 'topic', template: 'topic', group: 'uses', updated: '2026-12-11' },
+  { id: 'local', path: 'local-time-tracker/', body: 'topic', template: 'topic', group: 'uses', updated: '2026-12-11' },
+  { id: 'similar', path: 'similar/', body: 'similar', group: 'compare', updated: '2026-12-11' },
+  { id: 'focus', path: 'focus-apps/', body: 'similar', group: 'compare', updated: '2026-12-11' },
+  { id: 'pomodoro', path: 'pomodoro-apps/', body: 'similar', group: 'compare', updated: '2026-12-11' },
+  // "<app> alternative": one page per app, side by side with it.
+  { id: 'atimelogger', path: 'atimelogger-alternative/', body: 'topic', template: 'alternative', group: 'alternatives', updated: '2026-12-11' },
+  { id: 'toggl', path: 'toggl-alternative/', body: 'topic', template: 'alternative', group: 'alternatives', updated: '2026-12-11' },
+  { id: 'clockify', path: 'clockify-alternative/', body: 'topic', template: 'alternative', group: 'alternatives', updated: '2026-12-11' },
+  { id: 'privacy', path: 'privacy/', body: 'legal', englishOnly: true, group: 'about', updated: '2026-11-04' },
+  { id: 'terms', path: 'terms/', body: 'legal', englishOnly: true, group: 'about', updated: '2026-11-04' },
   { id: '404', path: '404.html', body: 'not-found', notFound: true },
 ];
+/** The footer's columns, in order; `alternatives` is not one of them. */
+export const FOOTER_GROUPS = ['site', 'uses', 'compare', 'about'] as const;
 const listed = PAGES.filter((p) => !p.notFound);
 /** The app's version (package.json), for the WebApplication's softwareVersion. */
 const VERSION: string = JSON.parse(readFileSync(resolve(ROOT, 'package.json'), 'utf8')).version;
@@ -139,6 +156,32 @@ export function renderPage(page: Page, code: string, locales: Locale[]): string 
   };
 
   const updated = () => page.updated ?? fail('no "updated" date in PAGES');
+  /** The FAQ and the step lists of the page as JSON-LD, from the same keys as the visible text. */
+  const faqLd = () => {
+    const faq = ids('faq.items');
+    return faq.length ? [jsonLd({
+      '@type': 'FAQPage', inLanguage: code,
+      mainEntity: faq.map((id) => ({
+        '@type': 'Question', name: plain(t(`faq.items.${id}.q`)),
+        acceptedAnswer: { '@type': 'Answer', text: plain(t(`faq.items.${id}.a`)) },
+      })),
+    })] : [];
+  };
+  const howtoLd = () => howtos().map((h) => jsonLd({
+    '@type': 'HowTo', name: plain(t(`${h}.howto`)), inLanguage: code,
+    step: ids(`${h}.steps`).map((s, i) => ({ '@type': 'HowToStep', position: i + 1, text: plain(t(`${h}.steps.${s}`)) })),
+  }));
+  /** A list of links to the pages of some groups ("uses+compare"), this one left out. */
+  const links = (groups: string) => {
+    const items = PAGES.filter((p) => p.id !== page.id && p.group && groups.split('+').includes(p.group)).map((p) => {
+      const english = code !== en.code && !pageLocales(p, locales).some((l) => l.code === code);
+      return `<li><a href="${href(p.id)}"${english ? ` hreflang="${en.code}"` : ''}>${t(`footer.${p.id}`)}</a></li>`;
+    });
+    return `<ul class="links">
+          ${items.join('\n          ')}
+        </ul>`;
+  };
+
   const ogLocale = () => [`<meta property="og:locale" content="${locale.ogLocale}">`,
     ...available.filter((l) => l.code !== code).map((l) => `<meta property="og:locale:alternate" content="${l.ogLocale}">`)];
 
@@ -176,7 +219,6 @@ export function renderPage(page: Page, code: string, locales: Locale[]): string 
     ld: () => {
       if (page.notFound) return '';
       if (page.id === 'home') {
-        const faq = ids('faq.items');
         return [
           jsonLd({
             '@type': 'WebApplication', name: t('brand'), url: url(page, code), inLanguage: code,
@@ -189,21 +231,12 @@ export function renderPage(page: Page, code: string, locales: Locale[]): string 
             softwareVersion: VERSION, dateModified: updated(),
             offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, publisher,
           }),
-          ...(faq.length ? [jsonLd({
-            '@type': 'FAQPage', inLanguage: code,
-            mainEntity: faq.map((id) => ({
-              '@type': 'Question', name: plain(t(`faq.items.${id}.q`)),
-              acceptedAnswer: { '@type': 'Answer', text: plain(t(`faq.items.${id}.a`)) },
-            })),
-          })] : []),
-          ...howtos().map((h) => jsonLd({
-            '@type': 'HowTo', name: plain(t(`${h}.howto`)), inLanguage: code,
-            step: ids(`${h}.steps`).map((s, i) => ({ '@type': 'HowToStep', position: i + 1, text: plain(t(`${h}.steps.${s}`)) })),
-          })),
+          ...faqLd(),
+          ...howtoLd(),
         ].join('\n  ');
       }
       const home = byId('home');
-      return jsonLd({
+      return [jsonLd({
         '@type': 'WebPage', name: meta(/<title>([^<]*)<\/title>/), description: meta(/<meta name="description" content="([^"]*)"/),
         url: url(page, code), inLanguage: code, dateModified: updated(),
         isPartOf: { '@type': 'WebSite', name: t('brand'), url: `${ORIGIN}/`, publisher },
@@ -214,12 +247,35 @@ export function renderPage(page: Page, code: string, locales: Locale[]): string 
             { '@type': 'ListItem', position: 2, name: t(`footer.${page.id}`), item: url(page, code) },
           ],
         },
-      });
+      }), ...faqLd(), ...howtoLd()].join('\n  ');
     },
     faq: () => ids('faq.items').map((id) => `<div class="qa">
           <h3>${t(`faq.items.${id}.q`)}</h3>
           <p>${t(`faq.items.${id}.a`)}</p>
         </div>`).join('\n        '),
+    // The topic pages' question sections: `sections.<id>` holds `q` (the heading), then in file order paragraphs (`p1`,
+    // `p2` …), a bullet list (`points.*`) and a step list (`howto` + `steps.*`, also marked up as a HowTo).
+    sections: () => ids('sections').map((id) => {
+      const s = `sections.${id}`;
+      const parts = [...new Set(Object.keys(dict).filter((k) => k.startsWith(`${s}.`)).map((k) => k.slice(s.length + 1).split('.')[0]))]
+        .filter((k) => k !== 'q' && k !== 'steps').map((k) =>
+          k === 'points' ? `<ul>
+        ${ids(`${s}.points`).map((p) => `<li>${t(`${s}.points.${p}`)}</li>`).join('\n        ')}
+      </ul>`
+            : k === 'howto' ? GEN.steps(s)
+              : `<p>${t(`${s}.${k}`)}</p>`);
+      return `<section>
+      <h2>${t(`${s}.q`)}</h2>
+      ${parts.join('\n      ')}
+    </section>`;
+    }).join('\n    '),
+    // The alternative pages' side-by-side table: `table.rows.<id>` with `feature`, `us` and `them`.
+    rows: () => ids('table.rows').map((id) => `<tr>
+          <th scope="row">${t(`table.rows.${id}.feature`)}</th>
+          <td data-label="${esc(t('brand'))}">${t(`table.rows.${id}.us`)}</td>
+          <td data-label="${esc(plain(t('them')))}">${t(`table.rows.${id}.them`)}</td>
+        </tr>`).join('\n        '),
+    links,
     steps: (h) => `<ol class="steps" aria-label="${esc(plain(t(`${h}.howto`)))}">
           ${ids(`${h}.steps`).map((s) => `<li>${t(`${h}.steps.${s}`)}</li>`).join('\n          ')}
         </ol>`,
@@ -227,14 +283,25 @@ export function renderPage(page: Page, code: string, locales: Locale[]): string 
     <a class="brand" href="${href('home')}"><img src="${root}favicon.svg" alt=""><span>${t('brand')}</span></a>
     <a class="button" href="${root}app/">${t('openApp')}</a>
   </header>`,
+    // The same on every page: one column per group, every listed page in it (the current one marked, not left out),
+    // so nothing moves when you navigate. Alternatives are linked from the similar page instead.
     footer: () => {
-      const links = listed.filter((p) => p.id !== page.id).map((p) => {
+      const link = (p: Page) => {
         const english = !pageLocales(p, locales).some((l) => l.code === code);
-        return `<a href="${href(p.id)}"${english ? ` hreflang="${en.code}"` : ''}>${t(`footer.${p.id}`)}${english ? ` <span class="muted">${t('footer.english')}</span>` : ''}</a>`;
+        const current = p.id === page.id ? ' aria-current="page"' : '';
+        return `<a href="${href(p.id)}"${english ? ` hreflang="${en.code}"` : ''}${current}>${t(`footer.${p.id}`)}${english ? ` <span class="muted">${t('footer.english')}</span>` : ''}</a>`;
+      };
+      const columns = FOOTER_GROUPS.map((g) => {
+        const items = listed.filter((p) => p.group === g).map(link);
+        // The FAQ (a section of the home page) and the app right after Home; the contact address last.
+        if (g === 'site') items.push(`<a href="${href('home')}#faq">${t('footer.faq')}</a>`,
+          `<a href="${root}app/">${t('openApp')}</a>`, `<a href="${root}app/?demo">${t('footer.demo')}</a>`);
+        if (g === 'about') items.push(`<a href="mailto:${CONTACT}">${CONTACT}</a>`);
+        return `<div class="col">
+        <p class="col-title">${t(`footer.groups.${g}`)}</p>
+        ${items.join('\n        ')}
+      </div>`;
       });
-      // The FAQ (a section of the home page) right after Home, and the contact address last.
-      links.splice(page.id === 'home' ? 0 : 1, 0, `<a href="${page.id === 'home' ? '' : href('home')}#faq">${t('footer.faq')}</a>`);
-      links.push(`<a href="mailto:${CONTACT}">${CONTACT}</a>`);
       // The language picker: a dropdown of real links (crawlable, works without JavaScript), each with its flag and
       // named in its own language; it opens upwards from the current one.
       const flag = (l: Locale, lazy = true) =>
@@ -245,7 +312,9 @@ export function renderPage(page: Page, code: string, locales: Locale[]): string 
         return `<li><a href="${root}${pagePath(target, l.code, locales)}" hreflang="${l.code}" lang="${l.code}" data-locale="${l.code}"${current}>${flag(l)}<span>${l.name}</span></a></li>`;
       });
       return `<footer class="site-footer">
-    <nav class="pages" aria-label="${esc(t('footer.pages'))}">${links.join('\n      ')}</nav>
+    <nav class="pages" aria-label="${esc(t('footer.pages'))}">
+      ${columns.join('\n      ')}
+    </nav>
     <details class="langs">
       <summary aria-label="${esc(t('footer.language'))}: ${esc(locale.name)}">${flag(locale, false)}<span>${locale.name}</span></summary>
       <ul aria-label="${esc(t('footer.language'))}">
@@ -266,12 +335,15 @@ export function renderPage(page: Page, code: string, locales: Locale[]): string 
     }).join('\n  '),
   };
 
-  const template = readFileSync(resolve(TEMPLATES, `${page.id}.html`), 'utf8');
+  const template = readFileSync(resolve(TEMPLATES, `${page.template ?? page.id}.html`), 'utf8');
   // Copy first (it may contain {{@…}}, e.g. a link), then the generated parts.
   const withCopy = copy = template.replace(/\{\{(?!@)([\w.-]+)(?:\|(attr|json))?\}\}/g, (_, key: string, filter?: string) =>
     filter === 'attr' ? esc(t(key)) : filter === 'json' ? JSON.stringify(t(key)).slice(1, -1) : t(key));
-  const html = withCopy.replace(/\{\{@(\w+)(?::([\w-]+))?\}\}/g, (_, name: string, arg = '') =>
+  // Generated parts may bring copy with parts of its own (a link in a FAQ answer), so until none is left.
+  const gen = (src: string) => src.replace(/\{\{@(\w+)(?::([\w+-]+))?\}\}/g, (_, name: string, arg = '') =>
     (GEN[name] ?? fail(`unknown {{@${name}}}`))(arg));
+  let html = gen(withCopy);
+  for (let i = 0; i < 3 && html.includes('{{@'); i++) html = gen(html);
   return html
     .replace('<html>', `<html lang="${code}"${locale.dir ? ` dir="${locale.dir}"` : ''} data-locales="${locales.map((l) => l.code).join(' ')}">`)
     .replace('<body>', `<body class="${page.body}">`);

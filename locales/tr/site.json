@@ -13,11 +13,33 @@
     "pomodoro": "Pomodoro uygulamaları",
     "privacy": "Gizlilik",
     "terms": "Kullanım koşulları",
-    "english": "(İngilizce)"
+    "english": "(İngilizce)",
+    "demo": "Canlı demo",
+    "focus-tracker": "Derin çalışma takibi",
+    "private": "Gizli zaman takibi",
+    "no-account": "Kayıtsız zaman takibi",
+    "offline": "Çevrimdışı zaman takibi",
+    "local": "Yerel zaman takibi",
+    "atimelogger": "aTimeLogger alternatifi",
+    "toggl": "Toggl Track alternatifi",
+    "clockify": "Clockify alternatifi",
+    "groups": {
+      "site": "Tap Time Tracker",
+      "uses": "Zamanını takip et",
+      "compare": "Karşılaştırmalar",
+      "about": "Hakkında"
+    }
   },
   "banner": {
     "text": "Bu sayfa Türkçe olarak da mevcut.",
     "go": "Türkçe oku",
     "close": "Kapat"
+  },
+  "topic": {
+    "demo": "Canlı demoyu deneyin",
+    "faq": "Sorular ve yanıtlar",
+    "related": "Diğer kullanım şekilleri",
+    "compare": "Diğer karşılaştırmalar",
+    "alternatives": "Belirli bir uygulamadan mı geçiyorsunuz?"
   }
 }

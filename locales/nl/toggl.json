@@ -1,0 +1,86 @@
+{
+  "title": "Toggl Track-alternatief zonder account — Tap Time Tracker",
+  "description": "Een gratis alternatief voor Toggl Track voor je eigen tijd: één tik per activiteit, geen account, geen cloud, werkt offline. Je gegevens blijven op je apparaat.",
+  "heading": "Een privé alternatief voor Toggl Track voor je eigen tijd",
+  "answer": "Gebruik je Toggl Track alleen om te zien waar je eigen dag blijft, dan is Tap Time Tracker een eenvoudiger, privé alternatief: één grote knop per activiteit in plaats van timers en projecten, geen account en niets geüpload. Factureer je klanten, deel je uren met een team of heb je koppelingen nodig, blijf dan bij Toggl Track.",
+  "them": "Toggl Track",
+  "table": {
+    "q": "Hoe verhoudt Tap Time Tracker zich tot Toggl Track?",
+    "a": "Toggl Track is een cloudtijdregistratie voor freelancers en teams; Tap Time Tracker is een persoonlijke registratie die op je apparaat blijft.",
+    "feature": "Functie",
+    "rows": {
+      "built": {
+        "feature": "Gemaakt voor",
+        "us": "Zien waar je eigen dag blijft",
+        "them": "Freelancers en teams die projecttijd bijhouden"
+      },
+      "account": {
+        "feature": "Account",
+        "us": "Geen",
+        "them": "Verplicht; de tijd staat op de servers van Toggl"
+      },
+      "price": {
+        "feature": "Prijs",
+        "us": "Gratis, zonder betaalde versie",
+        "them": "Gratis abonnement met beperkingen; betaalde abonnementen per gebruiker per maand"
+      },
+      "tracking": {
+        "feature": "Hoe je bijhoudt",
+        "us": "Tik op een activiteit; de volgende tik wisselt",
+        "them": "Start een timer met omschrijving, project en tags, of voeg invoer handmatig toe"
+      },
+      "day": {
+        "feature": "Hele dag in beeld",
+        "us": "Elke dag op één klok, gaten meegerekend",
+        "them": "Tijdlijn- en kalenderweergaven van de invoer"
+      },
+      "billing": {
+        "feature": "Klanten en facturatie",
+        "us": "Categorieën voor klanten of factureerbaar werk; alleen uren, geen tarieven",
+        "them": "Klanten, projecten, uurtarieven (betaalde abonnementen) en klantrapporten"
+      },
+      "team": {
+        "feature": "Teamfuncties",
+        "us": "Geen",
+        "them": "Werkruimtes, gedeelde rapporten, beheerdersrollen"
+      },
+      "offline": {
+        "feature": "Offline",
+        "us": "Volledig offline; niets te synchroniseren",
+        "them": "Desktop- en mobiele apps synchroniseren met de cloud"
+      }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "Wie kan beter Tap Time Tracker gebruiken?",
+      "points": {
+        "personal": "Je houdt tijd bij voor <strong>jezelf</strong>, om je dag te begrijpen, niet voor een urenstaat.",
+        "fast": "Je wilt dat wisselen <strong>één tik</strong> is, zonder omschrijving of project in te vullen.",
+        "private": "Je wilt geen <strong>account</strong> en je dag niet op de server van een ander.",
+        "focus": "Je wilt <a href=\"{{@href:focus-tracker}}\">diep werk tegenover oppervlakkig werk</a> over de hele dag zien."
+      }
+    },
+    "stay": {
+      "q": "Wanneer is Toggl Track de betere keuze?",
+      "p1": "Als uren je apparaat moeten verlaten: klanten factureren, rapporteren aan een team, synchroniseren tussen computers of koppelen met andere tools. Tap Time Tracker doet dat allemaal bewust niet. Veel mensen gebruiken beide: Toggl Track voor factureerbare uren, Tap Time Tracker voor de vorm van de hele dag."
+    }
+  },
+  "faq": {
+    "items": {
+      "free": {
+        "q": "Is er een gratis Toggl-alternatief zonder account?",
+        "a": "Ja. Tap Time Tracker is gratis, heeft geen account en geen betaalde versie, en werkt in elke browser."
+      },
+      "import": {
+        "q": "Kan ik mijn Toggl-geschiedenis importeren?",
+        "a": "Nog niet. Maak je projecten opnieuw aan als activiteiten (plak een lijst in Instellingen) en begin vanaf vandaag."
+      },
+      "pomodoro": {
+        "q": "Heeft het een Pomodoro-timer zoals de desktop-app van Toggl?",
+        "a": "Nee; het telt op, niet af. Zie <a href=\"{{@href:pomodoro}}\">de vergelijking met 11 Pomodoro-apps</a>."
+      }
+    }
+  },
+  "sources": "Onderzocht in december 2026 aan de hand van de website van Toggl en onafhankelijke reviews. Niets is geïnstalleerd of getest; abonnementen en prijzen veranderen, dus kijk op de prijspagina van Toggl."
+}

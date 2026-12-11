@@ -1,0 +1,90 @@
+{
+  "title": "Alternativa ao aTimeLogger no navegador — Tap Time Tracker",
+  "description": "Procurando uma alternativa ao aTimeLogger? O Tap Time Tracker é um controle de tempo de um toque, grátis, no navegador: sem conta, sem assinatura.",
+  "heading": "Uma alternativa ao aTimeLogger que roda em qualquer navegador",
+  "answer": "Se você gosta do registro de atividades com um toque do aTimeLogger, mas quer usá-lo em qualquer dispositivo, sem assinatura para os extras, experimente o Tap Time Tracker. Ele funciona do mesmo jeito, um toque por atividade, e roda no navegador de notebook, tablet ou celular. É grátis, não precisa de conta e mantém seus dados no seu dispositivo.",
+  "them": "aTimeLogger",
+  "table": {
+    "q": "Como o Tap Time Tracker se compara ao aTimeLogger?",
+    "a": "As principais diferenças, lado a lado.",
+    "feature": "Recurso",
+    "rows": {
+      "platform": {
+        "feature": "Onde roda",
+        "us": "Qualquer navegador moderno: notebook, tablet, celular, tela de parede; instalável",
+        "them": "App nativo para iPhone e iPad; um app web com a assinatura"
+      },
+      "price": {
+        "feature": "Preço",
+        "us": "Grátis, sem versão paga",
+        "them": "Versão grátis; recursos premium e sincronização são pagos (compra única ou assinatura)"
+      },
+      "account": {
+        "feature": "Conta",
+        "us": "Nenhuma",
+        "them": "Necessária para sincronizar entre dispositivos"
+      },
+      "running": {
+        "feature": "Atividades ao mesmo tempo",
+        "us": "Uma, como um relógio de xadrez: iniciar uma para a outra",
+        "them": "Uma, ou várias ao mesmo tempo se você ativar"
+      },
+      "backdate": {
+        "feature": "Esqueceu de trocar",
+        "us": "“Ativa desde 10:40” traz o tempo do que estava rodando",
+        "them": "Editar os registros depois"
+      },
+      "categories": {
+        "feature": "Agrupamento",
+        "us": "Grupos e suas próprias listas de categorias, ex.: trabalho profundo ou superficial",
+        "them": "Grupos de atividades"
+      },
+      "goals": {
+        "feature": "Metas",
+        "us": "Uma meta diária por atividade",
+        "them": "Metas, algumas no premium"
+      },
+      "export": {
+        "feature": "Exportação",
+        "us": "Backup em JSON; CSV planejado",
+        "them": "Relatórios CSV e backups"
+      }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "Quem deveria trocar o aTimeLogger?",
+      "points": {
+        "devices": "Você registra tanto no <strong>computador</strong> quanto no celular, ou num tablet perto da mesa.",
+        "free": "Você quer todos os recursos <strong>de graça</strong>, sem nível premium.",
+        "private": "Você quer <strong>nenhuma conta</strong> e nenhuma cópia do seu dia na nuvem.",
+        "one": "Você quer um registro rígido de <strong>uma atividade por vez</strong>, em que o dia soma 24 horas."
+      }
+    },
+    "stay": {
+      "q": "Quando o aTimeLogger é a melhor escolha?",
+      "p1": "Se você registra principalmente no iPhone e quer um app nativo com Pomodoro, lembretes por localização e sincronização automática entre seus aparelhos Apple, o aTimeLogger faz mais ali. Ele também já tem relatórios CSV, que o Tap Time Tracker ainda não tem."
+    },
+    "move": {
+      "q": "Como faço a mudança?",
+      "p1": "Ainda não há importação dos arquivos do aTimeLogger. Recrie suas atividades em Configurações (cole a lista inteira de uma vez, um nome por linha) e comece a registrar; guarde seu histórico do aTimeLogger como exportação CSV para consulta."
+    }
+  },
+  "faq": {
+    "items": {
+      "same": {
+        "q": "O Tap Time Tracker é um controle de um toque como o aTimeLogger?",
+        "a": "Sim. Cada atividade é um botão grande: toque para iniciar, toque em outro para trocar e toque no que está rodando para parar."
+      },
+      "iphone": {
+        "q": "Posso usar no meu iPhone?",
+        "a": "Sim. Abra taptimetracker.app/app/ no Safari e adicione à Tela de Início: ele abre como um app e funciona offline."
+      },
+      "sync": {
+        "q": "Ele sincroniza entre dispositivos?",
+        "a": "Não. Cada navegador tem seu próprio registro; os dados vão de um para outro com um arquivo de backup exportado. É o preço de não ter conta."
+      }
+    }
+  },
+  "sources": "Pesquisado em dezembro de 2026 a partir das páginas do aTimeLogger na App Store. Nada foi instalado ou testado; recursos e preços mudam, então confira a página do próprio app."
+}

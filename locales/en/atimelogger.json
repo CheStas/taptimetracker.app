@@ -1,0 +1,49 @@
+{
+  "title": "aTimeLogger alternative in the browser — Tap Time Tracker",
+  "description": "Looking for an aTimeLogger alternative? Tap Time Tracker is a free one-tap time tracker in the browser: no account, no subscription, data on your device.",
+  "heading": "An aTimeLogger alternative that runs in any browser",
+  "answer": "If you like aTimeLogger’s one-tap activity logging but want it on any device, without a subscription for the extras, try Tap Time Tracker. It works the same way, one tap per activity, and runs in the browser on a laptop, tablet or phone. It is free, needs no account, and keeps your data on your device.",
+  "them": "aTimeLogger",
+  "table": {
+    "q": "How does Tap Time Tracker compare with aTimeLogger?",
+    "a": "The main differences side by side.",
+    "feature": "Feature",
+    "rows": {
+      "platform": { "feature": "Where it runs", "us": "Any modern browser: laptop, tablet, phone, wall screen; installable", "them": "Native iPhone and iPad app; a web app with the subscription" },
+      "price": { "feature": "Price", "us": "Free, with no paid tier", "them": "Free version; premium features and sync are paid (one-off or subscription)" },
+      "account": { "feature": "Account", "us": "None", "them": "Needed for sync between devices" },
+      "running": { "feature": "Activities at once", "us": "One, like a chess clock: starting one stops the other", "them": "One, or several at once if you turn that on" },
+      "backdate": { "feature": "Forgot to switch", "us": "“Active since 10:40” moves the time over from what was running", "them": "Edit the entries afterwards" },
+      "categories": { "feature": "Grouping", "us": "Groups and your own category lists, e.g. deep vs. shallow work", "them": "Activity groups" },
+      "goals": { "feature": "Goals", "us": "A daily target per activity", "them": "Goals, some in premium" },
+      "export": { "feature": "Export", "us": "JSON backup; CSV is planned", "them": "CSV reports and backups" }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "Who should switch from aTimeLogger?",
+      "points": {
+        "devices": "You track on a <strong>computer</strong> as much as on a phone, or on a tablet by the desk.",
+        "free": "You want the whole feature set <strong>free</strong>, without a premium tier.",
+        "private": "You want <strong>no account</strong> and no cloud copy of your day.",
+        "one": "You want a strict <strong>one activity at a time</strong> log in which the day adds up to 24 hours."
+      }
+    },
+    "stay": {
+      "q": "When is aTimeLogger the better choice?",
+      "p1": "If you mainly track on an iPhone and want a native app with Pomodoro, location reminders and automatic sync between your Apple devices, aTimeLogger does more there. It also has CSV reports today, which Tap Time Tracker has not yet."
+    },
+    "move": {
+      "q": "How do I move over?",
+      "p1": "There is no importer for aTimeLogger’s files yet. Recreate your activities in Settings (paste the whole list at once, one name per line) and start tracking; keep your aTimeLogger history as a CSV export for reference."
+    }
+  },
+  "faq": {
+    "items": {
+      "same": { "q": "Is Tap Time Tracker a one-tap tracker like aTimeLogger?", "a": "Yes. Each activity is a big button: tap it to start, tap another to switch, tap the running one to stop." },
+      "iphone": { "q": "Can I use it on my iPhone?", "a": "Yes. Open taptimetracker.app/app/ in Safari and add it to the home screen: it opens like an app and works offline." },
+      "sync": { "q": "Does it sync between devices?", "a": "No. Each browser keeps its own tracker; move data with an exported backup file. That is the price of having no account." }
+    }
+  },
+  "sources": "Researched in December 2026 from aTimeLogger’s App Store listings. Nothing was installed or tested; features and prices change, so check the app’s own page."
+}

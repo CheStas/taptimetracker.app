@@ -1,0 +1,53 @@
+{
+  "title": "Offline-Zeiterfassung ohne Internet — Tap Time Tracker",
+  "description": "Kostenlose Offline-Zeiterfassung: einmal geladen, öffnet und erfasst sie ohne Verbindung, auf Laptop, Tablet oder Handy. Kein Konto, nichts zu synchronisieren.",
+  "heading": "Eine Offline-Zeiterfassung, die nie Internet braucht",
+  "answer": "Tap Time Tracker funktioniert komplett offline. Öffne ihn online, und dein Browser behält eine Kopie; ab dann startet er, erfasst, bearbeitet und zeigt die Übersicht ohne Verbindung. Zum Erfassen wurde das Internet ohnehin nie gebraucht: Was du erfasst, liegt auf deinem Gerät und wird nirgendwohin gesendet.",
+  "sections": {
+    "how": {
+      "q": "Wie nutze ich es offline?",
+      "howto": "So richtest du Tap Time Tracker für die Offline-Nutzung ein",
+      "steps": {
+        "s1": "Öffne <strong>taptimetracker.app/app/</strong>, solange du online bist, und lade die Seite einmal neu, damit dein Browser eine Kopie speichert.",
+        "s2": "Optional: Füge es zum Home-Bildschirm oder Desktop hinzu (Teilen → Zum Home-Bildschirm auf dem iPhone, App installieren in Chrome oder Edge).",
+        "s3": "Öffne es jederzeit über das Symbol oder dieselbe Adresse. Es startet ohne Verbindung."
+      }
+    },
+    "what": {
+      "q": "Was funktioniert ohne Verbindung?",
+      "p1": "Alles: zwischen Tätigkeiten tippen, einen vergessenen Wechsel korrigieren, vergangene Tage bearbeiten, die Übersicht, Einstellungen, Designs und der Sicherungsexport. Kein Teil wartet auf einen Server, denn es gibt keinen Server mit deinen Daten."
+    },
+    "sync": {
+      "q": "Muss etwas synchronisiert werden, wenn ich wieder online bin?",
+      "p1": "Nein. Viele Zeiterfasser haben einen Offline-Modus, der Einträge sammelt und später hochlädt, was scheitern oder Duplikate erzeugen kann. Hier gibt es gar keinen Upload, also keine Synchronisierung, auf die du warten musst oder die schiefgeht. Um Daten auf ein anderes Gerät zu bringen, exportiere eine Sicherungsdatei und importiere sie dort."
+    },
+    "where": {
+      "q": "Wo ist das nützlich?",
+      "points": {
+        "travel": "<strong>Unterwegs:</strong> im Flugzeug, im Zug und an Orten mit schlechtem Empfang.",
+        "wall": "<strong>Auf einem Wandbildschirm oder Tablet</strong> in einer Werkstatt, einem Atelier oder einem Labor ohne WLAN.",
+        "focus": "<strong>Mit absichtlich abgeschaltetem Internet</strong>, für einen Vormittag <a href=\"{{@href:focus-tracker}}\">Deep Work</a>."
+      }
+    }
+  },
+  "faq": {
+    "items": {
+      "first": {
+        "q": "Brauche ich beim ersten Mal Internet?",
+        "a": "Ja, um die App zu laden: Öffne sie online und lade sie einmal neu. Danach hat dein Browser eine Kopie, und sie öffnet sich offline."
+      },
+      "updates": {
+        "q": "Wie wird sie aktualisiert?",
+        "a": "Immer wenn du sie online öffnest, lädt sie die neueste Version und behält diese Kopie für die Offline-Nutzung. Deine Daten bleiben unberührt."
+      },
+      "phone": {
+        "q": "Funktioniert es offline auf dem Handy?",
+        "a": "Ja, in Safari auf iPhone und iPad und in Chrome auf Android, am besten zum Home-Bildschirm hinzugefügt."
+      },
+      "local": {
+        "q": "Wo sind meine Daten, wenn ich offline bin?",
+        "a": "Im Speicher des Browsers auf deinem Gerät, genau wie online. Siehe <a href=\"{{@href:local}}\">lokale Zeiterfassung</a>."
+      }
+    }
+  }
+}

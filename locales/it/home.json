@@ -26,7 +26,7 @@
   "focus": {
     "title": "Come mi aiuta a concentrarmi?",
     "p1": "Il tuo tempo è la cosa più preziosa che hai. Ogni tocco è una piccola decisione: è a questo che do il mio tempo adesso. Non alla notifica, non alla casella di posta, non a chi chiede più forte, ma a ciò che hai scelto tu.",
-    "p2": "Con una sola cosa in corso, ci resti dentro e sei presente. Quando qualcosa ti trascina via, cambiare costa un tocco, così noti il cambio invece di lasciarti andare alla deriva. La sera il riepilogo mostra le tue ore di concentrazione e quanto della giornata è stato lavoro profondo.",
+    "p2": "Con una sola cosa in corso, ci resti dentro e sei presente. Quando qualcosa ti trascina via, cambiare costa un tocco, così noti il cambio invece di lasciarti andare alla deriva. La sera il riepilogo mostra <a href=\"{{@href:focus-tracker}}\">le tue ore di concentrazione e quanto della giornata è stato lavoro profondo</a>.",
     "label": "Come il tracciamento aiuta la concentrazione",
     "choice": { "title": "La tua decisione", "text": "Avviare un’attività è una scelta tua, non qualcosa che un’app indovina per te." },
     "one": { "title": "Una cosa alla volta", "text": "Corre un solo orologio: sei dentro un compito, non a metà in tre." },
@@ -72,7 +72,7 @@
   },
   "privacy": {
     "title": "Chi può vedere ciò che registro?",
-    "p1": "Nessuno tranne te. La maggior parte dei time tracker vuole un account e poi carica ogni minuto della tua giornata nel suo cloud. Questo non ha dove mandarlo. Le tue sessioni vivono nella memoria del browser su questo dispositivo, ed è l’unica copia.",
+    "p1": "Nessuno tranne te: è un <a href=\"{{@href:private}}\">time tracker privato</a>. La maggior parte dei time tracker vuole un account e poi carica ogni minuto della tua giornata nel suo cloud. Questo non ha dove mandarlo. Le tue sessioni vivono nella memoria del browser su questo dispositivo, ed è l’unica copia.",
     "p2": "Niente registrazione, niente pubblicità, niente cookie. Registra il dentista, il colloquio di lavoro e il pranzo lungo senza chiederti chi altro può vederli."
   },
   "vault": {
@@ -124,11 +124,11 @@
     "items": {
       "free": { "q": "Tap Time Tracker è gratuito?", "a": "Sì. È gratuito, senza pubblicità, senza versione a pagamento e senza account. Apri l’app in un qualsiasi browser moderno e inizia a toccare; la demo dal vivo ti permette di provarla prima con dati di esempio." },
       "staysFree": { "q": "Resterà gratuito?", "a": "Sì. Tutto ciò che fa oggi resterà gratuito. Se un giorno arriveranno extra a pagamento, saranno aggiunte, mai un prezzo per ciò che oggi è gratis." },
-      "account": { "q": "Serve un account?", "a": "No. Niente registrazione, email o password. Il tuo tracker vive nel browser in cui lo apri, quindi non c’è niente a cui accedere e niente da dimenticare." },
+      "account": { "q": "Serve un account?", "a": "No. <a href=\"{{@href:no-account}}\">Niente registrazione</a>, email o password. Il tuo tracker vive nel browser in cui lo apri, quindi non c’è niente a cui accedere e niente da dimenticare." },
       "what": { "q": "Cosa posso tracciare con l’app?", "a": "Qualsiasi attività aggiunta nelle Impostazioni: riunioni, task, revisioni, email, pause, il tragitto o il tempo di pratica. Raggruppale in insiemi come Lavoro e Casa, etichettale con categorie tue come lavoro profondo o un cliente e dai a ciascuna un obiettivo giornaliero." },
       "clients": { "q": "Posso registrare il tempo per clienti o lavoro fatturabile?", "a": "Sì, con le categorie: etichetta le attività con un cliente, un progetto o fatturabile o no, e il riepilogo mostra le ore di ciascuno in un giorno, una settimana, un mese o qualsiasi intervallo. Conta solo il tempo; non ci sono tariffe orarie né fatture." },
-      "data": { "q": "Dove vengono salvati i miei dati?", "a": "Nella memoria del tuo browser (IndexedDB) su questo dispositivo, e da nessun’altra parte. Non vengono mai caricati, nemmeno su questo sito. L’unico modo in cui lasciano il browser è un file di backup che esporti tu." },
-      "offline": { "q": "Funziona offline?", "a": "Sì. Dopo averla aperta una volta, l’app si avvia senza connessione e, installata nella schermata Home o sul desktop, funziona come qualsiasi altra app. Registrare non richiede mai internet, perché non viene inviato nulla." },
+      "data": { "q": "Dove vengono salvati i miei dati?", "a": "Nella memoria del tuo browser (IndexedDB) <a href=\"{{@href:local}}\">su questo dispositivo</a>, e da nessun’altra parte. Non vengono mai caricati, nemmeno su questo sito. L’unico modo in cui lasciano il browser è un file di backup che esporti tu." },
+      "offline": { "q": "Funziona offline?", "a": "Sì. Dopo averla aperta una volta, <a href=\"{{@href:offline}}\">l’app si avvia senza connessione</a> e, installata nella schermata Home o sul desktop, funziona come qualsiasi altra app. Registrare non richiede mai internet, perché non viene inviato nulla." },
       "move": { "q": "Come sposto i miei dati su un altro dispositivo?", "a": "Esporta un backup: nell’app apri Impostazioni → Backup e tocca Esporta JSON. Copia il file sull’altro dispositivo, apri lì l’app e usa Importa JSON nello stesso punto. L’importazione sostituisce i dati di quel profilo, quindi esporta prima se ne contiene." },
       "csv": { "q": "Posso esportare in CSV o Excel?", "a": "Non ancora: l’esportazione in CSV è prevista in una versione futura. Oggi l’esportazione è un file di backup JSON (Impostazioni → Backup → Esporta JSON) che contiene tutto e si importa su qualsiasi dispositivo, e il riepilogo mostra i totali per attività, gruppo o categoria." },
       "several": { "q": "Due attività possono essere in corso insieme?", "a": "No, ed è voluto. Come con un orologio da scacchi, avviare un’attività ferma l’altra, così la giornata non supera mai le 24 ore. Tocca quella in corso per smettere di registrare." },

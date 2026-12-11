@@ -1,0 +1,53 @@
+{
+  "title": "İnternetsiz çevrimdışı zaman takibi — Tap Time Tracker",
+  "description": "Ücretsiz çevrimdışı zaman takibi: bir kez yüklendikten sonra bağlantısız açılır ve takip eder; dizüstü, tablet ya da telefonda. Hesap yok, senkronizasyon yok.",
+  "heading": "İnternete hiç ihtiyaç duymayan çevrimdışı zaman takibi",
+  "answer": "Tap Time Tracker tamamen çevrimdışı çalışır. Çevrimiçiyken açın, tarayıcınız bir kopyasını saklar; sonrasında bağlantı olmadan başlar, takip eder, düzenler ve özeti gösterir. Takip zaten hiç internet kullanmadı: takip ettikleriniz cihazınızda saklanır ve hiçbir yere gönderilmez.",
+  "sections": {
+    "how": {
+      "q": "Çevrimdışı nasıl kullanırım?",
+      "howto": "Tap Time Tracker çevrimdışı kullanım için nasıl hazırlanır",
+      "steps": {
+        "s1": "Çevrimiçiyken <strong>taptimetracker.app/app/</strong> adresini açın, ardından tarayıcınızın bir kopya kaydetmesi için sayfayı bir kez yenileyin.",
+        "s2": "İsteğe bağlı: ana ekrana ya da masaüstüne ekleyin (iPhone’da Paylaş → Ana Ekrana Ekle, Chrome ya da Edge’de Uygulamayı yükle).",
+        "s3": "İstediğiniz zaman simgeden ya da aynı adresten açın. Bağlantısız başlar."
+      }
+    },
+    "what": {
+      "q": "Bağlantı olmadan neler çalışır?",
+      "p1": "Her şey: etkinlikler arasında geçiş, unutulan bir geçişi düzeltme, geçmiş günleri düzenleme, özet, ayarlar, temalar ve yedek dışa aktarma. Hiçbir bölüm bir sunucuyu beklemez, çünkü verilerinizi tutan bir sunucu yoktur."
+    },
+    "sync": {
+      "q": "Tekrar çevrimiçi olduğumda senkronize edilecek bir şey var mı?",
+      "p1": "Hayır. Pek çok zaman takip aracında kayıtları kuyruğa alıp sonra yükleyen bir çevrimdışı mod vardır; bu başarısız olabilir ya da kopyalar oluşturabilir. Burada hiç yükleme yoktur, dolayısıyla beklenecek ya da ters gidecek bir senkronizasyon da yoktur. Verileri başka bir cihaza taşımak için bir yedek dosyası dışa aktarıp orada içe aktarın."
+    },
+    "where": {
+      "q": "Nerede işe yarar?",
+      "points": {
+        "travel": "<strong>Yolda:</strong> uçaklar, trenler ve çekmeyen yerler.",
+        "wall": "<strong>Duvar ekranında ya da tablette</strong>, Wi-Fi’sız bir atölyede, stüdyoda ya da laboratuvarda.",
+        "focus": "<strong>İnterneti bilerek kapattığınızda</strong>, bir sabahlık <a href=\"{{@href:focus-tracker}}\">derin çalışma</a> için."
+      }
+    }
+  },
+  "faq": {
+    "items": {
+      "first": {
+        "q": "İlk seferde internet gerekir mi?",
+        "a": "Evet, uygulamayı yüklemek için: çevrimiçiyken açın ve bir kez yenileyin. Bundan sonra tarayıcınızda bir kopyası olur ve çevrimdışı açılır."
+      },
+      "updates": {
+        "q": "Nasıl güncellenir?",
+        "a": "Çevrimiçiyken her açtığınızda en son sürümü yükler ve çevrimdışı kullanım için o kopyayı saklar. Verilerinize dokunulmaz."
+      },
+      "phone": {
+        "q": "Telefonda çevrimdışı çalışır mı?",
+        "a": "Evet; iPhone ve iPad’de Safari’de, Android’de Chrome’da. En iyisi ana ekrana eklemektir."
+      },
+      "local": {
+        "q": "Çevrimdışıyken verilerim nerede?",
+        "a": "Çevrimiçiyken olduğu gibi, cihazınızdaki tarayıcı depolamasında. Bkz. <a href=\"{{@href:local}}\">yerel zaman takibi</a>."
+      }
+    }
+  }
+}

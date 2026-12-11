@@ -1,0 +1,86 @@
+{
+  "title": "Clockify-Alternative ohne Konto — Tap Time Tracker",
+  "description": "Eine kostenlose Clockify-Alternative für die eigene Zeit: ein Tipp pro Tätigkeit, kein Konto, keine Cloud, offline nutzbar. Deine Daten bleiben auf dem Gerät.",
+  "heading": "Eine einfache Clockify-Alternative ohne Konto",
+  "answer": "Um deinen eigenen Tag zu erfassen, ist Tap Time Tracker eine leichtere Alternative zu Clockify: eine Taste pro Tätigkeit statt Timern und Stundenzetteln, ohne Konto und ohne Cloud. Für Teams, Stundenzettel und Lohnabrechnung bleibt Clockify die bessere Wahl; Tap Time Tracker ist für eine Person, die sehen will, wohin die Zeit geht.",
+  "them": "Clockify",
+  "table": {
+    "q": "Wie schneidet Tap Time Tracker gegen Clockify ab?",
+    "a": "Clockify ist ein Cloud-Stundenzettel für Teams; Tap Time Tracker ist ein persönlicher Tracker, der auf deinem Gerät bleibt.",
+    "feature": "Funktion",
+    "rows": {
+      "built": {
+        "feature": "Gemacht für",
+        "us": "Eine Person, die sieht, wohin der Tag geht",
+        "them": "Teams: Stundenzettel, Projekte, Anwesenheit"
+      },
+      "account": {
+        "feature": "Konto",
+        "us": "Keins",
+        "them": "Erforderlich; die Daten liegen in der Cloud von Clockify"
+      },
+      "price": {
+        "feature": "Preis",
+        "us": "Kostenlos, ohne Bezahlversion",
+        "them": "Kostenloser Tarif mit Grenzen; bezahlte Tarife pro Nutzer und Monat"
+      },
+      "tracking": {
+        "feature": "Wie du erfasst",
+        "us": "Tippe auf eine Tätigkeit; der nächste Tipp wechselt",
+        "them": "Timer mit Beschreibung und Projekt, Stundenzettel oder ein geteilter Kiosk"
+      },
+      "shared": {
+        "feature": "Geteilter Bildschirm",
+        "us": "Vollbild-Layout für Wandbildschirm oder Tablet, mit den Tätigkeiten einer Person",
+        "them": "Kiosk für mehrere Personen mit PIN-Anmeldung (bezahlte Tarife)"
+      },
+      "billing": {
+        "feature": "Kunden und Abrechnung",
+        "us": "Kategorien für Kunden oder abrechenbare Arbeit; nur Stunden",
+        "them": "Stundensätze, Ausgaben und Rechnungen in bezahlten Tarifen"
+      },
+      "offline": {
+        "feature": "Offline",
+        "us": "Komplett offline; nichts zu synchronisieren",
+        "them": "Apps können offline erfassen und später synchronisieren"
+      },
+      "privacy": {
+        "feature": "Wer deine Zeit sieht",
+        "us": "Nur du, auf deinem Gerät",
+        "them": "Du und die Admins deines Arbeitsbereichs"
+      }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "Wer sollte stattdessen Tap Time Tracker nutzen?",
+      "points": {
+        "personal": "Du erfasst <strong>für dich selbst</strong>, und Stundenzettel, Freigaben und Admins sind mehr, als du brauchst.",
+        "fast": "Du wechselst oft und willst, dass jeder Wechsel <strong>ein Tipp</strong> ist.",
+        "private": "Du willst kein <strong>Konto</strong> und deinen Tag nicht in der Cloud einer Firma.",
+        "day": "Du willst den <strong>ganzen Tag</strong> auf einer Uhr, Meetings und Pausen eingeschlossen."
+      }
+    },
+    "stay": {
+      "q": "Wann ist Clockify die bessere Wahl?",
+      "p1": "Wenn ein Team Stunden melden muss: Stundenzettel, Freigaben, Lohnabrechnung, Rechnungen oder ein Kiosk, an dem sich viele Leute ein- und ausstempeln. Tap Time Tracker hat keine Team-Funktionen und schickt deine Zeit nirgendwohin."
+    }
+  },
+  "faq": {
+    "items": {
+      "free": {
+        "q": "Gibt es eine kostenlose Clockify-Alternative ohne Anmeldung?",
+        "a": "Ja. Tap Time Tracker ist kostenlos und hat überhaupt keine Anmeldung. Siehe <a href=\"{{@href:no-account}}\">Zeiterfassung ohne Konto</a>."
+      },
+      "csv": {
+        "q": "Kann ich einen Stundenzettel exportieren?",
+        "a": "Als CSV noch nicht; das ist geplant. Heute kannst du eine JSON-Sicherung exportieren und die Summen pro Tätigkeit oder Kategorie in der Übersicht ablesen."
+      },
+      "team": {
+        "q": "Kann mein Team es nutzen?",
+        "a": "Jede Person kann es auf ihrem eigenen Gerät nutzen, aber es gibt keinen geteilten Arbeitsbereich und keinen gemeinsamen Bericht."
+      }
+    }
+  },
+  "sources": "Recherchiert im Dezember 2026 auf der Website und den Hilfeseiten von Clockify sowie in unabhängigen Testberichten. Nichts wurde installiert oder getestet; Tarife und Preise ändern sich, prüfe also die Preisseite von Clockify."
+}

@@ -225,6 +225,10 @@
       </table>
     </div>
 
+    <nav class="related" aria-label="{{topic.alternatives|attr}}">
+      <h2>{{topic.alternatives}}</h2>
+      {{@links:alternatives}}
+    </nav>
     <p class="fine">{{sources}}</p>
     {{@updated}}
   </main>

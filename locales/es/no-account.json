@@ -1,0 +1,50 @@
+{
+  "title": "Control de tiempo sin cuenta — Tap Time Tracker",
+  "description": "Un control de tiempo gratis sin cuenta ni registro: sin correo, sin contraseña. Ábrelo en el navegador y empieza en segundos. No se sube nada.",
+  "heading": "Un control de tiempo sin cuenta",
+  "answer": "Sí, puedes registrar tu tiempo sin darte de alta. Tap Time Tracker no tiene cuenta: ni correo, ni contraseña, ni periodo de prueba. Abre <strong>taptimetracker.app/app/</strong>, añade unas cuantas actividades y toca la que empiezas. Tus datos se guardan en el navegador de tu dispositivo, así que no hay nada en lo que iniciar sesión.",
+  "sections": {
+    "start": {
+      "q": "¿Cómo empiezo sin registrarme?",
+      "howto": "Cómo empezar a registrar tu tiempo sin cuenta",
+      "steps": {
+        "s1": "Abre <strong>taptimetracker.app/app/</strong> en cualquier navegador moderno, en un portátil, una tableta o un móvil.",
+        "s2": "Añade tus actividades en Ajustes, de una en una o una lista entera de golpe.",
+        "s3": "Toca una actividad para empezarla. Toca otra para cambiar; toca la que está en marcha para parar."
+      },
+      "p1": "¿Quieres mirar primero? La <a href=\"{{@app}}?demo\">demo en vivo</a> se abre con tres semanas de datos de ejemplo en su propio espacio aislado, también sin registro."
+    },
+    "why": {
+      "q": "¿Por qué otros registros de tiempo piden una cuenta?",
+      "p1": "Porque guardan tu tiempo en sus servidores: la cuenta es la llave, y con ella sincronizan dispositivos, comparten con un equipo y cobran una suscripción. Tap Time Tracker guarda tu tiempo en tu navegador, así que no necesita llave. A cambio no hay sincronización automática; un archivo de copia mueve tus datos cuando lo necesitas."
+    },
+    "lost": {
+      "q": "Sin cuenta, ¿puedo perder mis datos?",
+      "p1": "Tus datos se quedan mientras el navegador conserve los datos del sitio. Borrar los datos de navegación del sitio o desinstalar el navegador los elimina. Exporta una copia de vez en cuando (Ajustes → Copia de seguridad → Exportar JSON) y guarda el archivo en un lugar seguro; al importarlo vuelve todo, en este dispositivo o en otro."
+    },
+    "free": {
+      "q": "¿Dónde está la trampa?",
+      "p1": "Sin muro de registro, sin prueba que caduque, sin anuncios. Es gratis, y todo lo que hace hoy seguirá siendo gratis. El sitio cuenta las visitas de forma anónima para que sepa que vale la pena mantenerlo, y puedes desactivarlo."
+    }
+  },
+  "faq": {
+    "items": {
+      "email": {
+        "q": "¿Tengo que dar un correo electrónico?",
+        "a": "No. Nada pide un correo, un nombre ni una contraseña, ni siquiera para enviar comentarios."
+      },
+      "devices": {
+        "q": "¿Puedo usarlo en dos dispositivos sin cuenta?",
+        "a": "Sí, pero cada navegador tiene su propio registro. Exporta una copia en uno e impórtala en el otro para mover tus datos."
+      },
+      "install": {
+        "q": "¿Tengo que instalar algo?",
+        "a": "No. Funciona en el navegador. Puedes añadirlo a la pantalla de inicio o al escritorio para abrirlo como una app, igualmente sin cuenta."
+      },
+      "private": {
+        "q": "¿Es privado?",
+        "a": "Sí: lo que registras nunca se sube. Mira <a href=\"{{@href:private}}\">el control de tiempo privado</a> para saber qué se guarda y dónde."
+      }
+    }
+  }
+}

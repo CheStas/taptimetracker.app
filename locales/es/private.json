@@ -1,0 +1,49 @@
+{
+  "title": "Control de tiempo privado, nada se sube — Tap Time Tracker",
+  "description": "Un control de tiempo privado: sin cuenta, sin nube, sin anuncios, sin cookies. Lo que registras se queda en tu navegador y nunca se sube. Gratis.",
+  "heading": "Un control de tiempo privado: tu día se queda en tu dispositivo",
+  "answer": "Tap Time Tracker es privado porque no tiene adónde enviar tus datos. No hay cuenta ni servidor que guarde lo que registras: cada actividad y cada sesión viven en el almacenamiento de tu navegador, en tu dispositivo, y esa es la única copia. Sin anuncios, sin cookies, gratis.",
+  "sections": {
+    "who": {
+      "q": "¿Quién puede ver lo que registro?",
+      "p1": "Solo tú, en el dispositivo donde registras. La mayoría de los registros de tiempo son servicios en la nube: te das de alta y cada entrada se sube a sus servidores, donde se guarda, se copia y, en un plan de equipo, la ve un administrador. Aquí no se sube nada, ni siquiera a este sitio.",
+      "p2": "Así puedes registrar las partes del día que nunca pondrías en una herramienta del trabajo: la cita con el médico, la entrevista de trabajo, la comida larga o la hora en redes sociales."
+    },
+    "stored": {
+      "q": "¿Qué se guarda exactamente, y dónde?",
+      "points": {
+        "device": "<strong>En tu dispositivo:</strong> tus actividades, sesiones, grupos, categorías, perfiles y ajustes, en el almacenamiento IndexedDB del navegador.",
+        "nowhere": "<strong>En ningún otro sitio:</strong> no hay ninguna base de datos tuya en ningún servidor, así que no hay nada que se filtre, se venda o se entregue.",
+        "stats": "<strong>Recuento anónimo de visitas:</strong> el sitio cuenta páginas vistas y uso de funciones sin cookies, nunca lo que registras, y puedes desactivarlo. La <a href=\"{{@href:privacy}}\">página de privacidad</a> detalla cada campo."
+      }
+    },
+    "account": {
+      "q": "¿Por qué no hay cuenta?",
+      "p1": "Una cuenta existe para guardar tus datos en un servidor. Sin servidor no hay dónde iniciar sesión: ni correo, ni contraseña, ni enlaces para restablecerla. Abre la app y empieza a tocar. Más sobre esto: <a href=\"{{@href:no-account}}\">un control de tiempo sin cuenta</a>."
+    },
+    "cost": {
+      "q": "¿Qué me cuesta la privacidad?",
+      "p1": "Dos cosas, sinceramente. No hay sincronización, así que cada navegador tiene su propio registro; pasas de un dispositivo a otro con un archivo de copia que exportas tú. Y si borras los datos del sitio en el navegador, el registro se va con ellos, así que exporta una copia de vez en cuando. Las dos cosas vienen de la misma decisión: la única copia es tuya."
+    }
+  },
+  "faq": {
+    "items": {
+      "employer": {
+        "q": "¿Puede mi empresa ver mi tiempo?",
+        "a": "No. No hay equipo, administrador ni espacio compartido, y nada llega a un servidor. Si tienes que informar de tus horas, lee los totales en el resumen y comparte solo lo que quieras."
+      },
+      "ai": {
+        "q": "¿Se usan mis datos para entrenar IA o para anuncios?",
+        "a": "No. Tus datos nunca salen de tu dispositivo, así que no pueden usarse para nada. El sitio no muestra anuncios."
+      },
+      "export": {
+        "q": "¿Puedo llevarme mis datos?",
+        "a": "Sí. Ajustes → Copia de seguridad → Exportar JSON guarda todo en un archivo que conservas. Impórtalo en la app en cualquier otro dispositivo."
+      },
+      "open": {
+        "q": "¿Funciona sin conexión?",
+        "a": "Sí. Una vez abierta, la app arranca sin conexión, porque nunca la necesitó para registrar. Mira <a href=\"{{@href:offline}}\">el control de tiempo sin conexión</a>."
+      }
+    }
+  }
+}

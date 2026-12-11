@@ -1,0 +1,86 @@
+{
+  "title": "免账号的 Clockify 替代品 — Tap Time Tracker",
+  "description": "为自己记录时间的免费 Clockify 替代品：每个活动点一下，没有账号，没有云端，可离线使用。数据留在你的设备上。",
+  "heading": "免账号的简单 Clockify 替代品",
+  "answer": "如果只是记录你自己的一天，Tap Time Tracker 是比 Clockify 更轻的替代：每个活动点一下按钮，不用填写计时器和工时表，没有账号也没有云端。团队、工时表和薪资仍然更适合用 Clockify；Tap Time Tracker 是给想看清时间去向的个人用的。",
+  "them": "Clockify",
+  "table": {
+    "q": "Tap Time Tracker 和 Clockify 比起来怎么样？",
+    "a": "Clockify 是面向团队的云端工时表；Tap Time Tracker 是留在你设备上的个人记录工具。",
+    "feature": "功能",
+    "rows": {
+      "built": {
+        "feature": "适合",
+        "us": "想看清一天去向的个人",
+        "them": "团队：工时表、项目、考勤"
+      },
+      "account": {
+        "feature": "账号",
+        "us": "无",
+        "them": "必须；数据存储在 Clockify 的云端"
+      },
+      "price": {
+        "feature": "价格",
+        "us": "免费，没有付费版",
+        "them": "有限制的免费方案；付费方案按用户每月计费"
+      },
+      "tracking": {
+        "feature": "记录方式",
+        "us": "点一个活动；下一次点按就切换",
+        "them": "带描述和项目的计时器、工时表或共享打卡终端"
+      },
+      "shared": {
+        "feature": "共享屏幕",
+        "us": "适合墙上屏幕或平板的全屏布局，显示一个人的活动",
+        "them": "多人用 PIN 登录的打卡终端（付费方案）"
+      },
+      "billing": {
+        "feature": "客户与计费",
+        "us": "用分类区分客户或可计费工作；只计时长",
+        "them": "付费方案中的计费费率、费用和发票"
+      },
+      "offline": {
+        "feature": "离线",
+        "us": "完全离线；没有要同步的东西",
+        "them": "应用可离线记录，之后再同步"
+      },
+      "privacy": {
+        "feature": "谁能看到你的时间",
+        "us": "只有你，在你的设备上",
+        "them": "你和工作区的管理员"
+      }
+    }
+  },
+  "sections": {
+    "switch": {
+      "q": "哪些人更适合用 Tap Time Tracker？",
+      "points": {
+        "personal": "你是<strong>为自己</strong>记录，工时表、审批和管理员都超出了你的需要。",
+        "fast": "你经常切换，希望每次切换都只需<strong>点一下</strong>。",
+        "private": "你不想要<strong>账号</strong>，也不想把自己的一天放在一家公司的云端。",
+        "day": "你想把<strong>一整天</strong>放在同一个时钟上，包括会议和休息。"
+      }
+    },
+    "stay": {
+      "q": "什么时候 Clockify 更合适？",
+      "p1": "当团队必须上报工时时：工时表、审批、薪资、发票，或者一台很多人打卡的终端。Tap Time Tracker 没有团队功能，也从不把你的时间发送到任何地方。"
+    }
+  },
+  "faq": {
+    "items": {
+      "free": {
+        "q": "有免注册的免费 Clockify 替代品吗？",
+        "a": "有。Tap Time Tracker 免费，完全不用注册。见<a href=\"{{@href:no-account}}\">免账号的时间记录</a>。"
+      },
+      "csv": {
+        "q": "能导出工时表吗？",
+        "a": "暂时不能导出 CSV，已在计划中。现在可以导出 JSON 备份，并在汇总里查看每个活动或分类的总计。"
+      },
+      "team": {
+        "q": "我的团队能用吗？",
+        "a": "每个人都可以在自己的设备上用，但没有共享空间，也没有合并的报告。"
+      }
+    }
+  },
+  "sources": "2026 年 12 月根据 Clockify 官网、帮助页面和第三方评测整理。没有安装或测试任何应用；方案和价格会变化，请以 Clockify 的价格页面为准。"
+}
